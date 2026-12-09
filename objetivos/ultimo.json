@@ -1,0 +1,5594 @@
+{
+ "gerado": "2026-12-09T16:53",
+ "nota_boa": 7.0,
+ "nota_possivel": 5.0,
+ "pendentes": {},
+ "rotas": {
+  "NINHO_PRAIA": {
+   "nome": "Ninho das Águias → Praia",
+   "obs": "",
+   "dias": {
+    "2026-12-09": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento forte demais para decolar com segurança: N 28.5 km/h, máx. 35.5, rajada 50.8 km/h",
+      "vento forte demais para parapente na camada de voo (45 km/h)",
+      "vento de través de 40 km/h na rota",
+      "teto baixo em parte da rota (1 m acima do terreno)",
+      "atmosfera instável (CAPE até 1020 J/kg)",
+      "risco alto de sobredesenvolvimento",
+      "chuva provável na janela (74%)",
+      "brisa marítima fraca contrária na chegada (NE 29 km/h)"
+     ],
+     "janela": "11:00 às 15:00",
+     "horas": 4,
+     "subida_media": 0.6,
+     "vel_cross_ar": 13,
+     "rota_km": 120,
+     "dist_est_km": 119,
+     "razao": 0.99,
+     "direcao_voo": null,
+     "cauda_media": 17,
+     "teto_min_agl": 1,
+     "base_min_msl": 288,
+     "rampa": {
+      "dir": "N",
+      "kmh": 28.5,
+      "rajada": 50.8,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 25,
+       "card": "NE",
+       "kmh": 7
+      },
+      {
+       "nivel": "925 hPa (~771 m)",
+       "dir": 14,
+       "card": "N",
+       "kmh": 27
+      },
+      {
+       "nivel": "850 hPa (~1498 m)",
+       "dir": 1,
+       "card": "N",
+       "kmh": 53
+      },
+      {
+       "nivel": "800 hPa (~2013 m)",
+       "dir": 349,
+       "card": "N",
+       "kmh": 45
+      },
+      {
+       "nivel": "700 hPa (~3131 m)",
+       "dir": 345,
+       "card": "N",
+       "kmh": 25
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Ninho das Águias",
+       "elev": 678,
+       "rumo": 114,
+       "subida": 0.7,
+       "teto_msl": 832,
+       "teto_agl": 154,
+       "base_msl": 1216,
+       "vento_kmh": 45,
+       "vento_dir": 358,
+       "vento_card": "N",
+       "cauda": 19,
+       "traves": 40,
+       "cape_max": 815,
+       "li_min": -2.6,
+       "estab": "Moderado",
+       "sobredes": "Moderado",
+       "chuva_prob": 71,
+       "chuva_mm": 1.2,
+       "brisa": null
+      },
+      {
+       "nome": "Ninho das Águias→Praia (Nin_Praia002) 33%",
+       "elev": 58,
+       "rumo": 114,
+       "subida": 0.6,
+       "teto_msl": 166,
+       "teto_agl": 108,
+       "base_msl": 602,
+       "vento_kmh": 40,
+       "vento_dir": 357,
+       "vento_card": "N",
+       "cauda": 18,
+       "traves": 36,
+       "cape_max": 1020,
+       "li_min": -3.3,
+       "estab": "Moderado",
+       "sobredes": "Alto",
+       "chuva_prob": 74,
+       "chuva_mm": 1.5,
+       "brisa": null
+      },
+      {
+       "nome": "Ninho das Águias→Praia (Nin_Praia002) 67%",
+       "elev": 362,
+       "rumo": 114,
+       "subida": 0.6,
+       "teto_msl": 462,
+       "teto_agl": 100,
+       "base_msl": 818,
+       "vento_kmh": 34,
+       "vento_dir": 352,
+       "vento_card": "N",
+       "cauda": 18,
+       "traves": 29,
+       "cape_max": 635,
+       "li_min": -4.1,
+       "estab": "Instável",
+       "sobredes": "Baixo",
+       "chuva_prob": 68,
+       "chuva_mm": 3.4,
+       "brisa": null
+      },
+      {
+       "nome": "Praia (Nin_Praia002)",
+       "elev": 0,
+       "rumo": 114,
+       "subida": 0.7,
+       "teto_msl": 1,
+       "teto_agl": 1,
+       "base_msl": 288,
+       "vento_kmh": 36,
+       "vento_dir": 4,
+       "vento_card": "N",
+       "cauda": 13,
+       "traves": 34,
+       "cape_max": 165,
+       "li_min": -0.4,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 70,
+       "chuva_mm": 4.2,
+       "brisa": {
+        "kmh": 29,
+        "card": "NE",
+        "contra": 14
+       }
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-10": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento forte demais para decolar com segurança: NW 36.4 km/h, máx. 42.6, rajada 57.4 km/h",
+      "vento forte demais para parapente na camada de voo (60 km/h)",
+      "teto baixo em parte da rota (446 m acima do terreno)",
+      "atmosfera instável (CAPE até 2200 J/kg)",
+      "risco alto de sobredesenvolvimento"
+     ],
+     "janela": "11:00 às 16:00",
+     "horas": 5,
+     "subida_media": 0.9,
+     "vel_cross_ar": 16,
+     "rota_km": 120,
+     "dist_est_km": 356,
+     "razao": 2.96,
+     "direcao_voo": null,
+     "cauda_media": 55,
+     "teto_min_agl": 446,
+     "base_min_msl": 1119,
+     "rampa": {
+      "dir": "NW",
+      "kmh": 36.4,
+      "rajada": 57.4,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 301,
+       "card": "NW",
+       "kmh": 18
+      },
+      {
+       "nivel": "925 hPa (~721 m)",
+       "dir": 306,
+       "card": "NW",
+       "kmh": 38
+      },
+      {
+       "nivel": "850 hPa (~1456 m)",
+       "dir": 305,
+       "card": "NW",
+       "kmh": 46
+      },
+      {
+       "nivel": "800 hPa (~1973 m)",
+       "dir": 287,
+       "card": "W",
+       "kmh": 64
+      },
+      {
+       "nivel": "700 hPa (~3093 m)",
+       "dir": 272,
+       "card": "W",
+       "kmh": 69
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Ninho das Águias",
+       "elev": 678,
+       "rumo": 114,
+       "subida": 1.0,
+       "teto_msl": 1455,
+       "teto_agl": 777,
+       "base_msl": 2166,
+       "vento_kmh": 50,
+       "vento_dir": 298,
+       "vento_card": "NW",
+       "cauda": 50,
+       "traves": 3,
+       "cape_max": 1060,
+       "li_min": -5.3,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 10,
+       "chuva_mm": 0.0,
+       "brisa": null
+      },
+      {
+       "nome": "Ninho das Águias→Praia (Nin_Praia002) 33%",
+       "elev": 58,
+       "rumo": 114,
+       "subida": 1.0,
+       "teto_msl": 905,
+       "teto_agl": 847,
+       "base_msl": 1652,
+       "vento_kmh": 57,
+       "vento_dir": 296,
+       "vento_card": "NW",
+       "cauda": 57,
+       "traves": 2,
+       "cape_max": 1160,
+       "li_min": -6.0,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 8,
+       "chuva_mm": 0.0,
+       "brisa": null
+      },
+      {
+       "nome": "Ninho das Águias→Praia (Nin_Praia002) 67%",
+       "elev": 362,
+       "rumo": 114,
+       "subida": 1.0,
+       "teto_msl": 1192,
+       "teto_agl": 830,
+       "base_msl": 1931,
+       "vento_kmh": 60,
+       "vento_dir": 294,
+       "vento_card": "NW",
+       "cauda": 60,
+       "traves": 0,
+       "cape_max": 1165,
+       "li_min": -5.3,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 8,
+       "chuva_mm": 0.0,
+       "brisa": null
+      },
+      {
+       "nome": "Praia (Nin_Praia002)",
+       "elev": 0,
+       "rumo": 114,
+       "subida": 0.8,
+       "teto_msl": 446,
+       "teto_agl": 446,
+       "base_msl": 1119,
+       "vento_kmh": 54,
+       "vento_dir": 287,
+       "vento_card": "W",
+       "cauda": 54,
+       "traves": -7,
+       "cape_max": 2200,
+       "li_min": -3.8,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 7,
+       "chuva_mm": 0.0,
+       "brisa": {
+        "kmh": 6,
+        "card": "W",
+        "contra": -6
+       }
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-11": {
+     "nota": 0.3,
+     "classe": "Fraco",
+     "motivos": [
+      "vento na decolagem no limite (intensidade ou direção): SE 7.4 km/h, máx. 10.7, rajada 16.4 km/h",
+      "teto baixo em parte da rota (47 m acima do terreno)",
+      "chuva provável na janela (65%)",
+      "brisa marítima fraca contrária na chegada (SE 11 km/h)"
+     ],
+     "janela": "11:00 às 13:00",
+     "horas": 2,
+     "subida_media": 0.6,
+     "vel_cross_ar": 12,
+     "rota_km": 120,
+     "dist_est_km": 48,
+     "razao": 0.4,
+     "direcao_voo": null,
+     "cauda_media": 12,
+     "teto_min_agl": 47,
+     "base_min_msl": 592,
+     "rampa": {
+      "dir": "SE",
+      "kmh": 7.4,
+      "rajada": 16.4,
+      "risco": "yellow"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 109,
+       "card": "E",
+       "kmh": 4
+      },
+      {
+       "nivel": "925 hPa (~765 m)",
+       "dir": 60,
+       "card": "NE",
+       "kmh": 5
+      },
+      {
+       "nivel": "850 hPa (~1483 m)",
+       "dir": 5,
+       "card": "N",
+       "kmh": 12
+      },
+      {
+       "nivel": "800 hPa (~1994 m)",
+       "dir": 327,
+       "card": "NW",
+       "kmh": 22
+      },
+      {
+       "nivel": "700 hPa (~3107 m)",
+       "dir": 291,
+       "card": "W",
+       "kmh": 13
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Ninho das Águias",
+       "elev": 678,
+       "rumo": 114,
+       "subida": 0.6,
+       "teto_msl": 725,
+       "teto_agl": 47,
+       "base_msl": 1053,
+       "vento_kmh": 9,
+       "vento_dir": 349,
+       "vento_card": "N",
+       "cauda": 5,
+       "traves": 7,
+       "cape_max": 125,
+       "li_min": 0.4,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 65,
+       "chuva_mm": 6.2,
+       "brisa": null
+      },
+      {
+       "nome": "Ninho das Águias→Praia (Nin_Praia002) 33%",
+       "elev": 58,
+       "rumo": 114,
+       "subida": 0.6,
+       "teto_msl": 200,
+       "teto_agl": 142,
+       "base_msl": 592,
+       "vento_kmh": 10,
+       "vento_dir": 333,
+       "vento_card": "NW",
+       "cauda": 7,
+       "traves": 6,
+       "cape_max": 65,
+       "li_min": 1.9,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 40,
+       "chuva_mm": 2.2,
+       "brisa": null
+      },
+      {
+       "nome": "Ninho das Águias→Praia (Nin_Praia002) 67%",
+       "elev": 362,
+       "rumo": 114,
+       "subida": 0.7,
+       "teto_msl": 689,
+       "teto_agl": 327,
+       "base_msl": 1200,
+       "vento_kmh": 13,
+       "vento_dir": 309,
+       "vento_card": "NW",
+       "cauda": 12,
+       "traves": 3,
+       "cape_max": 70,
+       "li_min": 5.0,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 34,
+       "chuva_mm": 1.2,
+       "brisa": null
+      },
+      {
+       "nome": "Praia (Nin_Praia002)",
+       "elev": 0,
+       "rumo": 114,
+       "subida": 0.6,
+       "teto_msl": 177,
+       "teto_agl": 177,
+       "base_msl": 725,
+       "vento_kmh": 23,
+       "vento_dir": 292,
+       "vento_card": "W",
+       "cauda": 23,
+       "traves": -1,
+       "cape_max": 35,
+       "li_min": 5.5,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 24,
+       "chuva_mm": 0.9,
+       "brisa": {
+        "kmh": 11,
+        "card": "SE",
+        "contra": 11
+       }
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.3
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-12": {
+     "nota": 0.9,
+     "classe": "Fraco",
+     "motivos": [
+      "vento de través de 21 km/h na rota",
+      "teto baixo em parte da rota (98 m acima do terreno)",
+      "chance de chuva na janela (42%)",
+      "brisa marítima fraca contrária na chegada (NE 21 km/h)"
+     ],
+     "janela": "13:00 às 15:00",
+     "horas": 2,
+     "subida_media": 0.8,
+     "vel_cross_ar": 14,
+     "rota_km": 120,
+     "dist_est_km": 46,
+     "razao": 0.39,
+     "direcao_voo": null,
+     "cauda_media": 9,
+     "teto_min_agl": 98,
+     "base_min_msl": 453,
+     "rampa": {
+      "dir": "NE",
+      "kmh": 8.1,
+      "rajada": 18.4,
+      "risco": "green"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 195,
+       "card": "S",
+       "kmh": 4
+      },
+      {
+       "nivel": "925 hPa (~771 m)",
+       "dir": 72,
+       "card": "E",
+       "kmh": 4
+      },
+      {
+       "nivel": "850 hPa (~1497 m)",
+       "dir": 357,
+       "card": "N",
+       "kmh": 19
+      },
+      {
+       "nivel": "800 hPa (~2014 m)",
+       "dir": 332,
+       "card": "NW",
+       "kmh": 28
+      },
+      {
+       "nivel": "700 hPa (~3135 m)",
+       "dir": 298,
+       "card": "NW",
+       "kmh": 24
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Ninho das Águias",
+       "elev": 678,
+       "rumo": 114,
+       "subida": 1.0,
+       "teto_msl": 916,
+       "teto_agl": 238,
+       "base_msl": 1344,
+       "vento_kmh": 17,
+       "vento_dir": 351,
+       "vento_card": "N",
+       "cauda": 9,
+       "traves": 14,
+       "cape_max": 355,
+       "li_min": -1.4,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 42,
+       "chuva_mm": 0.0,
+       "brisa": null
+      },
+      {
+       "nome": "Ninho das Águias→Praia (Nin_Praia002) 33%",
+       "elev": 58,
+       "rumo": 114,
+       "subida": 0.7,
+       "teto_msl": 197,
+       "teto_agl": 139,
+       "base_msl": 574,
+       "vento_kmh": 16,
+       "vento_dir": 347,
+       "vento_card": "N",
+       "cauda": 10,
+       "traves": 13,
+       "cape_max": 245,
+       "li_min": 0.2,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 29,
+       "chuva_mm": 0.1,
+       "brisa": null
+      },
+      {
+       "nome": "Ninho das Águias→Praia (Nin_Praia002) 67%",
+       "elev": 362,
+       "rumo": 114,
+       "subida": 0.7,
+       "teto_msl": 537,
+       "teto_agl": 175,
+       "base_msl": 1062,
+       "vento_kmh": 17,
+       "vento_dir": 347,
+       "vento_card": "N",
+       "cauda": 10,
+       "traves": 13,
+       "cape_max": 105,
+       "li_min": 1.5,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 18,
+       "chuva_mm": 0.1,
+       "brisa": null
+      },
+      {
+       "nome": "Praia (Nin_Praia002)",
+       "elev": 0,
+       "rumo": 114,
+       "subida": 0.8,
+       "teto_msl": 98,
+       "teto_agl": 98,
+       "base_msl": 453,
+       "vento_kmh": 22,
+       "vento_dir": 9,
+       "vento_card": "N",
+       "cauda": 6,
+       "traves": 21,
+       "cape_max": 20,
+       "li_min": 1.8,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 20,
+       "chuva_mm": 0.8,
+       "brisa": {
+        "kmh": 21,
+        "card": "NE",
+        "contra": 13
+       }
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.9
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-13": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento forte demais para decolar com segurança: N 21.8 km/h, máx. 26.3, rajada 37.8 km/h",
+      "vento forte na camada de voo (33 km/h)",
+      "vento de través de 20 km/h na rota",
+      "teto baixo em parte da rota (39 m acima do terreno)",
+      "atmosfera instável (CAPE até 2125 J/kg)",
+      "risco alto de sobredesenvolvimento",
+      "chuva provável na janela (76%)",
+      "brisa marítima fraca contrária na chegada (NE 25 km/h)"
+     ],
+     "janela": "12:00 às 13:00",
+     "horas": 1,
+     "subida_media": 0.7,
+     "vel_cross_ar": 13,
+     "rota_km": 120,
+     "dist_est_km": 36,
+     "razao": 0.3,
+     "direcao_voo": null,
+     "cauda_media": 23,
+     "teto_min_agl": 39,
+     "base_min_msl": 400,
+     "rampa": {
+      "dir": "N",
+      "kmh": 21.8,
+      "rajada": 37.8,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 6,
+       "card": "N",
+       "kmh": 6
+      },
+      {
+       "nivel": "925 hPa (~762 m)",
+       "dir": 358,
+       "card": "N",
+       "kmh": 20
+      },
+      {
+       "nivel": "850 hPa (~1494 m)",
+       "dir": 331,
+       "card": "NW",
+       "kmh": 38
+      },
+      {
+       "nivel": "800 hPa (~2011 m)",
+       "dir": 310,
+       "card": "NW",
+       "kmh": 34
+      },
+      {
+       "nivel": "700 hPa (~3136 m)",
+       "dir": 302,
+       "card": "NW",
+       "kmh": 30
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Ninho das Águias",
+       "elev": 678,
+       "rumo": 114,
+       "subida": 0.7,
+       "teto_msl": 717,
+       "teto_agl": 39,
+       "base_msl": 1040,
+       "vento_kmh": 33,
+       "vento_dir": 333,
+       "vento_card": "NW",
+       "cauda": 26,
+       "traves": 20,
+       "cape_max": 1735,
+       "li_min": -5.5,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 74,
+       "chuva_mm": 5.5,
+       "brisa": null
+      },
+      {
+       "nome": "Ninho das Águias→Praia (Nin_Praia002) 33%",
+       "elev": 58,
+       "rumo": 114,
+       "subida": 0.7,
+       "teto_msl": 224,
+       "teto_agl": 166,
+       "base_msl": 614,
+       "vento_kmh": 31,
+       "vento_dir": 334,
+       "vento_card": "NW",
+       "cauda": 24,
+       "traves": 20,
+       "cape_max": 2125,
+       "li_min": -4.7,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 73,
+       "chuva_mm": 3.1,
+       "brisa": null
+      },
+      {
+       "nome": "Ninho das Águias→Praia (Nin_Praia002) 67%",
+       "elev": 362,
+       "rumo": 114,
+       "subida": 0.7,
+       "teto_msl": 561,
+       "teto_agl": 199,
+       "base_msl": 968,
+       "vento_kmh": 26,
+       "vento_dir": 338,
+       "vento_card": "N",
+       "cauda": 19,
+       "traves": 18,
+       "cape_max": 1390,
+       "li_min": -4.6,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 76,
+       "chuva_mm": 0.5,
+       "brisa": null
+      },
+      {
+       "nome": "Praia (Nin_Praia002)",
+       "elev": 0,
+       "rumo": 114,
+       "subida": 0.7,
+       "teto_msl": 63,
+       "teto_agl": 63,
+       "base_msl": 400,
+       "vento_kmh": 27,
+       "vento_dir": 329,
+       "vento_card": "NW",
+       "cauda": 22,
+       "traves": 15,
+       "cape_max": 260,
+       "li_min": -2.5,
+       "estab": "Moderado",
+       "sobredes": "Baixo",
+       "chuva_prob": 60,
+       "chuva_mm": 0.2,
+       "brisa": {
+        "kmh": 25,
+        "card": "NE",
+        "contra": 11
+       }
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-14": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento forte demais para decolar com segurança: NW 23.9 km/h, máx. 38.6, rajada 58.1 km/h",
+      "vento forte demais para parapente na camada de voo (60 km/h)",
+      "teto baixo em parte da rota (0 m acima do terreno)",
+      "atmosfera instável (CAPE até 1065 J/kg)",
+      "risco alto de sobredesenvolvimento",
+      "chuva provável na janela (86%)"
+     ],
+     "janela": "11:00 às 15:00",
+     "horas": 4,
+     "subida_media": 0.7,
+     "vel_cross_ar": 14,
+     "rota_km": 120,
+     "dist_est_km": 260,
+     "razao": 2.17,
+     "direcao_voo": null,
+     "cauda_media": 52,
+     "teto_min_agl": 0,
+     "base_min_msl": 312,
+     "rampa": {
+      "dir": "NW",
+      "kmh": 23.9,
+      "rajada": 58.1,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 325,
+       "card": "NW",
+       "kmh": 9
+      },
+      {
+       "nivel": "925 hPa (~737 m)",
+       "dir": 318,
+       "card": "NW",
+       "kmh": 25
+      },
+      {
+       "nivel": "850 hPa (~1469 m)",
+       "dir": 309,
+       "card": "NW",
+       "kmh": 40
+      },
+      {
+       "nivel": "800 hPa (~1987 m)",
+       "dir": 302,
+       "card": "NW",
+       "kmh": 51
+      },
+      {
+       "nivel": "700 hPa (~3116 m)",
+       "dir": 299,
+       "card": "NW",
+       "kmh": 64
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Ninho das Águias",
+       "elev": 678,
+       "rumo": 114,
+       "subida": 0.8,
+       "teto_msl": 774,
+       "teto_agl": 96,
+       "base_msl": 1128,
+       "vento_kmh": 45,
+       "vento_dir": 310,
+       "vento_card": "NW",
+       "cauda": 43,
+       "traves": 12,
+       "cape_max": 1065,
+       "li_min": -7.1,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 86,
+       "chuva_mm": 8.3,
+       "brisa": null
+      },
+      {
+       "nome": "Ninho das Águias→Praia (Nin_Praia002) 33%",
+       "elev": 58,
+       "rumo": 114,
+       "subida": 0.9,
+       "teto_msl": 329,
+       "teto_agl": 271,
+       "base_msl": 774,
+       "vento_kmh": 53,
+       "vento_dir": 302,
+       "vento_card": "NW",
+       "cauda": 53,
+       "traves": 7,
+       "cape_max": 1040,
+       "li_min": -6.5,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 84,
+       "chuva_mm": 4.6,
+       "brisa": null
+      },
+      {
+       "nome": "Ninho das Águias→Praia (Nin_Praia002) 67%",
+       "elev": 362,
+       "rumo": 114,
+       "subida": 0.8,
+       "teto_msl": 538,
+       "teto_agl": 176,
+       "base_msl": 978,
+       "vento_kmh": 60,
+       "vento_dir": 301,
+       "vento_card": "NW",
+       "cauda": 59,
+       "traves": 7,
+       "cape_max": 885,
+       "li_min": -5.2,
+       "estab": "Instável",
+       "sobredes": "Moderado",
+       "chuva_prob": 80,
+       "chuva_mm": 6.7,
+       "brisa": null
+      },
+      {
+       "nome": "Praia (Nin_Praia002)",
+       "elev": 0,
+       "rumo": 114,
+       "subida": 0.4,
+       "teto_msl": 0,
+       "teto_agl": 0,
+       "base_msl": 312,
+       "vento_kmh": 51,
+       "vento_dir": 297,
+       "vento_card": "NW",
+       "cauda": 51,
+       "traves": 2,
+       "cape_max": 885,
+       "li_min": -2.2,
+       "estab": "Moderado",
+       "sobredes": "Alto",
+       "chuva_prob": 75,
+       "chuva_mm": 3.8,
+       "brisa": {
+        "kmh": 8,
+        "card": "NE",
+        "contra": 4
+       }
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-15": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento forte demais para parapente na camada de voo (42 km/h)",
+      "teto baixo em parte da rota (0 m acima do terreno)",
+      "atmosfera instável (CAPE até 825 J/kg)",
+      "risco moderado de sobredesenvolvimento",
+      "chuva provável na janela (66%)"
+     ],
+     "janela": "11:00 às 15:00",
+     "horas": 4,
+     "subida_media": 0.7,
+     "vel_cross_ar": 13,
+     "rota_km": 120,
+     "dist_est_km": 194,
+     "razao": 1.62,
+     "direcao_voo": null,
+     "cauda_media": 35,
+     "teto_min_agl": 0,
+     "base_min_msl": 331,
+     "rampa": {
+      "dir": "NW",
+      "kmh": 13.3,
+      "rajada": 27.6,
+      "risco": "green"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 300,
+       "card": "NW",
+       "kmh": 6
+      },
+      {
+       "nivel": "925 hPa (~729 m)",
+       "dir": 311,
+       "card": "NW",
+       "kmh": 16
+      },
+      {
+       "nivel": "850 hPa (~1457 m)",
+       "dir": 298,
+       "card": "NW",
+       "kmh": 28
+      },
+      {
+       "nivel": "800 hPa (~1974 m)",
+       "dir": 294,
+       "card": "NW",
+       "kmh": 28
+      },
+      {
+       "nivel": "700 hPa (~3098 m)",
+       "dir": 286,
+       "card": "W",
+       "kmh": 28
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Ninho das Águias",
+       "elev": 678,
+       "rumo": 114,
+       "subida": 0.8,
+       "teto_msl": 678,
+       "teto_agl": 0,
+       "base_msl": 953,
+       "vento_kmh": 26,
+       "vento_dir": 301,
+       "vento_card": "NW",
+       "cauda": 26,
+       "traves": 3,
+       "cape_max": 735,
+       "li_min": -4.0,
+       "estab": "Instável",
+       "sobredes": "Baixo",
+       "chuva_prob": 66,
+       "chuva_mm": 2.9,
+       "brisa": null
+      },
+      {
+       "nome": "Ninho das Águias→Praia (Nin_Praia002) 33%",
+       "elev": 58,
+       "rumo": 114,
+       "subida": 0.8,
+       "teto_msl": 78,
+       "teto_agl": 20,
+       "base_msl": 392,
+       "vento_kmh": 35,
+       "vento_dir": 297,
+       "vento_card": "NW",
+       "cauda": 35,
+       "traves": 2,
+       "cape_max": 765,
+       "li_min": -3.2,
+       "estab": "Moderado",
+       "sobredes": "Baixo",
+       "chuva_prob": 60,
+       "chuva_mm": 1.7,
+       "brisa": null
+      },
+      {
+       "nome": "Ninho das Águias→Praia (Nin_Praia002) 67%",
+       "elev": 362,
+       "rumo": 114,
+       "subida": 0.6,
+       "teto_msl": 362,
+       "teto_agl": 0,
+       "base_msl": 574,
+       "vento_kmh": 38,
+       "vento_dir": 293,
+       "vento_card": "NW",
+       "cauda": 38,
+       "traves": -1,
+       "cape_max": 825,
+       "li_min": -2.4,
+       "estab": "Moderado",
+       "sobredes": "Moderado",
+       "chuva_prob": 66,
+       "chuva_mm": 6.0,
+       "brisa": null
+      },
+      {
+       "nome": "Praia (Nin_Praia002)",
+       "elev": 0,
+       "rumo": 114,
+       "subida": 0.6,
+       "teto_msl": 18,
+       "teto_agl": 18,
+       "base_msl": 331,
+       "vento_kmh": 42,
+       "vento_dir": 287,
+       "vento_card": "W",
+       "cauda": 42,
+       "traves": -6,
+       "cape_max": 760,
+       "li_min": -1.3,
+       "estab": "Moderado",
+       "sobredes": "Baixo",
+       "chuva_prob": 38,
+       "chuva_mm": 4.1,
+       "brisa": {
+        "kmh": 7,
+        "card": "SW",
+        "contra": -2
+       }
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    }
+   }
+  },
+  "SAPIRANGA_PRAIA": {
+   "nome": "Sapiranga → Praia",
+   "obs": "",
+   "dias": {
+    "2026-12-09": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento fora do quadrante da decolagem: NE 14.6 km/h, máx. 18.2, rajada 30.8 km/h",
+      "vento forte demais para parapente na camada de voo (42 km/h)",
+      "vento de través de 40 km/h na rota",
+      "teto baixo em parte da rota (0 m acima do terreno)",
+      "instabilidade moderada (CAPE até 1140 J/kg)",
+      "risco alto de sobredesenvolvimento",
+      "chuva provável na janela (80%)",
+      "brisa marítima contrária na chegada (NE 28 km/h à tarde)"
+     ],
+     "janela": "11:00 às 14:00",
+     "horas": 3,
+     "subida_media": 0.7,
+     "vel_cross_ar": 13,
+     "rota_km": 93,
+     "dist_est_km": 70,
+     "razao": 0.75,
+     "direcao_voo": null,
+     "cauda_media": 10,
+     "teto_min_agl": 0,
+     "base_min_msl": 243,
+     "rampa": {
+      "dir": "NE",
+      "kmh": 14.6,
+      "rajada": 30.8,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 65,
+       "card": "NE",
+       "kmh": 7
+      },
+      {
+       "nivel": "925 hPa (~773 m)",
+       "dir": 13,
+       "card": "N",
+       "kmh": 20
+      },
+      {
+       "nivel": "850 hPa (~1499 m)",
+       "dir": 354,
+       "card": "N",
+       "kmh": 48
+      },
+      {
+       "nivel": "800 hPa (~2015 m)",
+       "dir": 344,
+       "card": "N",
+       "kmh": 43
+      },
+      {
+       "nivel": "700 hPa (~3132 m)",
+       "dir": 346,
+       "card": "N",
+       "kmh": 31
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 103,
+       "subida": 0.7,
+       "teto_msl": 734,
+       "teto_agl": 195,
+       "base_msl": 1139,
+       "vento_kmh": 42,
+       "vento_dir": 357,
+       "vento_card": "N",
+       "cauda": 12,
+       "traves": 40,
+       "cape_max": 660,
+       "li_min": -2.0,
+       "estab": "Moderado",
+       "sobredes": "Baixo",
+       "chuva_prob": 74,
+       "chuva_mm": 1.4,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia002",
+       "elev": 21,
+       "rumo": 103,
+       "subida": 0.6,
+       "teto_msl": 113,
+       "teto_agl": 92,
+       "base_msl": 490,
+       "vento_kmh": 37,
+       "vento_dir": 355,
+       "vento_card": "N",
+       "cauda": 12,
+       "traves": 35,
+       "cape_max": 1140,
+       "li_min": -3.8,
+       "estab": "Moderado",
+       "sobredes": "Alto",
+       "chuva_prob": 66,
+       "chuva_mm": 4.8,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia002",
+       "elev": 21,
+       "rumo": 114,
+       "subida": 0.6,
+       "teto_msl": 113,
+       "teto_agl": 92,
+       "base_msl": 490,
+       "vento_kmh": 37,
+       "vento_dir": 355,
+       "vento_card": "N",
+       "cauda": 18,
+       "traves": 32,
+       "cape_max": 1140,
+       "li_min": -3.8,
+       "estab": "Moderado",
+       "sobredes": "Alto",
+       "chuva_prob": 66,
+       "chuva_mm": 4.8,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia003",
+       "elev": 0,
+       "rumo": 114,
+       "subida": 0.7,
+       "teto_msl": 0,
+       "teto_agl": 0,
+       "base_msl": 281,
+       "vento_kmh": 33,
+       "vento_dir": 1,
+       "vento_card": "N",
+       "cauda": 13,
+       "traves": 31,
+       "cape_max": 275,
+       "li_min": -1.4,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 80,
+       "chuva_mm": 4.5,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia003",
+       "elev": 0,
+       "rumo": 97,
+       "subida": 0.7,
+       "teto_msl": 0,
+       "teto_agl": 0,
+       "base_msl": 281,
+       "vento_kmh": 33,
+       "vento_dir": 1,
+       "vento_card": "N",
+       "cauda": 4,
+       "traves": 33,
+       "cape_max": 275,
+       "li_min": -1.4,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 80,
+       "chuva_mm": 4.5,
+       "brisa": null
+      },
+      {
+       "nome": "Praia (Sap_Praia004)",
+       "elev": 6,
+       "rumo": 97,
+       "subida": 0.7,
+       "teto_msl": 6,
+       "teto_agl": 0,
+       "base_msl": 243,
+       "vento_kmh": 36,
+       "vento_dir": 2,
+       "vento_card": "N",
+       "cauda": 3,
+       "traves": 35,
+       "cape_max": 200,
+       "li_min": -0.9,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 74,
+       "chuva_mm": 5.5,
+       "brisa": {
+        "kmh": 28,
+        "card": "NE",
+        "contra": 21
+       }
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-10": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento forte demais para decolar com segurança: NW 26.6 km/h, máx. 28.2, rajada 46.2 km/h",
+      "vento forte demais para parapente na camada de voo (62 km/h)",
+      "teto baixo em parte da rota (609 m acima do terreno)",
+      "atmosfera instável (CAPE até 2200 J/kg)",
+      "risco alto de sobredesenvolvimento"
+     ],
+     "janela": "11:00 às 16:00",
+     "horas": 5,
+     "subida_media": 1.0,
+     "vel_cross_ar": 17,
+     "rota_km": 93,
+     "dist_est_km": 378,
+     "razao": 4.09,
+     "direcao_voo": null,
+     "cauda_media": 59,
+     "teto_min_agl": 609,
+     "base_min_msl": 1237,
+     "rampa": {
+      "dir": "NW",
+      "kmh": 26.6,
+      "rajada": 46.2,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 291,
+       "card": "W",
+       "kmh": 20
+      },
+      {
+       "nivel": "925 hPa (~717 m)",
+       "dir": 301,
+       "card": "NW",
+       "kmh": 47
+      },
+      {
+       "nivel": "850 hPa (~1452 m)",
+       "dir": 302,
+       "card": "NW",
+       "kmh": 57
+      },
+      {
+       "nivel": "800 hPa (~1969 m)",
+       "dir": 289,
+       "card": "W",
+       "kmh": 66
+      },
+      {
+       "nivel": "700 hPa (~3089 m)",
+       "dir": 275,
+       "card": "W",
+       "kmh": 77
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 103,
+       "subida": 1.0,
+       "teto_msl": 1304,
+       "teto_agl": 765,
+       "base_msl": 2008,
+       "vento_kmh": 57,
+       "vento_dir": 297,
+       "vento_card": "NW",
+       "cauda": 56,
+       "traves": 14,
+       "cape_max": 1120,
+       "li_min": -5.5,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 10,
+       "chuva_mm": 0.0,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia002",
+       "elev": 21,
+       "rumo": 103,
+       "subida": 1.0,
+       "teto_msl": 839,
+       "teto_agl": 818,
+       "base_msl": 1571,
+       "vento_kmh": 60,
+       "vento_dir": 294,
+       "vento_card": "NW",
+       "cauda": 59,
+       "traves": 12,
+       "cape_max": 1470,
+       "li_min": -5.6,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 11,
+       "chuva_mm": 0.0,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia002",
+       "elev": 21,
+       "rumo": 114,
+       "subida": 1.0,
+       "teto_msl": 839,
+       "teto_agl": 818,
+       "base_msl": 1571,
+       "vento_kmh": 60,
+       "vento_dir": 294,
+       "vento_card": "NW",
+       "cauda": 60,
+       "traves": 0,
+       "cape_max": 1470,
+       "li_min": -5.6,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 11,
+       "chuva_mm": 0.0,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia003",
+       "elev": 0,
+       "rumo": 114,
+       "subida": 1.0,
+       "teto_msl": 748,
+       "teto_agl": 748,
+       "base_msl": 1444,
+       "vento_kmh": 62,
+       "vento_dir": 290,
+       "vento_card": "W",
+       "cauda": 62,
+       "traves": -5,
+       "cape_max": 1555,
+       "li_min": -5.2,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 7,
+       "chuva_mm": 0.0,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia003",
+       "elev": 0,
+       "rumo": 97,
+       "subida": 1.0,
+       "teto_msl": 748,
+       "teto_agl": 748,
+       "base_msl": 1444,
+       "vento_kmh": 62,
+       "vento_dir": 290,
+       "vento_card": "W",
+       "cauda": 60,
+       "traves": 14,
+       "cape_max": 1555,
+       "li_min": -5.2,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 7,
+       "chuva_mm": 0.0,
+       "brisa": null
+      },
+      {
+       "nome": "Praia (Sap_Praia004)",
+       "elev": 6,
+       "rumo": 97,
+       "subida": 1.0,
+       "teto_msl": 615,
+       "teto_agl": 609,
+       "base_msl": 1237,
+       "vento_kmh": 60,
+       "vento_dir": 290,
+       "vento_card": "W",
+       "cauda": 58,
+       "traves": 13,
+       "cape_max": 2200,
+       "li_min": -4.5,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 7,
+       "chuva_mm": 0.0,
+       "brisa": {
+        "kmh": 8,
+        "card": "W",
+        "contra": -8
+       }
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-11": {
+     "nota": 1.5,
+     "classe": "Fraco",
+     "motivos": [
+      "teto baixo em parte da rota (131 m acima do terreno)",
+      "chance de chuva na janela (54%)",
+      "brisa marítima fraca contrária na chegada (SE 11 km/h)"
+     ],
+     "janela": "11:00 às 13:00",
+     "horas": 2,
+     "subida_media": 0.7,
+     "vel_cross_ar": 13,
+     "rota_km": 93,
+     "dist_est_km": 49,
+     "razao": 0.53,
+     "direcao_voo": null,
+     "cauda_media": 12,
+     "teto_min_agl": 131,
+     "base_min_msl": 753,
+     "rampa": {
+      "dir": "SE",
+      "kmh": 7.9,
+      "rajada": 23.5,
+      "risco": "green"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 112,
+       "card": "E",
+       "kmh": 6
+      },
+      {
+       "nivel": "925 hPa (~768 m)",
+       "dir": 82,
+       "card": "E",
+       "kmh": 6
+      },
+      {
+       "nivel": "850 hPa (~1485 m)",
+       "dir": 1,
+       "card": "N",
+       "kmh": 12
+      },
+      {
+       "nivel": "800 hPa (~1994 m)",
+       "dir": 327,
+       "card": "NW",
+       "kmh": 20
+      },
+      {
+       "nivel": "700 hPa (~3107 m)",
+       "dir": 286,
+       "card": "W",
+       "kmh": 17
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 103,
+       "subida": 0.6,
+       "teto_msl": 670,
+       "teto_agl": 131,
+       "base_msl": 1067,
+       "vento_kmh": 8,
+       "vento_dir": 338,
+       "vento_card": "N",
+       "cauda": 4,
+       "traves": 6,
+       "cape_max": 15,
+       "li_min": 1.8,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 54,
+       "chuva_mm": 2.9,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia002",
+       "elev": 21,
+       "rumo": 103,
+       "subida": 0.7,
+       "teto_msl": 317,
+       "teto_agl": 296,
+       "base_msl": 780,
+       "vento_kmh": 8,
+       "vento_dir": 317,
+       "vento_card": "NW",
+       "cauda": 7,
+       "traves": 4,
+       "cape_max": 25,
+       "li_min": 4.6,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 28,
+       "chuva_mm": 1.1,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia002",
+       "elev": 21,
+       "rumo": 114,
+       "subida": 0.7,
+       "teto_msl": 317,
+       "teto_agl": 296,
+       "base_msl": 780,
+       "vento_kmh": 8,
+       "vento_dir": 317,
+       "vento_card": "NW",
+       "cauda": 7,
+       "traves": 3,
+       "cape_max": 25,
+       "li_min": 4.6,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 28,
+       "chuva_mm": 1.1,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia003",
+       "elev": 0,
+       "rumo": 114,
+       "subida": 0.7,
+       "teto_msl": 378,
+       "teto_agl": 378,
+       "base_msl": 903,
+       "vento_kmh": 16,
+       "vento_dir": 293,
+       "vento_card": "NW",
+       "cauda": 16,
+       "traves": 0,
+       "cape_max": 40,
+       "li_min": 4.7,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 24,
+       "chuva_mm": 0.5,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia003",
+       "elev": 0,
+       "rumo": 97,
+       "subida": 0.7,
+       "teto_msl": 378,
+       "teto_agl": 378,
+       "base_msl": 903,
+       "vento_kmh": 16,
+       "vento_dir": 293,
+       "vento_card": "NW",
+       "cauda": 16,
+       "traves": 5,
+       "cape_max": 40,
+       "li_min": 4.7,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 24,
+       "chuva_mm": 0.5,
+       "brisa": null
+      },
+      {
+       "nome": "Praia (Sap_Praia004)",
+       "elev": 6,
+       "rumo": 97,
+       "subida": 0.6,
+       "teto_msl": 191,
+       "teto_agl": 185,
+       "base_msl": 753,
+       "vento_kmh": 21,
+       "vento_dir": 292,
+       "vento_card": "W",
+       "cauda": 20,
+       "traves": 5,
+       "cape_max": 25,
+       "li_min": 5.8,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 20,
+       "chuva_mm": 0.8,
+       "brisa": {
+        "kmh": 11,
+        "card": "SE",
+        "contra": 10
+       }
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       1.5
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-12": {
+     "nota": 0.9,
+     "classe": "Fraco",
+     "motivos": [
+      "vento na decolagem no limite (intensidade ou direção): E 8.0 km/h, máx. 9.7, rajada 15.8 km/h",
+      "vento de través de 20 km/h na rota",
+      "teto baixo em parte da rota (90 m acima do terreno)",
+      "chance de chuva na janela (31%)",
+      "brisa marítima contrária na chegada (NE 21 km/h à tarde)"
+     ],
+     "janela": "11:00 às 15:00",
+     "horas": 4,
+     "subida_media": 0.7,
+     "vel_cross_ar": 14,
+     "rota_km": 93,
+     "dist_est_km": 69,
+     "razao": 0.74,
+     "direcao_voo": null,
+     "cauda_media": 4,
+     "teto_min_agl": 90,
+     "base_min_msl": 447,
+     "rampa": {
+      "dir": "E",
+      "kmh": 8.0,
+      "rajada": 15.8,
+      "risco": "yellow"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 148,
+       "card": "SE",
+       "kmh": 6
+      },
+      {
+       "nivel": "925 hPa (~773 m)",
+       "dir": 79,
+       "card": "E",
+       "kmh": 6
+      },
+      {
+       "nivel": "850 hPa (~1497 m)",
+       "dir": 354,
+       "card": "N",
+       "kmh": 16
+      },
+      {
+       "nivel": "800 hPa (~2013 m)",
+       "dir": 329,
+       "card": "NW",
+       "kmh": 22
+      },
+      {
+       "nivel": "700 hPa (~3133 m)",
+       "dir": 294,
+       "card": "NW",
+       "kmh": 22
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 103,
+       "subida": 0.7,
+       "teto_msl": 693,
+       "teto_agl": 154,
+       "base_msl": 1076,
+       "vento_kmh": 15,
+       "vento_dir": 353,
+       "vento_card": "N",
+       "cauda": 5,
+       "traves": 14,
+       "cape_max": 140,
+       "li_min": -0.6,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 31,
+       "chuva_mm": 0.3,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia002",
+       "elev": 21,
+       "rumo": 103,
+       "subida": 0.8,
+       "teto_msl": 264,
+       "teto_agl": 243,
+       "base_msl": 699,
+       "vento_kmh": 16,
+       "vento_dir": 352,
+       "vento_card": "N",
+       "cauda": 6,
+       "traves": 15,
+       "cape_max": 215,
+       "li_min": -0.2,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 22,
+       "chuva_mm": 0.0,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia002",
+       "elev": 21,
+       "rumo": 114,
+       "subida": 0.8,
+       "teto_msl": 264,
+       "teto_agl": 243,
+       "base_msl": 699,
+       "vento_kmh": 16,
+       "vento_dir": 352,
+       "vento_card": "N",
+       "cauda": 8,
+       "traves": 13,
+       "cape_max": 215,
+       "li_min": -0.2,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 22,
+       "chuva_mm": 0.0,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia003",
+       "elev": 0,
+       "rumo": 114,
+       "subida": 0.7,
+       "teto_msl": 113,
+       "teto_agl": 113,
+       "base_msl": 475,
+       "vento_kmh": 19,
+       "vento_dir": 9,
+       "vento_card": "N",
+       "cauda": 5,
+       "traves": 18,
+       "cape_max": 10,
+       "li_min": 2.1,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 19,
+       "chuva_mm": 0.5,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia003",
+       "elev": 0,
+       "rumo": 97,
+       "subida": 0.7,
+       "teto_msl": 113,
+       "teto_agl": 113,
+       "base_msl": 475,
+       "vento_kmh": 19,
+       "vento_dir": 9,
+       "vento_card": "N",
+       "cauda": -1,
+       "traves": 19,
+       "cape_max": 10,
+       "li_min": 2.1,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 19,
+       "chuva_mm": 0.5,
+       "brisa": null
+      },
+      {
+       "nome": "Praia (Sap_Praia004)",
+       "elev": 6,
+       "rumo": 97,
+       "subida": 0.7,
+       "teto_msl": 96,
+       "teto_agl": 90,
+       "base_msl": 447,
+       "vento_kmh": 20,
+       "vento_dir": 13,
+       "vento_card": "N",
+       "cauda": -2,
+       "traves": 20,
+       "cape_max": 20,
+       "li_min": 1.5,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 20,
+       "chuva_mm": 0.9,
+       "brisa": {
+        "kmh": 21,
+        "card": "NE",
+        "contra": 17
+       }
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.9
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-13": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento fora do quadrante da decolagem: N 10.5 km/h, máx. 13.1, rajada 22.5 km/h",
+      "vento moderado a forte na camada de voo (30 km/h)",
+      "vento de través de 25 km/h na rota",
+      "teto baixo em parte da rota (59 m acima do terreno)",
+      "atmosfera instável (CAPE até 1860 J/kg)",
+      "risco alto de sobredesenvolvimento",
+      "chuva provável na janela (75%)",
+      "brisa marítima contrária na chegada (NE 25 km/h à tarde)"
+     ],
+     "janela": "12:00 às 13:00",
+     "horas": 1,
+     "subida_media": 0.7,
+     "vel_cross_ar": 13,
+     "rota_km": 93,
+     "dist_est_km": 31,
+     "razao": 0.34,
+     "direcao_voo": null,
+     "cauda_media": 18,
+     "teto_min_agl": 59,
+     "base_min_msl": 400,
+     "rampa": {
+      "dir": "N",
+      "kmh": 10.5,
+      "rajada": 22.5,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 359,
+       "card": "N",
+       "kmh": 2
+      },
+      {
+       "nivel": "925 hPa (~762 m)",
+       "dir": 353,
+       "card": "N",
+       "kmh": 17
+      },
+      {
+       "nivel": "850 hPa (~1493 m)",
+       "dir": 325,
+       "card": "NW",
+       "kmh": 40
+      },
+      {
+       "nivel": "800 hPa (~2011 m)",
+       "dir": 310,
+       "card": "NW",
+       "kmh": 29
+      },
+      {
+       "nivel": "700 hPa (~3136 m)",
+       "dir": 302,
+       "card": "NW",
+       "kmh": 30
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 103,
+       "subida": 0.7,
+       "teto_msl": 709,
+       "teto_agl": 170,
+       "base_msl": 1102,
+       "vento_kmh": 30,
+       "vento_dir": 331,
+       "vento_card": "NW",
+       "cauda": 20,
+       "traves": 22,
+       "cape_max": 1860,
+       "li_min": -4.8,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 74,
+       "chuva_mm": 3.0,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia002",
+       "elev": 21,
+       "rumo": 103,
+       "subida": 0.7,
+       "teto_msl": 280,
+       "teto_agl": 259,
+       "base_msl": 765,
+       "vento_kmh": 29,
+       "vento_dir": 341,
+       "vento_card": "N",
+       "cauda": 16,
+       "traves": 25,
+       "cape_max": 1595,
+       "li_min": -5.3,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 75,
+       "chuva_mm": 1.9,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia002",
+       "elev": 21,
+       "rumo": 114,
+       "subida": 0.7,
+       "teto_msl": 280,
+       "teto_agl": 259,
+       "base_msl": 765,
+       "vento_kmh": 29,
+       "vento_dir": 341,
+       "vento_card": "N",
+       "cauda": 20,
+       "traves": 21,
+       "cape_max": 1595,
+       "li_min": -5.3,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 75,
+       "chuva_mm": 1.9,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia003",
+       "elev": 0,
+       "rumo": 114,
+       "subida": 0.7,
+       "teto_msl": 100,
+       "teto_agl": 100,
+       "base_msl": 456,
+       "vento_kmh": 28,
+       "vento_dir": 332,
+       "vento_card": "NW",
+       "cauda": 22,
+       "traves": 17,
+       "cape_max": 510,
+       "li_min": -4.6,
+       "estab": "Instável",
+       "sobredes": "Baixo",
+       "chuva_prob": 64,
+       "chuva_mm": 0.7,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia003",
+       "elev": 0,
+       "rumo": 97,
+       "subida": 0.7,
+       "teto_msl": 100,
+       "teto_agl": 100,
+       "base_msl": 456,
+       "vento_kmh": 28,
+       "vento_dir": 332,
+       "vento_card": "NW",
+       "cauda": 16,
+       "traves": 23,
+       "cape_max": 510,
+       "li_min": -4.6,
+       "estab": "Instável",
+       "sobredes": "Baixo",
+       "chuva_prob": 64,
+       "chuva_mm": 0.7,
+       "brisa": null
+      },
+      {
+       "nome": "Praia (Sap_Praia004)",
+       "elev": 6,
+       "rumo": 97,
+       "subida": 0.7,
+       "teto_msl": 65,
+       "teto_agl": 59,
+       "base_msl": 400,
+       "vento_kmh": 27,
+       "vento_dir": 332,
+       "vento_card": "NW",
+       "cauda": 15,
+       "traves": 22,
+       "cape_max": 330,
+       "li_min": -2.8,
+       "estab": "Moderado",
+       "sobredes": "Baixo",
+       "chuva_prob": 62,
+       "chuva_mm": 0.2,
+       "brisa": {
+        "kmh": 25,
+        "card": "NE",
+        "contra": 18
+       }
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-14": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento fora do quadrante da decolagem: NW 15.4 km/h, máx. 20.5, rajada 32.5 km/h",
+      "vento forte demais para parapente na camada de voo (63 km/h)",
+      "vento de través de 21 km/h na rota",
+      "teto baixo em parte da rota (0 m acima do terreno)",
+      "atmosfera instável (CAPE até 1255 J/kg)",
+      "risco alto de sobredesenvolvimento",
+      "chuva provável na janela (84%)"
+     ],
+     "janela": "12:00 às 15:00",
+     "horas": 3,
+     "subida_media": 0.5,
+     "vel_cross_ar": 11,
+     "rota_km": 93,
+     "dist_est_km": 199,
+     "razao": 2.15,
+     "direcao_voo": null,
+     "cauda_media": 55,
+     "teto_min_agl": 0,
+     "base_min_msl": 344,
+     "rampa": {
+      "dir": "NW",
+      "kmh": 15.4,
+      "rajada": 32.5,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 307,
+       "card": "NW",
+       "kmh": 10
+      },
+      {
+       "nivel": "925 hPa (~734 m)",
+       "dir": 309,
+       "card": "NW",
+       "kmh": 26
+      },
+      {
+       "nivel": "850 hPa (~1466 m)",
+       "dir": 302,
+       "card": "NW",
+       "kmh": 46
+      },
+      {
+       "nivel": "800 hPa (~1987 m)",
+       "dir": 296,
+       "card": "NW",
+       "kmh": 61
+      },
+      {
+       "nivel": "700 hPa (~3116 m)",
+       "dir": 294,
+       "card": "NW",
+       "kmh": 66
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 103,
+       "subida": 0.8,
+       "teto_msl": 771,
+       "teto_agl": 232,
+       "base_msl": 1195,
+       "vento_kmh": 50,
+       "vento_dir": 301,
+       "vento_card": "NW",
+       "cauda": 47,
+       "traves": 15,
+       "cape_max": 905,
+       "li_min": -6.3,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 84,
+       "chuva_mm": 3.6,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia002",
+       "elev": 21,
+       "rumo": 103,
+       "subida": 0.5,
+       "teto_msl": 47,
+       "teto_agl": 26,
+       "base_msl": 715,
+       "vento_kmh": 63,
+       "vento_dir": 298,
+       "vento_card": "NW",
+       "cauda": 60,
+       "traves": 17,
+       "cape_max": 1255,
+       "li_min": -4.5,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 82,
+       "chuva_mm": 2.9,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia002",
+       "elev": 21,
+       "rumo": 114,
+       "subida": 0.5,
+       "teto_msl": 47,
+       "teto_agl": 26,
+       "base_msl": 715,
+       "vento_kmh": 63,
+       "vento_dir": 298,
+       "vento_card": "NW",
+       "cauda": 62,
+       "traves": 5,
+       "cape_max": 1255,
+       "li_min": -4.5,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 82,
+       "chuva_mm": 2.9,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia003",
+       "elev": 0,
+       "rumo": 114,
+       "subida": 0.5,
+       "teto_msl": 17,
+       "teto_agl": 17,
+       "base_msl": 494,
+       "vento_kmh": 55,
+       "vento_dir": 297,
+       "vento_card": "NW",
+       "cauda": 55,
+       "traves": 3,
+       "cape_max": 1105,
+       "li_min": -4.5,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 82,
+       "chuva_mm": 4.2,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia003",
+       "elev": 0,
+       "rumo": 97,
+       "subida": 0.5,
+       "teto_msl": 17,
+       "teto_agl": 17,
+       "base_msl": 494,
+       "vento_kmh": 55,
+       "vento_dir": 297,
+       "vento_card": "NW",
+       "cauda": 52,
+       "traves": 19,
+       "cape_max": 1105,
+       "li_min": -4.5,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 82,
+       "chuva_mm": 4.2,
+       "brisa": null
+      },
+      {
+       "nome": "Praia (Sap_Praia004)",
+       "elev": 6,
+       "rumo": 97,
+       "subida": 0.4,
+       "teto_msl": 6,
+       "teto_agl": 0,
+       "base_msl": 344,
+       "vento_kmh": 59,
+       "vento_dir": 298,
+       "vento_card": "NW",
+       "cauda": 55,
+       "traves": 21,
+       "cape_max": 915,
+       "li_min": -2.3,
+       "estab": "Moderado",
+       "sobredes": "Alto",
+       "chuva_prob": 79,
+       "chuva_mm": 4.0,
+       "brisa": {
+        "kmh": 8,
+        "card": "NE",
+        "contra": 6
+       }
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-15": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento forte demais para parapente na camada de voo (43 km/h)",
+      "teto baixo em parte da rota (0 m acima do terreno)",
+      "instabilidade moderada (CAPE até 970 J/kg)",
+      "risco alto de sobredesenvolvimento",
+      "chuva provável na janela (64%)"
+     ],
+     "janela": "12:00 às 15:00",
+     "horas": 3,
+     "subida_media": 0.7,
+     "vel_cross_ar": 14,
+     "rota_km": 93,
+     "dist_est_km": 156,
+     "razao": 1.69,
+     "direcao_voo": null,
+     "cauda_media": 38,
+     "teto_min_agl": 0,
+     "base_min_msl": 250,
+     "rampa": {
+      "dir": "NW",
+      "kmh": 10.3,
+      "rajada": 25.6,
+      "risco": "green"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 263,
+       "card": "W",
+       "kmh": 7
+      },
+      {
+       "nivel": "925 hPa (~726 m)",
+       "dir": 294,
+       "card": "NW",
+       "kmh": 17
+      },
+      {
+       "nivel": "850 hPa (~1454 m)",
+       "dir": 294,
+       "card": "NW",
+       "kmh": 37
+      },
+      {
+       "nivel": "800 hPa (~1971 m)",
+       "dir": 294,
+       "card": "NW",
+       "kmh": 37
+      },
+      {
+       "nivel": "700 hPa (~3095 m)",
+       "dir": 294,
+       "card": "NW",
+       "kmh": 30
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 103,
+       "subida": 0.8,
+       "teto_msl": 541,
+       "teto_agl": 2,
+       "base_msl": 845,
+       "vento_kmh": 33,
+       "vento_dir": 295,
+       "vento_card": "NW",
+       "cauda": 32,
+       "traves": 7,
+       "cape_max": 730,
+       "li_min": -2.9,
+       "estab": "Moderado",
+       "sobredes": "Baixo",
+       "chuva_prob": 64,
+       "chuva_mm": 2.9,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia002",
+       "elev": 21,
+       "rumo": 103,
+       "subida": 0.8,
+       "teto_msl": 39,
+       "teto_agl": 18,
+       "base_msl": 352,
+       "vento_kmh": 36,
+       "vento_dir": 293,
+       "vento_card": "NW",
+       "cauda": 36,
+       "traves": 6,
+       "cape_max": 970,
+       "li_min": -2.5,
+       "estab": "Moderado",
+       "sobredes": "Alto",
+       "chuva_prob": 57,
+       "chuva_mm": 2.0,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia002",
+       "elev": 21,
+       "rumo": 114,
+       "subida": 0.8,
+       "teto_msl": 39,
+       "teto_agl": 18,
+       "base_msl": 352,
+       "vento_kmh": 36,
+       "vento_dir": 293,
+       "vento_card": "NW",
+       "cauda": 36,
+       "traves": -1,
+       "cape_max": 970,
+       "li_min": -2.5,
+       "estab": "Moderado",
+       "sobredes": "Alto",
+       "chuva_prob": 57,
+       "chuva_mm": 2.0,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia003",
+       "elev": 0,
+       "rumo": 114,
+       "subida": 0.7,
+       "teto_msl": 0,
+       "teto_agl": 0,
+       "base_msl": 250,
+       "vento_kmh": 43,
+       "vento_dir": 287,
+       "vento_card": "W",
+       "cauda": 43,
+       "traves": -5,
+       "cape_max": 910,
+       "li_min": -2.1,
+       "estab": "Moderado",
+       "sobredes": "Alto",
+       "chuva_prob": 44,
+       "chuva_mm": 2.5,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia003",
+       "elev": 0,
+       "rumo": 97,
+       "subida": 0.7,
+       "teto_msl": 0,
+       "teto_agl": 0,
+       "base_msl": 250,
+       "vento_kmh": 43,
+       "vento_dir": 287,
+       "vento_card": "W",
+       "cauda": 43,
+       "traves": 7,
+       "cape_max": 910,
+       "li_min": -2.1,
+       "estab": "Moderado",
+       "sobredes": "Alto",
+       "chuva_prob": 44,
+       "chuva_mm": 2.5,
+       "brisa": null
+      },
+      {
+       "nome": "Praia (Sap_Praia004)",
+       "elev": 6,
+       "rumo": 97,
+       "subida": 0.6,
+       "teto_msl": 6,
+       "teto_agl": 0,
+       "base_msl": 306,
+       "vento_kmh": 40,
+       "vento_dir": 283,
+       "vento_card": "W",
+       "cauda": 40,
+       "traves": 4,
+       "cape_max": 760,
+       "li_min": -2.3,
+       "estab": "Moderado",
+       "sobredes": "Baixo",
+       "chuva_prob": 40,
+       "chuva_mm": 4.1,
+       "brisa": {
+        "kmh": 6,
+        "card": "SW",
+        "contra": -4
+       }
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    }
+   }
+  },
+  "NINHO_SAPIRANGA_BV": {
+   "nome": "Ninho das Águias → Sapiranga → Ninho (bate e volta)",
+   "obs": "",
+   "dias": {
+    "2026-12-09": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento forte demais para decolar com segurança: N 28.5 km/h, máx. 35.5, rajada 50.8 km/h",
+      "vento forte demais para parapente na camada de voo (45 km/h)",
+      "teto baixo em parte da rota (154 m acima do terreno)",
+      "instabilidade moderada (CAPE até 815 J/kg)",
+      "risco moderado de sobredesenvolvimento",
+      "chuva provável na janela (79%)"
+     ],
+     "janela": "11:00 às 15:00",
+     "horas": 4,
+     "subida_media": 0.7,
+     "vel_cross_ar": 13,
+     "rota_km": 68,
+     "dist_est_km": 0,
+     "razao": 0.0,
+     "direcao_voo": null,
+     "cauda_media": 0,
+     "teto_min_agl": 154,
+     "base_min_msl": 1092,
+     "rampa": {
+      "dir": "N",
+      "kmh": 28.5,
+      "rajada": 50.8,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 25,
+       "card": "NE",
+       "kmh": 7
+      },
+      {
+       "nivel": "925 hPa (~771 m)",
+       "dir": 14,
+       "card": "N",
+       "kmh": 27
+      },
+      {
+       "nivel": "850 hPa (~1498 m)",
+       "dir": 1,
+       "card": "N",
+       "kmh": 53
+      },
+      {
+       "nivel": "800 hPa (~2013 m)",
+       "dir": 349,
+       "card": "N",
+       "kmh": 45
+      },
+      {
+       "nivel": "700 hPa (~3131 m)",
+       "dir": 345,
+       "card": "N",
+       "kmh": 25
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Ninho das Águias",
+       "elev": 678,
+       "rumo": 146,
+       "subida": 0.7,
+       "teto_msl": 832,
+       "teto_agl": 154,
+       "base_msl": 1216,
+       "vento_kmh": 45,
+       "vento_dir": 358,
+       "vento_card": "N",
+       "cauda": 38,
+       "traves": 24,
+       "cape_max": 815,
+       "li_min": -2.6,
+       "estab": "Moderado",
+       "sobredes": "Moderado",
+       "chuva_prob": 71,
+       "chuva_mm": 1.2,
+       "brisa": null
+      },
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 146,
+       "subida": 0.7,
+       "teto_msl": 703,
+       "teto_agl": 164,
+       "base_msl": 1092,
+       "vento_kmh": 42,
+       "vento_dir": 358,
+       "vento_card": "N",
+       "cauda": 36,
+       "traves": 22,
+       "cape_max": 660,
+       "li_min": -2.0,
+       "estab": "Moderado",
+       "sobredes": "Baixo",
+       "chuva_prob": 79,
+       "chuva_mm": 1.4,
+       "brisa": null
+      },
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 326,
+       "subida": 0.7,
+       "teto_msl": 703,
+       "teto_agl": 164,
+       "base_msl": 1092,
+       "vento_kmh": 42,
+       "vento_dir": 358,
+       "vento_card": "N",
+       "cauda": -35,
+       "traves": -22,
+       "cape_max": 660,
+       "li_min": -2.0,
+       "estab": "Moderado",
+       "sobredes": "Baixo",
+       "chuva_prob": 79,
+       "chuva_mm": 1.4,
+       "brisa": null
+      },
+      {
+       "nome": "Ninho das Águias",
+       "elev": 678,
+       "rumo": 326,
+       "subida": 0.7,
+       "teto_msl": 832,
+       "teto_agl": 154,
+       "base_msl": 1216,
+       "vento_kmh": 45,
+       "vento_dir": 358,
+       "vento_card": "N",
+       "cauda": -38,
+       "traves": -24,
+       "cape_max": 815,
+       "li_min": -2.6,
+       "estab": "Moderado",
+       "sobredes": "Moderado",
+       "chuva_prob": 71,
+       "chuva_mm": 1.2,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-10": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento forte demais para decolar com segurança: NW 36.4 km/h, máx. 42.6, rajada 57.4 km/h",
+      "vento forte demais para parapente na camada de voo (57 km/h)",
+      "teto limitado em parte da rota (765 m acima do terreno)",
+      "atmosfera instável (CAPE até 1120 J/kg)",
+      "risco alto de sobredesenvolvimento"
+     ],
+     "janela": "11:00 às 16:00",
+     "horas": 5,
+     "subida_media": 1.0,
+     "vel_cross_ar": 17,
+     "rota_km": 68,
+     "dist_est_km": 0,
+     "razao": 0.0,
+     "direcao_voo": null,
+     "cauda_media": 0,
+     "teto_min_agl": 765,
+     "base_min_msl": 2008,
+     "rampa": {
+      "dir": "NW",
+      "kmh": 36.4,
+      "rajada": 57.4,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 301,
+       "card": "NW",
+       "kmh": 18
+      },
+      {
+       "nivel": "925 hPa (~721 m)",
+       "dir": 306,
+       "card": "NW",
+       "kmh": 38
+      },
+      {
+       "nivel": "850 hPa (~1456 m)",
+       "dir": 305,
+       "card": "NW",
+       "kmh": 46
+      },
+      {
+       "nivel": "800 hPa (~1973 m)",
+       "dir": 287,
+       "card": "W",
+       "kmh": 64
+      },
+      {
+       "nivel": "700 hPa (~3093 m)",
+       "dir": 272,
+       "card": "W",
+       "kmh": 69
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Ninho das Águias",
+       "elev": 678,
+       "rumo": 146,
+       "subida": 1.0,
+       "teto_msl": 1455,
+       "teto_agl": 777,
+       "base_msl": 2166,
+       "vento_kmh": 50,
+       "vento_dir": 298,
+       "vento_card": "NW",
+       "cauda": 44,
+       "traves": -24,
+       "cape_max": 1060,
+       "li_min": -5.3,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 10,
+       "chuva_mm": 0.0,
+       "brisa": null
+      },
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 146,
+       "subida": 1.0,
+       "teto_msl": 1304,
+       "teto_agl": 765,
+       "base_msl": 2008,
+       "vento_kmh": 57,
+       "vento_dir": 297,
+       "vento_card": "NW",
+       "cauda": 50,
+       "traves": -28,
+       "cape_max": 1120,
+       "li_min": -5.5,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 10,
+       "chuva_mm": 0.0,
+       "brisa": null
+      },
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 326,
+       "subida": 1.0,
+       "teto_msl": 1304,
+       "teto_agl": 765,
+       "base_msl": 2008,
+       "vento_kmh": 57,
+       "vento_dir": 297,
+       "vento_card": "NW",
+       "cauda": -50,
+       "traves": 28,
+       "cape_max": 1120,
+       "li_min": -5.5,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 10,
+       "chuva_mm": 0.0,
+       "brisa": null
+      },
+      {
+       "nome": "Ninho das Águias",
+       "elev": 678,
+       "rumo": 326,
+       "subida": 1.0,
+       "teto_msl": 1455,
+       "teto_agl": 777,
+       "base_msl": 2166,
+       "vento_kmh": 50,
+       "vento_dir": 298,
+       "vento_card": "NW",
+       "cauda": -44,
+       "traves": 24,
+       "cape_max": 1060,
+       "li_min": -5.3,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 10,
+       "chuva_mm": 0.0,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-11": {
+     "nota": 0.2,
+     "classe": "Fraco",
+     "motivos": [
+      "vento na decolagem no limite (intensidade ou direção): SE 7.4 km/h, máx. 10.7, rajada 16.4 km/h",
+      "teto baixo em parte da rota (47 m acima do terreno)",
+      "chuva provável na janela (65%)"
+     ],
+     "janela": "11:00 às 13:00",
+     "horas": 2,
+     "subida_media": 0.6,
+     "vel_cross_ar": 12,
+     "rota_km": 68,
+     "dist_est_km": 15,
+     "razao": 0.22,
+     "direcao_voo": null,
+     "cauda_media": 0,
+     "teto_min_agl": 47,
+     "base_min_msl": 1053,
+     "rampa": {
+      "dir": "SE",
+      "kmh": 7.4,
+      "rajada": 16.4,
+      "risco": "yellow"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 109,
+       "card": "E",
+       "kmh": 4
+      },
+      {
+       "nivel": "925 hPa (~765 m)",
+       "dir": 60,
+       "card": "NE",
+       "kmh": 5
+      },
+      {
+       "nivel": "850 hPa (~1483 m)",
+       "dir": 5,
+       "card": "N",
+       "kmh": 12
+      },
+      {
+       "nivel": "800 hPa (~1994 m)",
+       "dir": 327,
+       "card": "NW",
+       "kmh": 22
+      },
+      {
+       "nivel": "700 hPa (~3107 m)",
+       "dir": 291,
+       "card": "W",
+       "kmh": 13
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Ninho das Águias",
+       "elev": 678,
+       "rumo": 146,
+       "subida": 0.6,
+       "teto_msl": 725,
+       "teto_agl": 47,
+       "base_msl": 1053,
+       "vento_kmh": 9,
+       "vento_dir": 349,
+       "vento_card": "N",
+       "cauda": 8,
+       "traves": 3,
+       "cape_max": 125,
+       "li_min": 0.4,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 65,
+       "chuva_mm": 6.2,
+       "brisa": null
+      },
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 146,
+       "subida": 0.6,
+       "teto_msl": 670,
+       "teto_agl": 131,
+       "base_msl": 1067,
+       "vento_kmh": 8,
+       "vento_dir": 338,
+       "vento_card": "N",
+       "cauda": 7,
+       "traves": 1,
+       "cape_max": 15,
+       "li_min": 1.8,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 54,
+       "chuva_mm": 2.9,
+       "brisa": null
+      },
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 326,
+       "subida": 0.6,
+       "teto_msl": 670,
+       "teto_agl": 131,
+       "base_msl": 1067,
+       "vento_kmh": 8,
+       "vento_dir": 338,
+       "vento_card": "N",
+       "cauda": -7,
+       "traves": -1,
+       "cape_max": 15,
+       "li_min": 1.8,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 54,
+       "chuva_mm": 2.9,
+       "brisa": null
+      },
+      {
+       "nome": "Ninho das Águias",
+       "elev": 678,
+       "rumo": 326,
+       "subida": 0.6,
+       "teto_msl": 725,
+       "teto_agl": 47,
+       "base_msl": 1053,
+       "vento_kmh": 9,
+       "vento_dir": 349,
+       "vento_card": "N",
+       "cauda": -8,
+       "traves": -3,
+       "cape_max": 125,
+       "li_min": 0.4,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 65,
+       "chuva_mm": 6.2,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.2
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-12": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "teto baixo em parte da rota (133 m acima do terreno)",
+      "chance de chuva na janela (42%)"
+     ],
+     "janela": "13:00 às 15:00",
+     "horas": 2,
+     "subida_media": 0.8,
+     "vel_cross_ar": 15,
+     "rota_km": 68,
+     "dist_est_km": 0,
+     "razao": 0.0,
+     "direcao_voo": null,
+     "cauda_media": 0,
+     "teto_min_agl": 133,
+     "base_min_msl": 1045,
+     "rampa": {
+      "dir": "NE",
+      "kmh": 8.1,
+      "rajada": 18.4,
+      "risco": "green"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 195,
+       "card": "S",
+       "kmh": 4
+      },
+      {
+       "nivel": "925 hPa (~771 m)",
+       "dir": 72,
+       "card": "E",
+       "kmh": 4
+      },
+      {
+       "nivel": "850 hPa (~1497 m)",
+       "dir": 357,
+       "card": "N",
+       "kmh": 19
+      },
+      {
+       "nivel": "800 hPa (~2014 m)",
+       "dir": 332,
+       "card": "NW",
+       "kmh": 28
+      },
+      {
+       "nivel": "700 hPa (~3135 m)",
+       "dir": 298,
+       "card": "NW",
+       "kmh": 24
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Ninho das Águias",
+       "elev": 678,
+       "rumo": 146,
+       "subida": 1.0,
+       "teto_msl": 916,
+       "teto_agl": 238,
+       "base_msl": 1344,
+       "vento_kmh": 17,
+       "vento_dir": 351,
+       "vento_card": "N",
+       "cauda": 16,
+       "traves": 7,
+       "cape_max": 355,
+       "li_min": -1.4,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 42,
+       "chuva_mm": 0.0,
+       "brisa": null
+      },
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 146,
+       "subida": 0.7,
+       "teto_msl": 672,
+       "teto_agl": 133,
+       "base_msl": 1045,
+       "vento_kmh": 14,
+       "vento_dir": 346,
+       "vento_card": "N",
+       "cauda": 13,
+       "traves": 5,
+       "cape_max": 140,
+       "li_min": -0.6,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 31,
+       "chuva_mm": 0.3,
+       "brisa": null
+      },
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 326,
+       "subida": 0.7,
+       "teto_msl": 672,
+       "teto_agl": 133,
+       "base_msl": 1045,
+       "vento_kmh": 14,
+       "vento_dir": 346,
+       "vento_card": "N",
+       "cauda": -13,
+       "traves": -5,
+       "cape_max": 140,
+       "li_min": -0.6,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 31,
+       "chuva_mm": 0.3,
+       "brisa": null
+      },
+      {
+       "nome": "Ninho das Águias",
+       "elev": 678,
+       "rumo": 326,
+       "subida": 1.0,
+       "teto_msl": 916,
+       "teto_agl": 238,
+       "base_msl": 1344,
+       "vento_kmh": 17,
+       "vento_dir": 351,
+       "vento_card": "N",
+       "cauda": -16,
+       "traves": -7,
+       "cape_max": 355,
+       "li_min": -1.4,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 42,
+       "chuva_mm": 0.0,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-13": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento forte demais para decolar com segurança: N 21.8 km/h, máx. 26.3, rajada 37.8 km/h",
+      "vento forte na camada de voo (33 km/h)",
+      "teto baixo em parte da rota (39 m acima do terreno)",
+      "atmosfera instável (CAPE até 1860 J/kg)",
+      "risco alto de sobredesenvolvimento",
+      "chuva provável na janela (74%)"
+     ],
+     "janela": "12:00 às 13:00",
+     "horas": 1,
+     "subida_media": 0.7,
+     "vel_cross_ar": 13,
+     "rota_km": 68,
+     "dist_est_km": 0,
+     "razao": 0.0,
+     "direcao_voo": null,
+     "cauda_media": 0,
+     "teto_min_agl": 39,
+     "base_min_msl": 1040,
+     "rampa": {
+      "dir": "N",
+      "kmh": 21.8,
+      "rajada": 37.8,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 6,
+       "card": "N",
+       "kmh": 6
+      },
+      {
+       "nivel": "925 hPa (~762 m)",
+       "dir": 358,
+       "card": "N",
+       "kmh": 20
+      },
+      {
+       "nivel": "850 hPa (~1494 m)",
+       "dir": 331,
+       "card": "NW",
+       "kmh": 38
+      },
+      {
+       "nivel": "800 hPa (~2011 m)",
+       "dir": 310,
+       "card": "NW",
+       "kmh": 34
+      },
+      {
+       "nivel": "700 hPa (~3136 m)",
+       "dir": 302,
+       "card": "NW",
+       "kmh": 30
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Ninho das Águias",
+       "elev": 678,
+       "rumo": 146,
+       "subida": 0.7,
+       "teto_msl": 717,
+       "teto_agl": 39,
+       "base_msl": 1040,
+       "vento_kmh": 33,
+       "vento_dir": 333,
+       "vento_card": "NW",
+       "cauda": 33,
+       "traves": 4,
+       "cape_max": 1735,
+       "li_min": -5.5,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 74,
+       "chuva_mm": 5.5,
+       "brisa": null
+      },
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 146,
+       "subida": 0.7,
+       "teto_msl": 709,
+       "teto_agl": 170,
+       "base_msl": 1102,
+       "vento_kmh": 30,
+       "vento_dir": 331,
+       "vento_card": "NW",
+       "cauda": 30,
+       "traves": 2,
+       "cape_max": 1860,
+       "li_min": -4.8,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 74,
+       "chuva_mm": 3.0,
+       "brisa": null
+      },
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 326,
+       "subida": 0.7,
+       "teto_msl": 709,
+       "teto_agl": 170,
+       "base_msl": 1102,
+       "vento_kmh": 30,
+       "vento_dir": 331,
+       "vento_card": "NW",
+       "cauda": -30,
+       "traves": -2,
+       "cape_max": 1860,
+       "li_min": -4.8,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 74,
+       "chuva_mm": 3.0,
+       "brisa": null
+      },
+      {
+       "nome": "Ninho das Águias",
+       "elev": 678,
+       "rumo": 326,
+       "subida": 0.7,
+       "teto_msl": 717,
+       "teto_agl": 39,
+       "base_msl": 1040,
+       "vento_kmh": 33,
+       "vento_dir": 333,
+       "vento_card": "NW",
+       "cauda": -33,
+       "traves": -4,
+       "cape_max": 1735,
+       "li_min": -5.5,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 74,
+       "chuva_mm": 5.5,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-14": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento forte demais para decolar com segurança: NW 23.9 km/h, máx. 38.6, rajada 58.1 km/h",
+      "vento forte demais para parapente na camada de voo (50 km/h)",
+      "teto baixo em parte da rota (96 m acima do terreno)",
+      "atmosfera instável (CAPE até 1065 J/kg)",
+      "risco alto de sobredesenvolvimento",
+      "chuva provável na janela (86%)"
+     ],
+     "janela": "11:00 às 15:00",
+     "horas": 4,
+     "subida_media": 0.8,
+     "vel_cross_ar": 14,
+     "rota_km": 68,
+     "dist_est_km": 0,
+     "razao": 0.0,
+     "direcao_voo": null,
+     "cauda_media": 0,
+     "teto_min_agl": 96,
+     "base_min_msl": 1128,
+     "rampa": {
+      "dir": "NW",
+      "kmh": 23.9,
+      "rajada": 58.1,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 325,
+       "card": "NW",
+       "kmh": 9
+      },
+      {
+       "nivel": "925 hPa (~737 m)",
+       "dir": 318,
+       "card": "NW",
+       "kmh": 25
+      },
+      {
+       "nivel": "850 hPa (~1469 m)",
+       "dir": 309,
+       "card": "NW",
+       "kmh": 40
+      },
+      {
+       "nivel": "800 hPa (~1987 m)",
+       "dir": 302,
+       "card": "NW",
+       "kmh": 51
+      },
+      {
+       "nivel": "700 hPa (~3116 m)",
+       "dir": 299,
+       "card": "NW",
+       "kmh": 64
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Ninho das Águias",
+       "elev": 678,
+       "rumo": 146,
+       "subida": 0.8,
+       "teto_msl": 774,
+       "teto_agl": 96,
+       "base_msl": 1128,
+       "vento_kmh": 45,
+       "vento_dir": 310,
+       "vento_card": "NW",
+       "cauda": 43,
+       "traves": -13,
+       "cape_max": 1065,
+       "li_min": -7.1,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 86,
+       "chuva_mm": 8.3,
+       "brisa": null
+      },
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 146,
+       "subida": 0.8,
+       "teto_msl": 732,
+       "teto_agl": 193,
+       "base_msl": 1136,
+       "vento_kmh": 50,
+       "vento_dir": 303,
+       "vento_card": "NW",
+       "cauda": 46,
+       "traves": -20,
+       "cape_max": 905,
+       "li_min": -6.3,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 84,
+       "chuva_mm": 3.6,
+       "brisa": null
+      },
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 326,
+       "subida": 0.8,
+       "teto_msl": 732,
+       "teto_agl": 193,
+       "base_msl": 1136,
+       "vento_kmh": 50,
+       "vento_dir": 303,
+       "vento_card": "NW",
+       "cauda": -46,
+       "traves": 20,
+       "cape_max": 905,
+       "li_min": -6.3,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 84,
+       "chuva_mm": 3.6,
+       "brisa": null
+      },
+      {
+       "nome": "Ninho das Águias",
+       "elev": 678,
+       "rumo": 326,
+       "subida": 0.8,
+       "teto_msl": 774,
+       "teto_agl": 96,
+       "base_msl": 1128,
+       "vento_kmh": 45,
+       "vento_dir": 310,
+       "vento_card": "NW",
+       "cauda": -43,
+       "traves": 13,
+       "cape_max": 1065,
+       "li_min": -7.1,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 86,
+       "chuva_mm": 8.3,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-15": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento forte na camada de voo (34 km/h)",
+      "teto baixo em parte da rota (0 m acima do terreno)",
+      "atmosfera instável (CAPE até 735 J/kg)",
+      "chuva provável na janela (66%)"
+     ],
+     "janela": "11:00 às 15:00",
+     "horas": 4,
+     "subida_media": 0.8,
+     "vel_cross_ar": 14,
+     "rota_km": 68,
+     "dist_est_km": 0,
+     "razao": 0.0,
+     "direcao_voo": null,
+     "cauda_media": 0,
+     "teto_min_agl": 0,
+     "base_min_msl": 836,
+     "rampa": {
+      "dir": "NW",
+      "kmh": 13.3,
+      "rajada": 27.6,
+      "risco": "green"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 300,
+       "card": "NW",
+       "kmh": 6
+      },
+      {
+       "nivel": "925 hPa (~729 m)",
+       "dir": 311,
+       "card": "NW",
+       "kmh": 16
+      },
+      {
+       "nivel": "850 hPa (~1457 m)",
+       "dir": 298,
+       "card": "NW",
+       "kmh": 28
+      },
+      {
+       "nivel": "800 hPa (~1974 m)",
+       "dir": 294,
+       "card": "NW",
+       "kmh": 28
+      },
+      {
+       "nivel": "700 hPa (~3098 m)",
+       "dir": 286,
+       "card": "W",
+       "kmh": 28
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Ninho das Águias",
+       "elev": 678,
+       "rumo": 146,
+       "subida": 0.8,
+       "teto_msl": 678,
+       "teto_agl": 0,
+       "base_msl": 953,
+       "vento_kmh": 26,
+       "vento_dir": 301,
+       "vento_card": "NW",
+       "cauda": 24,
+       "traves": -11,
+       "cape_max": 735,
+       "li_min": -4.0,
+       "estab": "Instável",
+       "sobredes": "Baixo",
+       "chuva_prob": 66,
+       "chuva_mm": 2.9,
+       "brisa": null
+      },
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 146,
+       "subida": 0.7,
+       "teto_msl": 540,
+       "teto_agl": 1,
+       "base_msl": 836,
+       "vento_kmh": 34,
+       "vento_dir": 297,
+       "vento_card": "NW",
+       "cauda": 30,
+       "traves": -17,
+       "cape_max": 730,
+       "li_min": -2.9,
+       "estab": "Moderado",
+       "sobredes": "Baixo",
+       "chuva_prob": 64,
+       "chuva_mm": 2.9,
+       "brisa": null
+      },
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 326,
+       "subida": 0.7,
+       "teto_msl": 540,
+       "teto_agl": 1,
+       "base_msl": 836,
+       "vento_kmh": 34,
+       "vento_dir": 297,
+       "vento_card": "NW",
+       "cauda": -30,
+       "traves": 17,
+       "cape_max": 730,
+       "li_min": -2.9,
+       "estab": "Moderado",
+       "sobredes": "Baixo",
+       "chuva_prob": 64,
+       "chuva_mm": 2.9,
+       "brisa": null
+      },
+      {
+       "nome": "Ninho das Águias",
+       "elev": 678,
+       "rumo": 326,
+       "subida": 0.8,
+       "teto_msl": 678,
+       "teto_agl": 0,
+       "base_msl": 953,
+       "vento_kmh": 26,
+       "vento_dir": 301,
+       "vento_card": "NW",
+       "cauda": -24,
+       "traves": 11,
+       "cape_max": 735,
+       "li_min": -4.0,
+       "estab": "Instável",
+       "sobredes": "Baixo",
+       "chuva_prob": 66,
+       "chuva_mm": 2.9,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    }
+   }
+  },
+  "SAPIRANGA_CRIUVA": {
+   "nome": "Sapiranga → Criúva",
+   "obs": "",
+   "dias": {
+    "2026-12-09": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento fora do quadrante da decolagem: NE 14.6 km/h, máx. 18.2, rajada 30.8 km/h",
+      "vento forte demais para parapente na camada de voo (44 km/h)",
+      "teto baixo em parte da rota (63 m acima do terreno)",
+      "instabilidade moderada (CAPE até 660 J/kg)",
+      "chuva provável na janela (74%)"
+     ],
+     "janela": "11:00 às 14:00",
+     "horas": 3,
+     "subida_media": 0.8,
+     "vel_cross_ar": 14,
+     "rota_km": 77,
+     "dist_est_km": 0,
+     "razao": 0.0,
+     "direcao_voo": null,
+     "cauda_media": -43,
+     "teto_min_agl": 63,
+     "base_min_msl": 1139,
+     "rampa": {
+      "dir": "NE",
+      "kmh": 14.6,
+      "rajada": 30.8,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 65,
+       "card": "NE",
+       "kmh": 7
+      },
+      {
+       "nivel": "925 hPa (~773 m)",
+       "dir": 13,
+       "card": "N",
+       "kmh": 20
+      },
+      {
+       "nivel": "850 hPa (~1499 m)",
+       "dir": 354,
+       "card": "N",
+       "kmh": 48
+      },
+      {
+       "nivel": "800 hPa (~2015 m)",
+       "dir": 344,
+       "card": "N",
+       "kmh": 43
+      },
+      {
+       "nivel": "700 hPa (~3132 m)",
+       "dir": 346,
+       "card": "N",
+       "kmh": 31
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 359,
+       "subida": 0.7,
+       "teto_msl": 734,
+       "teto_agl": 195,
+       "base_msl": 1139,
+       "vento_kmh": 42,
+       "vento_dir": 357,
+       "vento_card": "N",
+       "cauda": -42,
+       "traves": 2,
+       "cape_max": 660,
+       "li_min": -2.0,
+       "estab": "Moderado",
+       "sobredes": "Baixo",
+       "chuva_prob": 74,
+       "chuva_mm": 1.4,
+       "brisa": null
+      },
+      {
+       "nome": "Criúva",
+       "elev": 841,
+       "rumo": 359,
+       "subida": 0.8,
+       "teto_msl": 904,
+       "teto_agl": 63,
+       "base_msl": 1241,
+       "vento_kmh": 44,
+       "vento_dir": 7,
+       "vento_card": "N",
+       "cauda": -44,
+       "traves": -6,
+       "cape_max": 395,
+       "li_min": -1.1,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 50,
+       "chuva_mm": 0.7,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-10": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento forte demais para decolar com segurança: NW 26.6 km/h, máx. 28.2, rajada 46.2 km/h",
+      "vento forte demais para parapente na camada de voo (57 km/h)",
+      "vento de través de 51 km/h na rota",
+      "teto baixo em parte da rota (424 m acima do terreno)",
+      "atmosfera instável (CAPE até 1205 J/kg)",
+      "risco alto de sobredesenvolvimento",
+      "chance de chuva na janela (36%)"
+     ],
+     "janela": "11:00 às 16:00",
+     "horas": 5,
+     "subida_media": 0.9,
+     "vel_cross_ar": 16,
+     "rota_km": 77,
+     "dist_est_km": 0,
+     "razao": 0.0,
+     "direcao_voo": null,
+     "cauda_media": -24,
+     "teto_min_agl": 424,
+     "base_min_msl": 1791,
+     "rampa": {
+      "dir": "NW",
+      "kmh": 26.6,
+      "rajada": 46.2,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 291,
+       "card": "W",
+       "kmh": 20
+      },
+      {
+       "nivel": "925 hPa (~717 m)",
+       "dir": 301,
+       "card": "NW",
+       "kmh": 47
+      },
+      {
+       "nivel": "850 hPa (~1452 m)",
+       "dir": 302,
+       "card": "NW",
+       "kmh": 57
+      },
+      {
+       "nivel": "800 hPa (~1969 m)",
+       "dir": 289,
+       "card": "W",
+       "kmh": 66
+      },
+      {
+       "nivel": "700 hPa (~3089 m)",
+       "dir": 275,
+       "card": "W",
+       "kmh": 77
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 359,
+       "subida": 1.0,
+       "teto_msl": 1304,
+       "teto_agl": 765,
+       "base_msl": 2008,
+       "vento_kmh": 57,
+       "vento_dir": 297,
+       "vento_card": "NW",
+       "cauda": -27,
+       "traves": 51,
+       "cape_max": 1120,
+       "li_min": -5.5,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 10,
+       "chuva_mm": 0.0,
+       "brisa": null
+      },
+      {
+       "nome": "Criúva",
+       "elev": 841,
+       "rumo": 359,
+       "subida": 0.9,
+       "teto_msl": 1265,
+       "teto_agl": 424,
+       "base_msl": 1791,
+       "vento_kmh": 48,
+       "vento_dir": 297,
+       "vento_card": "NW",
+       "cauda": -22,
+       "traves": 42,
+       "cape_max": 1205,
+       "li_min": -4.8,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 36,
+       "chuva_mm": 0.5,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-11": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "teto baixo em parte da rota (9 m acima do terreno)",
+      "chuva provável na janela (77%)"
+     ],
+     "janela": "11:00 às 13:00",
+     "horas": 2,
+     "subida_media": 0.6,
+     "vel_cross_ar": 12,
+     "rota_km": 77,
+     "dist_est_km": 1,
+     "razao": 0.01,
+     "direcao_voo": null,
+     "cauda_media": -12,
+     "teto_min_agl": 9,
+     "base_min_msl": 1067,
+     "rampa": {
+      "dir": "SE",
+      "kmh": 7.9,
+      "rajada": 23.5,
+      "risco": "green"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 112,
+       "card": "E",
+       "kmh": 6
+      },
+      {
+       "nivel": "925 hPa (~768 m)",
+       "dir": 82,
+       "card": "E",
+       "kmh": 6
+      },
+      {
+       "nivel": "850 hPa (~1485 m)",
+       "dir": 1,
+       "card": "N",
+       "kmh": 12
+      },
+      {
+       "nivel": "800 hPa (~1994 m)",
+       "dir": 327,
+       "card": "NW",
+       "kmh": 20
+      },
+      {
+       "nivel": "700 hPa (~3107 m)",
+       "dir": 286,
+       "card": "W",
+       "kmh": 17
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 359,
+       "subida": 0.6,
+       "teto_msl": 670,
+       "teto_agl": 131,
+       "base_msl": 1067,
+       "vento_kmh": 8,
+       "vento_dir": 338,
+       "vento_card": "N",
+       "cauda": -7,
+       "traves": 3,
+       "cape_max": 15,
+       "li_min": 1.8,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 54,
+       "chuva_mm": 2.9,
+       "brisa": null
+      },
+      {
+       "nome": "Criúva",
+       "elev": 841,
+       "rumo": 359,
+       "subida": 0.6,
+       "teto_msl": 850,
+       "teto_agl": 9,
+       "base_msl": 1128,
+       "vento_kmh": 16,
+       "vento_dir": 358,
+       "vento_card": "N",
+       "cauda": -16,
+       "traves": 0,
+       "cape_max": 185,
+       "li_min": -0.1,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 77,
+       "chuva_mm": 16.4,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-12": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento na decolagem no limite (intensidade ou direção): E 8.0 km/h, máx. 9.7, rajada 15.8 km/h",
+      "teto baixo em parte da rota (104 m acima do terreno)",
+      "instabilidade moderada (CAPE até 860 J/kg)",
+      "risco moderado de sobredesenvolvimento",
+      "chuva provável na janela (62%)"
+     ],
+     "janela": "11:00 às 15:00",
+     "horas": 4,
+     "subida_media": 0.8,
+     "vel_cross_ar": 14,
+     "rota_km": 77,
+     "dist_est_km": 0,
+     "razao": 0.0,
+     "direcao_voo": null,
+     "cauda_media": -17,
+     "teto_min_agl": 104,
+     "base_min_msl": 1076,
+     "rampa": {
+      "dir": "E",
+      "kmh": 8.0,
+      "rajada": 15.8,
+      "risco": "yellow"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 148,
+       "card": "SE",
+       "kmh": 6
+      },
+      {
+       "nivel": "925 hPa (~773 m)",
+       "dir": 79,
+       "card": "E",
+       "kmh": 6
+      },
+      {
+       "nivel": "850 hPa (~1497 m)",
+       "dir": 354,
+       "card": "N",
+       "kmh": 16
+      },
+      {
+       "nivel": "800 hPa (~2013 m)",
+       "dir": 329,
+       "card": "NW",
+       "kmh": 22
+      },
+      {
+       "nivel": "700 hPa (~3133 m)",
+       "dir": 294,
+       "card": "NW",
+       "kmh": 22
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 359,
+       "subida": 0.7,
+       "teto_msl": 693,
+       "teto_agl": 154,
+       "base_msl": 1076,
+       "vento_kmh": 15,
+       "vento_dir": 353,
+       "vento_card": "N",
+       "cauda": -15,
+       "traves": 2,
+       "cape_max": 140,
+       "li_min": -0.6,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 31,
+       "chuva_mm": 0.3,
+       "brisa": null
+      },
+      {
+       "nome": "Criúva",
+       "elev": 841,
+       "rumo": 359,
+       "subida": 0.8,
+       "teto_msl": 945,
+       "teto_agl": 104,
+       "base_msl": 1304,
+       "vento_kmh": 20,
+       "vento_dir": 342,
+       "vento_card": "N",
+       "cauda": -19,
+       "traves": 6,
+       "cape_max": 860,
+       "li_min": -2.4,
+       "estab": "Moderado",
+       "sobredes": "Moderado",
+       "chuva_prob": 62,
+       "chuva_mm": 0.9,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-13": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento fora do quadrante da decolagem: N 10.5 km/h, máx. 13.1, rajada 22.5 km/h",
+      "vento forte demais para parapente na camada de voo (36 km/h)",
+      "vento de través de 16 km/h na rota",
+      "teto baixo em parte da rota (0 m acima do terreno)",
+      "atmosfera instável (CAPE até 1860 J/kg)",
+      "risco alto de sobredesenvolvimento",
+      "chuva provável na janela (78%)"
+     ],
+     "janela": "12:00 às 13:00",
+     "horas": 1,
+     "subida_media": 0.6,
+     "vel_cross_ar": 13,
+     "rota_km": 77,
+     "dist_est_km": 0,
+     "razao": 0.0,
+     "direcao_voo": null,
+     "cauda_media": -30,
+     "teto_min_agl": 0,
+     "base_min_msl": 1041,
+     "rampa": {
+      "dir": "N",
+      "kmh": 10.5,
+      "rajada": 22.5,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 359,
+       "card": "N",
+       "kmh": 2
+      },
+      {
+       "nivel": "925 hPa (~762 m)",
+       "dir": 353,
+       "card": "N",
+       "kmh": 17
+      },
+      {
+       "nivel": "850 hPa (~1493 m)",
+       "dir": 325,
+       "card": "NW",
+       "kmh": 40
+      },
+      {
+       "nivel": "800 hPa (~2011 m)",
+       "dir": 310,
+       "card": "NW",
+       "kmh": 29
+      },
+      {
+       "nivel": "700 hPa (~3136 m)",
+       "dir": 302,
+       "card": "NW",
+       "kmh": 30
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 359,
+       "subida": 0.7,
+       "teto_msl": 709,
+       "teto_agl": 170,
+       "base_msl": 1102,
+       "vento_kmh": 30,
+       "vento_dir": 331,
+       "vento_card": "NW",
+       "cauda": -27,
+       "traves": 14,
+       "cape_max": 1860,
+       "li_min": -4.8,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 74,
+       "chuva_mm": 3.0,
+       "brisa": null
+      },
+      {
+       "nome": "Criúva",
+       "elev": 841,
+       "rumo": 359,
+       "subida": 0.6,
+       "teto_msl": 841,
+       "teto_agl": 0,
+       "base_msl": 1041,
+       "vento_kmh": 36,
+       "vento_dir": 334,
+       "vento_card": "NW",
+       "cauda": -33,
+       "traves": 16,
+       "cape_max": 1365,
+       "li_min": -4.8,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 78,
+       "chuva_mm": 10.6,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-14": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento fora do quadrante da decolagem: NW 15.4 km/h, máx. 20.5, rajada 32.5 km/h",
+      "vento forte demais para parapente na camada de voo (50 km/h)",
+      "vento de través de 42 km/h na rota",
+      "teto baixo em parte da rota (0 m acima do terreno)",
+      "atmosfera instável (CAPE até 1465 J/kg)",
+      "risco alto de sobredesenvolvimento",
+      "chuva provável na janela (86%)"
+     ],
+     "janela": "12:00 às 15:00",
+     "horas": 3,
+     "subida_media": 0.9,
+     "vel_cross_ar": 15,
+     "rota_km": 77,
+     "dist_est_km": 0,
+     "razao": 0.0,
+     "direcao_voo": null,
+     "cauda_media": -30,
+     "teto_min_agl": 0,
+     "base_min_msl": 1010,
+     "rampa": {
+      "dir": "NW",
+      "kmh": 15.4,
+      "rajada": 32.5,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 307,
+       "card": "NW",
+       "kmh": 10
+      },
+      {
+       "nivel": "925 hPa (~734 m)",
+       "dir": 309,
+       "card": "NW",
+       "kmh": 26
+      },
+      {
+       "nivel": "850 hPa (~1466 m)",
+       "dir": 302,
+       "card": "NW",
+       "kmh": 46
+      },
+      {
+       "nivel": "800 hPa (~1987 m)",
+       "dir": 296,
+       "card": "NW",
+       "kmh": 61
+      },
+      {
+       "nivel": "700 hPa (~3116 m)",
+       "dir": 294,
+       "card": "NW",
+       "kmh": 66
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 359,
+       "subida": 0.8,
+       "teto_msl": 771,
+       "teto_agl": 232,
+       "base_msl": 1195,
+       "vento_kmh": 50,
+       "vento_dir": 301,
+       "vento_card": "NW",
+       "cauda": -26,
+       "traves": 42,
+       "cape_max": 905,
+       "li_min": -6.3,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 84,
+       "chuva_mm": 3.6,
+       "brisa": null
+      },
+      {
+       "nome": "Criúva",
+       "elev": 841,
+       "rumo": 359,
+       "subida": 0.9,
+       "teto_msl": 841,
+       "teto_agl": 0,
+       "base_msl": 1010,
+       "vento_kmh": 48,
+       "vento_dir": 312,
+       "vento_card": "NW",
+       "cauda": -33,
+       "traves": 35,
+       "cape_max": 1465,
+       "li_min": -6.7,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 86,
+       "chuva_mm": 16.9,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-15": {
+     "nota": 0.1,
+     "classe": "Fraco",
+     "motivos": [
+      "vento forte na camada de voo (33 km/h)",
+      "vento de través de 30 km/h na rota",
+      "teto baixo em parte da rota (0 m acima do terreno)",
+      "instabilidade moderada (CAPE até 730 J/kg)",
+      "chuva provável na janela (64%)"
+     ],
+     "janela": "12:00 às 15:00",
+     "horas": 3,
+     "subida_media": 0.8,
+     "vel_cross_ar": 14,
+     "rota_km": 77,
+     "dist_est_km": 12,
+     "razao": 0.15,
+     "direcao_voo": null,
+     "cauda_media": -10,
+     "teto_min_agl": 0,
+     "base_min_msl": 845,
+     "rampa": {
+      "dir": "NW",
+      "kmh": 10.3,
+      "rajada": 25.6,
+      "risco": "green"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 263,
+       "card": "W",
+       "kmh": 7
+      },
+      {
+       "nivel": "925 hPa (~726 m)",
+       "dir": 294,
+       "card": "NW",
+       "kmh": 17
+      },
+      {
+       "nivel": "850 hPa (~1454 m)",
+       "dir": 294,
+       "card": "NW",
+       "kmh": 37
+      },
+      {
+       "nivel": "800 hPa (~1971 m)",
+       "dir": 294,
+       "card": "NW",
+       "kmh": 37
+      },
+      {
+       "nivel": "700 hPa (~3095 m)",
+       "dir": 294,
+       "card": "NW",
+       "kmh": 30
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "elev": 539,
+       "rumo": 359,
+       "subida": 0.8,
+       "teto_msl": 541,
+       "teto_agl": 2,
+       "base_msl": 845,
+       "vento_kmh": 33,
+       "vento_dir": 295,
+       "vento_card": "NW",
+       "cauda": -15,
+       "traves": 30,
+       "cape_max": 730,
+       "li_min": -2.9,
+       "estab": "Moderado",
+       "sobredes": "Baixo",
+       "chuva_prob": 64,
+       "chuva_mm": 2.9,
+       "brisa": null
+      },
+      {
+       "nome": "Criúva",
+       "elev": 841,
+       "rumo": 359,
+       "subida": 0.7,
+       "teto_msl": 841,
+       "teto_agl": 0,
+       "base_msl": 1053,
+       "vento_kmh": 25,
+       "vento_dir": 280,
+       "vento_card": "W",
+       "cauda": -5,
+       "traves": 25,
+       "cape_max": 395,
+       "li_min": -3.5,
+       "estab": "Moderado",
+       "sobredes": "Baixo",
+       "chuva_prob": 64,
+       "chuva_mm": 3.1,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.1
+      ],
+      "estado": "primeira leitura"
+     }
+    }
+   }
+  },
+  "JAGUARI_LIVRE": {
+   "nome": "Distância livre, decolagem Jaguari",
+   "obs": "",
+   "dias": {
+    "2026-12-09": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento fora do quadrante da decolagem: N 21.3 km/h, máx. 25.1, rajada 32.5 km/h",
+      "vento forte na camada de voo (31 km/h)",
+      "teto baixo em parte da rota (68 m acima do terreno)",
+      "atmosfera instável (CAPE até 1865 J/kg)",
+      "risco alto de sobredesenvolvimento",
+      "chuva provável na janela (84%)"
+     ],
+     "janela": "12:00 às 15:00",
+     "horas": 3,
+     "subida_media": 0.9,
+     "vel_cross_ar": 16,
+     "rota_km": null,
+     "dist_est_km": 140,
+     "razao": 0.7,
+     "direcao_voo": "S",
+     "cauda_media": null,
+     "teto_min_agl": 68,
+     "base_min_msl": 815,
+     "rampa": {
+      "dir": "N",
+      "kmh": 21.3,
+      "rajada": 32.5,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 24,
+       "card": "NE",
+       "kmh": 12
+      },
+      {
+       "nivel": "925 hPa (~737 m)",
+       "dir": 11,
+       "card": "N",
+       "kmh": 29
+      },
+      {
+       "nivel": "850 hPa (~1466 m)",
+       "dir": 357,
+       "card": "N",
+       "kmh": 35
+      },
+      {
+       "nivel": "800 hPa (~1982 m)",
+       "dir": 343,
+       "card": "N",
+       "kmh": 31
+      },
+      {
+       "nivel": "700 hPa (~3104 m)",
+       "dir": 331,
+       "card": "NW",
+       "kmh": 32
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Rampa de Jaguari",
+       "elev": 409,
+       "rumo": null,
+       "subida": 0.9,
+       "teto_msl": 477,
+       "teto_agl": 68,
+       "base_msl": 815,
+       "vento_kmh": 31,
+       "vento_dir": 357,
+       "vento_card": "N",
+       "cauda": null,
+       "traves": null,
+       "cape_max": 1865,
+       "li_min": -7.9,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 84,
+       "chuva_mm": 8.4,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-10": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento fora do quadrante da decolagem: W 22.3 km/h, máx. 25.8, rajada 35.7 km/h",
+      "vento forte demais para parapente na camada de voo (40 km/h)",
+      "teto baixo em parte da rota (538 m acima do terreno)"
+     ],
+     "janela": "11:00 às 16:00",
+     "horas": 5,
+     "subida_media": 0.9,
+     "vel_cross_ar": 16,
+     "rota_km": null,
+     "dist_est_km": 277,
+     "razao": 1.39,
+     "direcao_voo": "E",
+     "cauda_media": null,
+     "teto_min_agl": 538,
+     "base_min_msl": 1672,
+     "rampa": {
+      "dir": "W",
+      "kmh": 22.3,
+      "rajada": 35.7,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 279,
+       "card": "W",
+       "kmh": 17
+      },
+      {
+       "nivel": "925 hPa (~734 m)",
+       "dir": 284,
+       "card": "W",
+       "kmh": 33
+      },
+      {
+       "nivel": "850 hPa (~1461 m)",
+       "dir": 255,
+       "card": "W",
+       "kmh": 37
+      },
+      {
+       "nivel": "800 hPa (~1979 m)",
+       "dir": 254,
+       "card": "W",
+       "kmh": 50
+      },
+      {
+       "nivel": "700 hPa (~3096 m)",
+       "dir": 255,
+       "card": "W",
+       "kmh": 63
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Rampa de Jaguari",
+       "elev": 409,
+       "rumo": null,
+       "subida": 0.9,
+       "teto_msl": 947,
+       "teto_agl": 538,
+       "base_msl": 1672,
+       "vento_kmh": 40,
+       "vento_dir": 262,
+       "vento_card": "W",
+       "cauda": null,
+       "traves": null,
+       "cape_max": 30,
+       "li_min": -1.4,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 0,
+       "chuva_mm": 0.0,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-11": {
+     "nota": 1.3,
+     "classe": "Fraco",
+     "motivos": [
+      "vento na decolagem no limite (intensidade ou direção): E 19.0 km/h, máx. 23.9, rajada 30.8 km/h",
+      "teto baixo em parte da rota (131 m acima do terreno)",
+      "chance de chuva na janela (42%)"
+     ],
+     "janela": "12:00 às 16:00",
+     "horas": 4,
+     "subida_media": 0.7,
+     "vel_cross_ar": 13,
+     "rota_km": null,
+     "dist_est_km": 131,
+     "razao": 0.66,
+     "direcao_voo": "W",
+     "cauda_media": null,
+     "teto_min_agl": 131,
+     "base_min_msl": 912,
+     "rampa": {
+      "dir": "E",
+      "kmh": 19.0,
+      "rajada": 30.8,
+      "risco": "yellow"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 102,
+       "card": "E",
+       "kmh": 12
+      },
+      {
+       "nivel": "925 hPa (~755 m)",
+       "dir": 80,
+       "card": "E",
+       "kmh": 23
+      },
+      {
+       "nivel": "850 hPa (~1473 m)",
+       "dir": 64,
+       "card": "NE",
+       "kmh": 16
+      },
+      {
+       "nivel": "800 hPa (~1985 m)",
+       "dir": 65,
+       "card": "NE",
+       "kmh": 16
+      },
+      {
+       "nivel": "700 hPa (~3100 m)",
+       "dir": 275,
+       "card": "W",
+       "kmh": 9
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Rampa de Jaguari",
+       "elev": 409,
+       "rumo": null,
+       "subida": 0.7,
+       "teto_msl": 540,
+       "teto_agl": 131,
+       "base_msl": 912,
+       "vento_kmh": 20,
+       "vento_dir": 73,
+       "vento_card": "E",
+       "cauda": null,
+       "traves": null,
+       "cape_max": 75,
+       "li_min": 1.8,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 42,
+       "chuva_mm": 0.2,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       1.3
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-12": {
+     "nota": 0.8,
+     "classe": "Fraco",
+     "motivos": [
+      "teto baixo em parte da rota (227 m acima do terreno)",
+      "risco moderado de sobredesenvolvimento"
+     ],
+     "janela": "10:00 às 11:00",
+     "horas": 1,
+     "subida_media": 1.0,
+     "vel_cross_ar": 17,
+     "rota_km": null,
+     "dist_est_km": 39,
+     "razao": 0.2,
+     "direcao_voo": "SW",
+     "cauda_media": null,
+     "teto_min_agl": 227,
+     "base_min_msl": 1059,
+     "rampa": {
+      "dir": "E",
+      "kmh": 17.1,
+      "rajada": 25.2,
+      "risco": "green"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 112,
+       "card": "E",
+       "kmh": 12
+      },
+      {
+       "nivel": "925 hPa (~759 m)",
+       "dir": 79,
+       "card": "E",
+       "kmh": 21
+      },
+      {
+       "nivel": "850 hPa (~1486 m)",
+       "dir": 21,
+       "card": "N",
+       "kmh": 28
+      },
+      {
+       "nivel": "800 hPa (~2003 m)",
+       "dir": 1,
+       "card": "N",
+       "kmh": 26
+      },
+      {
+       "nivel": "700 hPa (~3122 m)",
+       "dir": 326,
+       "card": "NW",
+       "kmh": 17
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Rampa de Jaguari",
+       "elev": 409,
+       "rumo": null,
+       "subida": 1.0,
+       "teto_msl": 636,
+       "teto_agl": 227,
+       "base_msl": 1059,
+       "vento_kmh": 23,
+       "vento_dir": 35,
+       "vento_card": "NE",
+       "cauda": null,
+       "traves": null,
+       "cape_max": 430,
+       "li_min": -1.9,
+       "estab": "Estável",
+       "sobredes": "Moderado",
+       "chuva_prob": 6,
+       "chuva_mm": 0.0,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.8
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-13": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento fora do quadrante da decolagem: N 21.3 km/h, máx. 24.9, rajada 34.5 km/h",
+      "vento forte demais para parapente na camada de voo (38 km/h)",
+      "teto baixo em parte da rota (0 m acima do terreno)",
+      "atmosfera instável (CAPE até 2100 J/kg)",
+      "risco alto de sobredesenvolvimento",
+      "chuva provável na janela (96%)"
+     ],
+     "janela": "11:00 às 16:00",
+     "horas": 5,
+     "subida_media": 0.7,
+     "vel_cross_ar": 13,
+     "rota_km": null,
+     "dist_est_km": 257,
+     "razao": 1.28,
+     "direcao_voo": "SE",
+     "cauda_media": null,
+     "teto_min_agl": 0,
+     "base_min_msl": 621,
+     "rampa": {
+      "dir": "N",
+      "kmh": 21.3,
+      "rajada": 34.5,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 4,
+       "card": "N",
+       "kmh": 8
+      },
+      {
+       "nivel": "925 hPa (~735 m)",
+       "dir": 350,
+       "card": "N",
+       "kmh": 34
+      },
+      {
+       "nivel": "850 hPa (~1466 m)",
+       "dir": 324,
+       "card": "NW",
+       "kmh": 36
+      },
+      {
+       "nivel": "800 hPa (~1985 m)",
+       "dir": 314,
+       "card": "NW",
+       "kmh": 40
+      },
+      {
+       "nivel": "700 hPa (~3112 m)",
+       "dir": 314,
+       "card": "NW",
+       "kmh": 56
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Rampa de Jaguari",
+       "elev": 409,
+       "rumo": null,
+       "subida": 0.7,
+       "teto_msl": 409,
+       "teto_agl": 0,
+       "base_msl": 621,
+       "vento_kmh": 38,
+       "vento_dir": 328,
+       "vento_card": "NW",
+       "cauda": null,
+       "traves": null,
+       "cape_max": 2100,
+       "li_min": -5.4,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 96,
+       "chuva_mm": 11.7,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-14": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento fora do quadrante da decolagem: NW 25.7 km/h, máx. 36.1, rajada 47.9 km/h",
+      "vento forte demais para parapente na camada de voo (63 km/h)",
+      "teto baixo em parte da rota (0 m acima do terreno)",
+      "instabilidade moderada (CAPE até 620 J/kg)",
+      "chuva provável na janela (90%)"
+     ],
+     "janela": "11:00 às 15:00",
+     "horas": 4,
+     "subida_media": 0.7,
+     "vel_cross_ar": 13,
+     "rota_km": null,
+     "dist_est_km": 306,
+     "razao": 1.53,
+     "direcao_voo": "SE",
+     "cauda_media": null,
+     "teto_min_agl": 0,
+     "base_min_msl": 571,
+     "rampa": {
+      "dir": "NW",
+      "kmh": 25.7,
+      "rajada": 47.9,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 326,
+       "card": "NW",
+       "kmh": 14
+      },
+      {
+       "nivel": "925 hPa (~720 m)",
+       "dir": 320,
+       "card": "NW",
+       "kmh": 52
+      },
+      {
+       "nivel": "850 hPa (~1453 m)",
+       "dir": 296,
+       "card": "NW",
+       "kmh": 63
+      },
+      {
+       "nivel": "800 hPa (~1974 m)",
+       "dir": 290,
+       "card": "W",
+       "kmh": 72
+      },
+      {
+       "nivel": "700 hPa (~3102 m)",
+       "dir": 285,
+       "card": "W",
+       "kmh": 86
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Rampa de Jaguari",
+       "elev": 409,
+       "rumo": null,
+       "subida": 0.7,
+       "teto_msl": 409,
+       "teto_agl": 0,
+       "base_msl": 571,
+       "vento_kmh": 63,
+       "vento_dir": 300,
+       "vento_card": "NW",
+       "cauda": null,
+       "traves": null,
+       "cape_max": 620,
+       "li_min": -1.5,
+       "estab": "Moderado",
+       "sobredes": "Baixo",
+       "chuva_prob": 90,
+       "chuva_mm": 12.7,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-15": {
+     "nota": 1.8,
+     "classe": "Fraco",
+     "motivos": [
+      "teto baixo em parte da rota (394 m acima do terreno)",
+      "atmosfera instável (CAPE até 565 J/kg)"
+     ],
+     "janela": "12:00 às 16:00",
+     "horas": 4,
+     "subida_media": 1.0,
+     "vel_cross_ar": 17,
+     "rota_km": null,
+     "dist_est_km": 153,
+     "razao": 0.77,
+     "direcao_voo": "NE",
+     "cauda_media": null,
+     "teto_min_agl": 394,
+     "base_min_msl": 1312,
+     "rampa": {
+      "dir": "SW",
+      "kmh": 16.0,
+      "rajada": 27.5,
+      "risco": "green"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 244,
+       "card": "SW",
+       "kmh": 12
+      },
+      {
+       "nivel": "925 hPa (~735 m)",
+       "dir": 244,
+       "card": "SW",
+       "kmh": 17
+      },
+      {
+       "nivel": "850 hPa (~1462 m)",
+       "dir": 248,
+       "card": "W",
+       "kmh": 19
+      },
+      {
+       "nivel": "800 hPa (~1977 m)",
+       "dir": 245,
+       "card": "SW",
+       "kmh": 27
+      },
+      {
+       "nivel": "700 hPa (~3098 m)",
+       "dir": 269,
+       "card": "W",
+       "kmh": 27
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Rampa de Jaguari",
+       "elev": 409,
+       "rumo": null,
+       "subida": 1.0,
+       "teto_msl": 803,
+       "teto_agl": 394,
+       "base_msl": 1312,
+       "vento_kmh": 22,
+       "vento_dir": 245,
+       "vento_card": "SW",
+       "cauda": null,
+       "traves": null,
+       "cape_max": 565,
+       "li_min": -6.2,
+       "estab": "Instável",
+       "sobredes": "Baixo",
+       "chuva_prob": 20,
+       "chuva_mm": 0.0,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       1.8
+      ],
+      "estado": "primeira leitura"
+     }
+    }
+   }
+  },
+  "CACAPAVA_LIVRE": {
+   "nome": "Distância livre, decolagem Caçapava do Sul",
+   "obs": "",
+   "dias": {
+    "2026-12-09": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento forte demais para decolar com segurança: NE 25.2 km/h, máx. 27.5, rajada 36.0 km/h",
+      "vento forte na camada de voo (33 km/h)",
+      "teto baixo em parte da rota (143 m acima do terreno)",
+      "instabilidade moderada (CAPE até 610 J/kg)",
+      "chuva provável na janela (80%)"
+     ],
+     "janela": "11:00 às 15:00",
+     "horas": 4,
+     "subida_media": 0.7,
+     "vel_cross_ar": 13,
+     "rota_km": null,
+     "dist_est_km": 186,
+     "razao": 0.74,
+     "direcao_voo": "S",
+     "cauda_media": null,
+     "teto_min_agl": 143,
+     "base_min_msl": 853,
+     "rampa": {
+      "dir": "NE",
+      "kmh": 25.2,
+      "rajada": 36.0,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 48,
+       "card": "NE",
+       "kmh": 17
+      },
+      {
+       "nivel": "925 hPa (~755 m)",
+       "dir": 45,
+       "card": "NE",
+       "kmh": 34
+      },
+      {
+       "nivel": "850 hPa (~1478 m)",
+       "dir": 5,
+       "card": "N",
+       "kmh": 40
+      },
+      {
+       "nivel": "800 hPa (~1993 m)",
+       "dir": 16,
+       "card": "N",
+       "kmh": 27
+      },
+      {
+       "nivel": "700 hPa (~3108 m)",
+       "dir": 1,
+       "card": "N",
+       "kmh": 22
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Cerro da Angélica",
+       "elev": 331,
+       "rumo": null,
+       "subida": 0.7,
+       "teto_msl": 474,
+       "teto_agl": 143,
+       "base_msl": 853,
+       "vento_kmh": 33,
+       "vento_dir": 16,
+       "vento_card": "N",
+       "cauda": null,
+       "traves": null,
+       "cape_max": 610,
+       "li_min": -3.2,
+       "estab": "Moderado",
+       "sobredes": "Baixo",
+       "chuva_prob": 80,
+       "chuva_mm": 4.7,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-10": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento fora do quadrante da decolagem: W 29.1 km/h, máx. 32.5, rajada 45.6 km/h",
+      "vento forte demais para parapente na camada de voo (59 km/h)",
+      "teto baixo em parte da rota (663 m acima do terreno)"
+     ],
+     "janela": "10:00 às 16:00",
+     "horas": 6,
+     "subida_media": 1.1,
+     "vel_cross_ar": 17,
+     "rota_km": null,
+     "dist_est_km": 456,
+     "razao": 1.82,
+     "direcao_voo": "E",
+     "cauda_media": null,
+     "teto_min_agl": 663,
+     "base_min_msl": 1672,
+     "rampa": {
+      "dir": "W",
+      "kmh": 29.1,
+      "rajada": 45.6,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 284,
+       "card": "W",
+       "kmh": 25
+      },
+      {
+       "nivel": "925 hPa (~712 m)",
+       "dir": 283,
+       "card": "W",
+       "kmh": 45
+      },
+      {
+       "nivel": "850 hPa (~1435 m)",
+       "dir": 273,
+       "card": "W",
+       "kmh": 57
+      },
+      {
+       "nivel": "800 hPa (~1950 m)",
+       "dir": 262,
+       "card": "W",
+       "kmh": 70
+      },
+      {
+       "nivel": "700 hPa (~3068 m)",
+       "dir": 258,
+       "card": "W",
+       "kmh": 79
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Cerro da Angélica",
+       "elev": 331,
+       "rumo": null,
+       "subida": 1.1,
+       "teto_msl": 994,
+       "teto_agl": 663,
+       "base_msl": 1672,
+       "vento_kmh": 59,
+       "vento_dir": 272,
+       "vento_card": "W",
+       "cauda": null,
+       "traves": null,
+       "cape_max": 20,
+       "li_min": 0.2,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 9,
+       "chuva_mm": 0.0,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-11": {
+     "nota": 2.8,
+     "classe": "Fraco",
+     "motivos": [
+      "teto baixo em parte da rota (558 m acima do terreno)"
+     ],
+     "janela": "12:00 às 16:00",
+     "horas": 4,
+     "subida_media": 0.9,
+     "vel_cross_ar": 16,
+     "rota_km": null,
+     "dist_est_km": 144,
+     "razao": 0.57,
+     "direcao_voo": "W",
+     "cauda_media": null,
+     "teto_min_agl": 558,
+     "base_min_msl": 1484,
+     "rampa": {
+      "dir": "E",
+      "kmh": 17.2,
+      "rajada": 24.1,
+      "risco": "green"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 70,
+       "card": "E",
+       "kmh": 13
+      },
+      {
+       "nivel": "925 hPa (~762 m)",
+       "dir": 81,
+       "card": "E",
+       "kmh": 18
+      },
+      {
+       "nivel": "850 hPa (~1477 m)",
+       "dir": 100,
+       "card": "E",
+       "kmh": 24
+      },
+      {
+       "nivel": "800 hPa (~1987 m)",
+       "dir": 110,
+       "card": "E",
+       "kmh": 13
+      },
+      {
+       "nivel": "700 hPa (~3099 m)",
+       "dir": 260,
+       "card": "W",
+       "kmh": 14
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Cerro da Angélica",
+       "elev": 331,
+       "rumo": null,
+       "subida": 0.9,
+       "teto_msl": 889,
+       "teto_agl": 558,
+       "base_msl": 1484,
+       "vento_kmh": 20,
+       "vento_dir": 96,
+       "vento_card": "E",
+       "cauda": null,
+       "traves": null,
+       "cape_max": 5,
+       "li_min": 5.4,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 12,
+       "chuva_mm": 0.0,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       2.8
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-12": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento forte demais para decolar com segurança: E 24.3 km/h, máx. 26.2, rajada 33.4 km/h",
+      "teto baixo em parte da rota (453 m acima do terreno)"
+     ],
+     "janela": "11:00 às 16:00",
+     "horas": 5,
+     "subida_media": 0.9,
+     "vel_cross_ar": 16,
+     "rota_km": null,
+     "dist_est_km": 193,
+     "razao": 0.77,
+     "direcao_voo": "SW",
+     "cauda_media": null,
+     "teto_min_agl": 453,
+     "base_min_msl": 1325,
+     "rampa": {
+      "dir": "E",
+      "kmh": 24.3,
+      "rajada": 33.4,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 94,
+       "card": "E",
+       "kmh": 15
+      },
+      {
+       "nivel": "925 hPa (~770 m)",
+       "dir": 87,
+       "card": "E",
+       "kmh": 23
+      },
+      {
+       "nivel": "850 hPa (~1492 m)",
+       "dir": 64,
+       "card": "NE",
+       "kmh": 28
+      },
+      {
+       "nivel": "800 hPa (~2004 m)",
+       "dir": 31,
+       "card": "NE",
+       "kmh": 19
+      },
+      {
+       "nivel": "700 hPa (~3119 m)",
+       "dir": 314,
+       "card": "NW",
+       "kmh": 15
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Cerro da Angélica",
+       "elev": 331,
+       "rumo": null,
+       "subida": 0.9,
+       "teto_msl": 784,
+       "teto_agl": 453,
+       "base_msl": 1325,
+       "vento_kmh": 23,
+       "vento_dir": 62,
+       "vento_card": "NE",
+       "cauda": null,
+       "traves": null,
+       "cape_max": 35,
+       "li_min": -0.8,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 6,
+       "chuva_mm": 0.0,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-13": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento fora do quadrante da decolagem: NE 12.1 km/h, máx. 15.3, rajada 22.6 km/h",
+      "vento moderado a forte na camada de voo (28 km/h)",
+      "teto baixo em parte da rota (26 m acima do terreno)",
+      "instabilidade moderada (CAPE até 510 J/kg)",
+      "chuva provável na janela (67%)"
+     ],
+     "janela": "12:00 às 14:00",
+     "horas": 2,
+     "subida_media": 0.7,
+     "vel_cross_ar": 13,
+     "rota_km": null,
+     "dist_est_km": 83,
+     "razao": 0.33,
+     "direcao_voo": "S",
+     "cauda_media": null,
+     "teto_min_agl": 26,
+     "base_min_msl": 675,
+     "rampa": {
+      "dir": "NE",
+      "kmh": 12.1,
+      "rajada": 22.6,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 10,
+       "card": "N",
+       "kmh": 13
+      },
+      {
+       "nivel": "925 hPa (~744 m)",
+       "dir": 357,
+       "card": "N",
+       "kmh": 28
+      },
+      {
+       "nivel": "850 hPa (~1472 m)",
+       "dir": 342,
+       "card": "N",
+       "kmh": 32
+      },
+      {
+       "nivel": "800 hPa (~1990 m)",
+       "dir": 344,
+       "card": "N",
+       "kmh": 24
+      },
+      {
+       "nivel": "700 hPa (~3116 m)",
+       "dir": 327,
+       "card": "NW",
+       "kmh": 26
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Cerro da Angélica",
+       "elev": 331,
+       "rumo": null,
+       "subida": 0.7,
+       "teto_msl": 357,
+       "teto_agl": 26,
+       "base_msl": 675,
+       "vento_kmh": 28,
+       "vento_dir": 345,
+       "vento_card": "N",
+       "cauda": null,
+       "traves": null,
+       "cape_max": 510,
+       "li_min": -3.8,
+       "estab": "Moderado",
+       "sobredes": "Baixo",
+       "chuva_prob": 67,
+       "chuva_mm": 11.1,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-14": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento fora do quadrante da decolagem: NW 15.1 km/h, máx. 19.0, rajada 27.5 km/h",
+      "vento forte demais para parapente na camada de voo (55 km/h)",
+      "teto baixo em parte da rota (0 m acima do terreno)",
+      "chuva provável na janela (79%)"
+     ],
+     "janela": "12:00 às 16:00",
+     "horas": 4,
+     "subida_media": 0.7,
+     "vel_cross_ar": 13,
+     "rota_km": null,
+     "dist_est_km": 274,
+     "razao": 1.1,
+     "direcao_voo": "SE",
+     "cauda_media": null,
+     "teto_min_agl": 0,
+     "base_min_msl": 537,
+     "rampa": {
+      "dir": "NW",
+      "kmh": 15.1,
+      "rajada": 27.5,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 324,
+       "card": "NW",
+       "kmh": 11
+      },
+      {
+       "nivel": "925 hPa (~719 m)",
+       "dir": 308,
+       "card": "NW",
+       "kmh": 42
+      },
+      {
+       "nivel": "850 hPa (~1449 m)",
+       "dir": 299,
+       "card": "NW",
+       "kmh": 62
+      },
+      {
+       "nivel": "800 hPa (~1969 m)",
+       "dir": 294,
+       "card": "NW",
+       "kmh": 54
+      },
+      {
+       "nivel": "700 hPa (~3094 m)",
+       "dir": 290,
+       "card": "W",
+       "kmh": 55
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Cerro da Angélica",
+       "elev": 331,
+       "rumo": null,
+       "subida": 0.7,
+       "teto_msl": 331,
+       "teto_agl": 0,
+       "base_msl": 537,
+       "vento_kmh": 55,
+       "vento_dir": 297,
+       "vento_card": "NW",
+       "cauda": null,
+       "traves": null,
+       "cape_max": 470,
+       "li_min": -0.9,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 79,
+       "chuva_mm": 12.0,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    },
+    "2026-12-15": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "vento fora do quadrante da decolagem: W 15.4 km/h, máx. 17.8, rajada 25.5 km/h",
+      "vento moderado a forte na camada de voo (27 km/h)",
+      "teto baixo em parte da rota (572 m acima do terreno)",
+      "atmosfera instável (CAPE até 570 J/kg)"
+     ],
+     "janela": "12:00 às 17:00",
+     "horas": 5,
+     "subida_media": 1.0,
+     "vel_cross_ar": 17,
+     "rota_km": null,
+     "dist_est_km": 216,
+     "razao": 0.87,
+     "direcao_voo": "E",
+     "cauda_media": null,
+     "teto_min_agl": 572,
+     "base_min_msl": 1506,
+     "rampa": {
+      "dir": "W",
+      "kmh": 15.4,
+      "rajada": 25.5,
+      "risco": "red"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 261,
+       "card": "W",
+       "kmh": 13
+      },
+      {
+       "nivel": "925 hPa (~727 m)",
+       "dir": 259,
+       "card": "W",
+       "kmh": 24
+      },
+      {
+       "nivel": "850 hPa (~1454 m)",
+       "dir": 271,
+       "card": "W",
+       "kmh": 26
+      },
+      {
+       "nivel": "800 hPa (~1969 m)",
+       "dir": 267,
+       "card": "W",
+       "kmh": 31
+      },
+      {
+       "nivel": "700 hPa (~3089 m)",
+       "dir": 272,
+       "card": "W",
+       "kmh": 32
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Cerro da Angélica",
+       "elev": 331,
+       "rumo": null,
+       "subida": 1.0,
+       "teto_msl": 903,
+       "teto_agl": 572,
+       "base_msl": 1506,
+       "vento_kmh": 27,
+       "vento_dir": 263,
+       "vento_card": "W",
+       "cauda": null,
+       "traves": null,
+       "cape_max": 570,
+       "li_min": -4.6,
+       "estab": "Instável",
+       "sobredes": "Baixo",
+       "chuva_prob": 14,
+       "chuva_mm": 0.0,
+       "brisa": null
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.0
+      ],
+      "estado": "primeira leitura"
+     }
+    }
+   }
+  }
+ }
+}
