@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T16:53",
+ "gerado": "2026-12-09T17:08",
  "nota_boa": 7.0,
  "nota_possivel": 5.0,
  "pendentes": {},
@@ -15,7 +15,7 @@
       "vento forte demais para decolar com segurança: N 28.5 km/h, máx. 35.5, rajada 50.8 km/h",
       "vento forte demais para parapente na camada de voo (45 km/h)",
       "vento de través de 40 km/h na rota",
-      "teto baixo em parte da rota (1 m acima do terreno)",
+      "teto baixo em parte da rota (100 m acima do terreno)",
       "atmosfera instável (CAPE até 1020 J/kg)",
       "risco alto de sobredesenvolvimento",
       "chuva provável na janela (74%)",
@@ -24,13 +24,14 @@
      "janela": "11:00 às 15:00",
      "horas": 4,
      "subida_media": 0.6,
-     "vel_cross_ar": 13,
+     "subida_p90": 1.1,
+     "vel_cross_ar": 17,
      "rota_km": 120,
-     "dist_est_km": 119,
-     "razao": 0.99,
+     "dist_est_km": 138,
+     "razao": 1.15,
      "direcao_voo": null,
      "cauda_media": 17,
-     "teto_min_agl": 1,
+     "teto_min_agl": 100,
      "base_min_msl": 288,
      "rampa": {
       "dir": "N",
@@ -76,6 +77,8 @@
        "elev": 678,
        "rumo": 114,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": false,
        "teto_msl": 832,
        "teto_agl": 154,
        "base_msl": 1216,
@@ -97,6 +100,8 @@
        "elev": 58,
        "rumo": 114,
        "subida": 0.6,
+       "subida_p90": 1.0,
+       "chegada": false,
        "teto_msl": 166,
        "teto_agl": 108,
        "base_msl": 602,
@@ -118,6 +123,8 @@
        "elev": 362,
        "rumo": 114,
        "subida": 0.6,
+       "subida_p90": 1.1,
+       "chegada": false,
        "teto_msl": 462,
        "teto_agl": 100,
        "base_msl": 818,
@@ -139,6 +146,8 @@
        "elev": 0,
        "rumo": 114,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": true,
        "teto_msl": 1,
        "teto_agl": 1,
        "base_msl": 288,
@@ -162,9 +171,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-10": {
@@ -173,20 +183,21 @@
      "motivos": [
       "vento forte demais para decolar com segurança: NW 36.4 km/h, máx. 42.6, rajada 57.4 km/h",
       "vento forte demais para parapente na camada de voo (60 km/h)",
-      "teto baixo em parte da rota (446 m acima do terreno)",
+      "teto limitado em parte da rota (777 m acima do terreno)",
       "atmosfera instável (CAPE até 2200 J/kg)",
       "risco alto de sobredesenvolvimento"
      ],
      "janela": "11:00 às 16:00",
      "horas": 5,
      "subida_media": 0.9,
-     "vel_cross_ar": 16,
+     "subida_p90": 1.6,
+     "vel_cross_ar": 21,
      "rota_km": 120,
-     "dist_est_km": 356,
-     "razao": 2.96,
+     "dist_est_km": 380,
+     "razao": 3.16,
      "direcao_voo": null,
      "cauda_media": 55,
-     "teto_min_agl": 446,
+     "teto_min_agl": 777,
      "base_min_msl": 1119,
      "rampa": {
       "dir": "NW",
@@ -232,6 +243,8 @@
        "elev": 678,
        "rumo": 114,
        "subida": 1.0,
+       "subida_p90": 1.6,
+       "chegada": false,
        "teto_msl": 1455,
        "teto_agl": 777,
        "base_msl": 2166,
@@ -253,6 +266,8 @@
        "elev": 58,
        "rumo": 114,
        "subida": 1.0,
+       "subida_p90": 1.6,
+       "chegada": false,
        "teto_msl": 905,
        "teto_agl": 847,
        "base_msl": 1652,
@@ -274,6 +289,8 @@
        "elev": 362,
        "rumo": 114,
        "subida": 1.0,
+       "subida_p90": 1.7,
+       "chegada": false,
        "teto_msl": 1192,
        "teto_agl": 830,
        "base_msl": 1931,
@@ -295,6 +312,8 @@
        "elev": 0,
        "rumo": 114,
        "subida": 0.8,
+       "subida_p90": 1.3,
+       "chegada": true,
        "teto_msl": 446,
        "teto_agl": 446,
        "base_msl": 1119,
@@ -318,9 +337,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-11": {
@@ -335,10 +355,11 @@
      "janela": "11:00 às 13:00",
      "horas": 2,
      "subida_media": 0.6,
-     "vel_cross_ar": 12,
+     "subida_p90": 1.0,
+     "vel_cross_ar": 17,
      "rota_km": 120,
-     "dist_est_km": 48,
-     "razao": 0.4,
+     "dist_est_km": 57,
+     "razao": 0.47,
      "direcao_voo": null,
      "cauda_media": 12,
      "teto_min_agl": 47,
@@ -387,6 +408,8 @@
        "elev": 678,
        "rumo": 114,
        "subida": 0.6,
+       "subida_p90": 0.9,
+       "chegada": false,
        "teto_msl": 725,
        "teto_agl": 47,
        "base_msl": 1053,
@@ -408,6 +431,8 @@
        "elev": 58,
        "rumo": 114,
        "subida": 0.6,
+       "subida_p90": 1.0,
+       "chegada": false,
        "teto_msl": 200,
        "teto_agl": 142,
        "base_msl": 592,
@@ -429,6 +454,8 @@
        "elev": 362,
        "rumo": 114,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 689,
        "teto_agl": 327,
        "base_msl": 1200,
@@ -450,6 +477,8 @@
        "elev": 0,
        "rumo": 114,
        "subida": 0.6,
+       "subida_p90": 1.0,
+       "chegada": true,
        "teto_msl": 177,
        "teto_agl": 177,
        "base_msl": 725,
@@ -473,30 +502,32 @@
      ],
      "tendencia": {
       "serie": [
+       0.3,
        0.3
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-12": {
-     "nota": 0.9,
+     "nota": 1.1,
      "classe": "Fraco",
      "motivos": [
       "vento de través de 21 km/h na rota",
-      "teto baixo em parte da rota (98 m acima do terreno)",
+      "teto baixo em parte da rota (139 m acima do terreno)",
       "chance de chuva na janela (42%)",
       "brisa marítima fraca contrária na chegada (NE 21 km/h)"
      ],
      "janela": "13:00 às 15:00",
      "horas": 2,
      "subida_media": 0.8,
-     "vel_cross_ar": 14,
+     "subida_p90": 1.3,
+     "vel_cross_ar": 19,
      "rota_km": 120,
-     "dist_est_km": 46,
-     "razao": 0.39,
+     "dist_est_km": 56,
+     "razao": 0.46,
      "direcao_voo": null,
      "cauda_media": 9,
-     "teto_min_agl": 98,
+     "teto_min_agl": 139,
      "base_min_msl": 453,
      "rampa": {
       "dir": "NE",
@@ -542,6 +573,8 @@
        "elev": 678,
        "rumo": 114,
        "subida": 1.0,
+       "subida_p90": 1.7,
+       "chegada": false,
        "teto_msl": 916,
        "teto_agl": 238,
        "base_msl": 1344,
@@ -563,6 +596,8 @@
        "elev": 58,
        "rumo": 114,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 197,
        "teto_agl": 139,
        "base_msl": 574,
@@ -584,6 +619,8 @@
        "elev": 362,
        "rumo": 114,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": false,
        "teto_msl": 537,
        "teto_agl": 175,
        "base_msl": 1062,
@@ -605,6 +642,8 @@
        "elev": 0,
        "rumo": 114,
        "subida": 0.8,
+       "subida_p90": 1.3,
+       "chegada": true,
        "teto_msl": 98,
        "teto_agl": 98,
        "base_msl": 453,
@@ -628,9 +667,10 @@
      ],
      "tendencia": {
       "serie": [
-       0.9
+       0.9,
+       1.1
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-13": {
@@ -649,10 +689,11 @@
      "janela": "12:00 às 13:00",
      "horas": 1,
      "subida_media": 0.7,
-     "vel_cross_ar": 13,
+     "subida_p90": 1.1,
+     "vel_cross_ar": 18,
      "rota_km": 120,
-     "dist_est_km": 36,
-     "razao": 0.3,
+     "dist_est_km": 40,
+     "razao": 0.34,
      "direcao_voo": null,
      "cauda_media": 23,
      "teto_min_agl": 39,
@@ -701,6 +742,8 @@
        "elev": 678,
        "rumo": 114,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": false,
        "teto_msl": 717,
        "teto_agl": 39,
        "base_msl": 1040,
@@ -722,6 +765,8 @@
        "elev": 58,
        "rumo": 114,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": false,
        "teto_msl": 224,
        "teto_agl": 166,
        "base_msl": 614,
@@ -743,6 +788,8 @@
        "elev": 362,
        "rumo": 114,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 561,
        "teto_agl": 199,
        "base_msl": 968,
@@ -764,6 +811,8 @@
        "elev": 0,
        "rumo": 114,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": true,
        "teto_msl": 63,
        "teto_agl": 63,
        "base_msl": 400,
@@ -787,9 +836,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-14": {
@@ -798,7 +848,7 @@
      "motivos": [
       "vento forte demais para decolar com segurança: NW 23.9 km/h, máx. 38.6, rajada 58.1 km/h",
       "vento forte demais para parapente na camada de voo (60 km/h)",
-      "teto baixo em parte da rota (0 m acima do terreno)",
+      "teto baixo em parte da rota (96 m acima do terreno)",
       "atmosfera instável (CAPE até 1065 J/kg)",
       "risco alto de sobredesenvolvimento",
       "chuva provável na janela (86%)"
@@ -806,13 +856,14 @@
      "janela": "11:00 às 15:00",
      "horas": 4,
      "subida_media": 0.7,
-     "vel_cross_ar": 14,
+     "subida_p90": 1.2,
+     "vel_cross_ar": 18,
      "rota_km": 120,
-     "dist_est_km": 260,
-     "razao": 2.17,
+     "dist_est_km": 279,
+     "razao": 2.32,
      "direcao_voo": null,
      "cauda_media": 52,
-     "teto_min_agl": 0,
+     "teto_min_agl": 96,
      "base_min_msl": 312,
      "rampa": {
       "dir": "NW",
@@ -858,6 +909,8 @@
        "elev": 678,
        "rumo": 114,
        "subida": 0.8,
+       "subida_p90": 1.3,
+       "chegada": false,
        "teto_msl": 774,
        "teto_agl": 96,
        "base_msl": 1128,
@@ -879,6 +932,8 @@
        "elev": 58,
        "rumo": 114,
        "subida": 0.9,
+       "subida_p90": 1.5,
+       "chegada": false,
        "teto_msl": 329,
        "teto_agl": 271,
        "base_msl": 774,
@@ -900,6 +955,8 @@
        "elev": 362,
        "rumo": 114,
        "subida": 0.8,
+       "subida_p90": 1.3,
+       "chegada": false,
        "teto_msl": 538,
        "teto_agl": 176,
        "base_msl": 978,
@@ -921,6 +978,8 @@
        "elev": 0,
        "rumo": 114,
        "subida": 0.4,
+       "subida_p90": 0.7,
+       "chegada": true,
        "teto_msl": 0,
        "teto_agl": 0,
        "base_msl": 312,
@@ -944,9 +1003,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-15": {
@@ -962,10 +1022,11 @@
      "janela": "11:00 às 15:00",
      "horas": 4,
      "subida_media": 0.7,
-     "vel_cross_ar": 13,
+     "subida_p90": 1.1,
+     "vel_cross_ar": 18,
      "rota_km": 120,
-     "dist_est_km": 194,
-     "razao": 1.62,
+     "dist_est_km": 212,
+     "razao": 1.76,
      "direcao_voo": null,
      "cauda_media": 35,
      "teto_min_agl": 0,
@@ -1014,6 +1075,8 @@
        "elev": 678,
        "rumo": 114,
        "subida": 0.8,
+       "subida_p90": 1.3,
+       "chegada": false,
        "teto_msl": 678,
        "teto_agl": 0,
        "base_msl": 953,
@@ -1035,6 +1098,8 @@
        "elev": 58,
        "rumo": 114,
        "subida": 0.8,
+       "subida_p90": 1.3,
+       "chegada": false,
        "teto_msl": 78,
        "teto_agl": 20,
        "base_msl": 392,
@@ -1056,6 +1121,8 @@
        "elev": 362,
        "rumo": 114,
        "subida": 0.6,
+       "subida_p90": 1.0,
+       "chegada": false,
        "teto_msl": 362,
        "teto_agl": 0,
        "base_msl": 574,
@@ -1077,6 +1144,8 @@
        "elev": 0,
        "rumo": 114,
        "subida": 0.6,
+       "subida_p90": 0.9,
+       "chegada": true,
        "teto_msl": 18,
        "teto_agl": 18,
        "base_msl": 331,
@@ -1100,9 +1169,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     }
    }
@@ -1127,10 +1197,11 @@
      "janela": "11:00 às 14:00",
      "horas": 3,
      "subida_media": 0.7,
-     "vel_cross_ar": 13,
+     "subida_p90": 1.1,
+     "vel_cross_ar": 17,
      "rota_km": 93,
-     "dist_est_km": 70,
-     "razao": 0.75,
+     "dist_est_km": 83,
+     "razao": 0.9,
      "direcao_voo": null,
      "cauda_media": 10,
      "teto_min_agl": 0,
@@ -1179,6 +1250,8 @@
        "elev": 539,
        "rumo": 103,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 734,
        "teto_agl": 195,
        "base_msl": 1139,
@@ -1200,6 +1273,8 @@
        "elev": 21,
        "rumo": 103,
        "subida": 0.6,
+       "subida_p90": 1.0,
+       "chegada": false,
        "teto_msl": 113,
        "teto_agl": 92,
        "base_msl": 490,
@@ -1221,6 +1296,8 @@
        "elev": 21,
        "rumo": 114,
        "subida": 0.6,
+       "subida_p90": 1.0,
+       "chegada": false,
        "teto_msl": 113,
        "teto_agl": 92,
        "base_msl": 490,
@@ -1242,6 +1319,8 @@
        "elev": 0,
        "rumo": 114,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": false,
        "teto_msl": 0,
        "teto_agl": 0,
        "base_msl": 281,
@@ -1263,6 +1342,8 @@
        "elev": 0,
        "rumo": 97,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": false,
        "teto_msl": 0,
        "teto_agl": 0,
        "base_msl": 281,
@@ -1284,6 +1365,8 @@
        "elev": 6,
        "rumo": 97,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": true,
        "teto_msl": 6,
        "teto_agl": 0,
        "base_msl": 243,
@@ -1307,9 +1390,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-10": {
@@ -1318,20 +1402,21 @@
      "motivos": [
       "vento forte demais para decolar com segurança: NW 26.6 km/h, máx. 28.2, rajada 46.2 km/h",
       "vento forte demais para parapente na camada de voo (62 km/h)",
-      "teto baixo em parte da rota (609 m acima do terreno)",
+      "teto limitado em parte da rota (748 m acima do terreno)",
       "atmosfera instável (CAPE até 2200 J/kg)",
       "risco alto de sobredesenvolvimento"
      ],
      "janela": "11:00 às 16:00",
      "horas": 5,
      "subida_media": 1.0,
-     "vel_cross_ar": 17,
+     "subida_p90": 1.7,
+     "vel_cross_ar": 21,
      "rota_km": 93,
-     "dist_est_km": 378,
-     "razao": 4.09,
+     "dist_est_km": 403,
+     "razao": 4.35,
      "direcao_voo": null,
      "cauda_media": 59,
-     "teto_min_agl": 609,
+     "teto_min_agl": 748,
      "base_min_msl": 1237,
      "rampa": {
       "dir": "NW",
@@ -1377,6 +1462,8 @@
        "elev": 539,
        "rumo": 103,
        "subida": 1.0,
+       "subida_p90": 1.7,
+       "chegada": false,
        "teto_msl": 1304,
        "teto_agl": 765,
        "base_msl": 2008,
@@ -1398,6 +1485,8 @@
        "elev": 21,
        "rumo": 103,
        "subida": 1.0,
+       "subida_p90": 1.7,
+       "chegada": false,
        "teto_msl": 839,
        "teto_agl": 818,
        "base_msl": 1571,
@@ -1419,6 +1508,8 @@
        "elev": 21,
        "rumo": 114,
        "subida": 1.0,
+       "subida_p90": 1.7,
+       "chegada": false,
        "teto_msl": 839,
        "teto_agl": 818,
        "base_msl": 1571,
@@ -1440,6 +1531,8 @@
        "elev": 0,
        "rumo": 114,
        "subida": 1.0,
+       "subida_p90": 1.7,
+       "chegada": false,
        "teto_msl": 748,
        "teto_agl": 748,
        "base_msl": 1444,
@@ -1461,6 +1554,8 @@
        "elev": 0,
        "rumo": 97,
        "subida": 1.0,
+       "subida_p90": 1.7,
+       "chegada": false,
        "teto_msl": 748,
        "teto_agl": 748,
        "base_msl": 1444,
@@ -1482,6 +1577,8 @@
        "elev": 6,
        "rumo": 97,
        "subida": 1.0,
+       "subida_p90": 1.6,
+       "chegada": true,
        "teto_msl": 615,
        "teto_agl": 609,
        "base_msl": 1237,
@@ -1505,13 +1602,14 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-11": {
-     "nota": 1.5,
+     "nota": 1.8,
      "classe": "Fraco",
      "motivos": [
       "teto baixo em parte da rota (131 m acima do terreno)",
@@ -1521,10 +1619,11 @@
      "janela": "11:00 às 13:00",
      "horas": 2,
      "subida_media": 0.7,
-     "vel_cross_ar": 13,
+     "subida_p90": 1.1,
+     "vel_cross_ar": 18,
      "rota_km": 93,
-     "dist_est_km": 49,
-     "razao": 0.53,
+     "dist_est_km": 59,
+     "razao": 0.63,
      "direcao_voo": null,
      "cauda_media": 12,
      "teto_min_agl": 131,
@@ -1573,6 +1672,8 @@
        "elev": 539,
        "rumo": 103,
        "subida": 0.6,
+       "subida_p90": 1.0,
+       "chegada": false,
        "teto_msl": 670,
        "teto_agl": 131,
        "base_msl": 1067,
@@ -1594,6 +1695,8 @@
        "elev": 21,
        "rumo": 103,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 317,
        "teto_agl": 296,
        "base_msl": 780,
@@ -1615,6 +1718,8 @@
        "elev": 21,
        "rumo": 114,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 317,
        "teto_agl": 296,
        "base_msl": 780,
@@ -1636,6 +1741,8 @@
        "elev": 0,
        "rumo": 114,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 378,
        "teto_agl": 378,
        "base_msl": 903,
@@ -1657,6 +1764,8 @@
        "elev": 0,
        "rumo": 97,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 378,
        "teto_agl": 378,
        "base_msl": 903,
@@ -1678,6 +1787,8 @@
        "elev": 6,
        "rumo": 97,
        "subida": 0.6,
+       "subida_p90": 1.0,
+       "chegada": true,
        "teto_msl": 191,
        "teto_agl": 185,
        "base_msl": 753,
@@ -1701,31 +1812,33 @@
      ],
      "tendencia": {
       "serie": [
-       1.5
+       1.5,
+       1.8
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-12": {
-     "nota": 0.9,
+     "nota": 1.1,
      "classe": "Fraco",
      "motivos": [
       "vento na decolagem no limite (intensidade ou direção): E 8.0 km/h, máx. 9.7, rajada 15.8 km/h",
       "vento de través de 20 km/h na rota",
-      "teto baixo em parte da rota (90 m acima do terreno)",
+      "teto baixo em parte da rota (113 m acima do terreno)",
       "chance de chuva na janela (31%)",
       "brisa marítima contrária na chegada (NE 21 km/h à tarde)"
      ],
      "janela": "11:00 às 15:00",
      "horas": 4,
      "subida_media": 0.7,
-     "vel_cross_ar": 14,
+     "subida_p90": 1.2,
+     "vel_cross_ar": 18,
      "rota_km": 93,
-     "dist_est_km": 69,
-     "razao": 0.74,
+     "dist_est_km": 88,
+     "razao": 0.95,
      "direcao_voo": null,
      "cauda_media": 4,
-     "teto_min_agl": 90,
+     "teto_min_agl": 113,
      "base_min_msl": 447,
      "rampa": {
       "dir": "E",
@@ -1771,6 +1884,8 @@
        "elev": 539,
        "rumo": 103,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 693,
        "teto_agl": 154,
        "base_msl": 1076,
@@ -1792,6 +1907,8 @@
        "elev": 21,
        "rumo": 103,
        "subida": 0.8,
+       "subida_p90": 1.3,
+       "chegada": false,
        "teto_msl": 264,
        "teto_agl": 243,
        "base_msl": 699,
@@ -1813,6 +1930,8 @@
        "elev": 21,
        "rumo": 114,
        "subida": 0.8,
+       "subida_p90": 1.3,
+       "chegada": false,
        "teto_msl": 264,
        "teto_agl": 243,
        "base_msl": 699,
@@ -1834,6 +1953,8 @@
        "elev": 0,
        "rumo": 114,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 113,
        "teto_agl": 113,
        "base_msl": 475,
@@ -1855,6 +1976,8 @@
        "elev": 0,
        "rumo": 97,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 113,
        "teto_agl": 113,
        "base_msl": 475,
@@ -1876,6 +1999,8 @@
        "elev": 6,
        "rumo": 97,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": true,
        "teto_msl": 96,
        "teto_agl": 90,
        "base_msl": 447,
@@ -1899,9 +2024,10 @@
      ],
      "tendencia": {
       "serie": [
-       0.9
+       0.9,
+       1.1
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-13": {
@@ -1911,7 +2037,7 @@
       "vento fora do quadrante da decolagem: N 10.5 km/h, máx. 13.1, rajada 22.5 km/h",
       "vento moderado a forte na camada de voo (30 km/h)",
       "vento de través de 25 km/h na rota",
-      "teto baixo em parte da rota (59 m acima do terreno)",
+      "teto baixo em parte da rota (100 m acima do terreno)",
       "atmosfera instável (CAPE até 1860 J/kg)",
       "risco alto de sobredesenvolvimento",
       "chuva provável na janela (75%)",
@@ -1920,13 +2046,14 @@
      "janela": "12:00 às 13:00",
      "horas": 1,
      "subida_media": 0.7,
-     "vel_cross_ar": 13,
+     "subida_p90": 1.1,
+     "vel_cross_ar": 18,
      "rota_km": 93,
-     "dist_est_km": 31,
-     "razao": 0.34,
+     "dist_est_km": 36,
+     "razao": 0.39,
      "direcao_voo": null,
      "cauda_media": 18,
-     "teto_min_agl": 59,
+     "teto_min_agl": 100,
      "base_min_msl": 400,
      "rampa": {
       "dir": "N",
@@ -1972,6 +2099,8 @@
        "elev": 539,
        "rumo": 103,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": false,
        "teto_msl": 709,
        "teto_agl": 170,
        "base_msl": 1102,
@@ -1993,6 +2122,8 @@
        "elev": 21,
        "rumo": 103,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 280,
        "teto_agl": 259,
        "base_msl": 765,
@@ -2014,6 +2145,8 @@
        "elev": 21,
        "rumo": 114,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 280,
        "teto_agl": 259,
        "base_msl": 765,
@@ -2035,6 +2168,8 @@
        "elev": 0,
        "rumo": 114,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": false,
        "teto_msl": 100,
        "teto_agl": 100,
        "base_msl": 456,
@@ -2056,6 +2191,8 @@
        "elev": 0,
        "rumo": 97,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": false,
        "teto_msl": 100,
        "teto_agl": 100,
        "base_msl": 456,
@@ -2077,6 +2214,8 @@
        "elev": 6,
        "rumo": 97,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": true,
        "teto_msl": 65,
        "teto_agl": 59,
        "base_msl": 400,
@@ -2100,9 +2239,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-14": {
@@ -2112,7 +2252,7 @@
       "vento fora do quadrante da decolagem: NW 15.4 km/h, máx. 20.5, rajada 32.5 km/h",
       "vento forte demais para parapente na camada de voo (63 km/h)",
       "vento de través de 21 km/h na rota",
-      "teto baixo em parte da rota (0 m acima do terreno)",
+      "teto baixo em parte da rota (17 m acima do terreno)",
       "atmosfera instável (CAPE até 1255 J/kg)",
       "risco alto de sobredesenvolvimento",
       "chuva provável na janela (84%)"
@@ -2120,13 +2260,14 @@
      "janela": "12:00 às 15:00",
      "horas": 3,
      "subida_media": 0.5,
-     "vel_cross_ar": 11,
+     "subida_p90": 1.0,
+     "vel_cross_ar": 16,
      "rota_km": 93,
-     "dist_est_km": 199,
-     "razao": 2.15,
+     "dist_est_km": 214,
+     "razao": 2.31,
      "direcao_voo": null,
      "cauda_media": 55,
-     "teto_min_agl": 0,
+     "teto_min_agl": 17,
      "base_min_msl": 344,
      "rampa": {
       "dir": "NW",
@@ -2172,6 +2313,8 @@
        "elev": 539,
        "rumo": 103,
        "subida": 0.8,
+       "subida_p90": 1.4,
+       "chegada": false,
        "teto_msl": 771,
        "teto_agl": 232,
        "base_msl": 1195,
@@ -2193,6 +2336,8 @@
        "elev": 21,
        "rumo": 103,
        "subida": 0.5,
+       "subida_p90": 0.9,
+       "chegada": false,
        "teto_msl": 47,
        "teto_agl": 26,
        "base_msl": 715,
@@ -2214,6 +2359,8 @@
        "elev": 21,
        "rumo": 114,
        "subida": 0.5,
+       "subida_p90": 0.9,
+       "chegada": false,
        "teto_msl": 47,
        "teto_agl": 26,
        "base_msl": 715,
@@ -2235,6 +2382,8 @@
        "elev": 0,
        "rumo": 114,
        "subida": 0.5,
+       "subida_p90": 0.9,
+       "chegada": false,
        "teto_msl": 17,
        "teto_agl": 17,
        "base_msl": 494,
@@ -2256,6 +2405,8 @@
        "elev": 0,
        "rumo": 97,
        "subida": 0.5,
+       "subida_p90": 0.9,
+       "chegada": false,
        "teto_msl": 17,
        "teto_agl": 17,
        "base_msl": 494,
@@ -2277,6 +2428,8 @@
        "elev": 6,
        "rumo": 97,
        "subida": 0.4,
+       "subida_p90": 0.7,
+       "chegada": true,
        "teto_msl": 6,
        "teto_agl": 0,
        "base_msl": 344,
@@ -2300,9 +2453,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-15": {
@@ -2318,10 +2472,11 @@
      "janela": "12:00 às 15:00",
      "horas": 3,
      "subida_media": 0.7,
-     "vel_cross_ar": 14,
+     "subida_p90": 1.2,
+     "vel_cross_ar": 18,
      "rota_km": 93,
-     "dist_est_km": 156,
-     "razao": 1.69,
+     "dist_est_km": 169,
+     "razao": 1.83,
      "direcao_voo": null,
      "cauda_media": 38,
      "teto_min_agl": 0,
@@ -2370,6 +2525,8 @@
        "elev": 539,
        "rumo": 103,
        "subida": 0.8,
+       "subida_p90": 1.3,
+       "chegada": false,
        "teto_msl": 541,
        "teto_agl": 2,
        "base_msl": 845,
@@ -2391,6 +2548,8 @@
        "elev": 21,
        "rumo": 103,
        "subida": 0.8,
+       "subida_p90": 1.3,
+       "chegada": false,
        "teto_msl": 39,
        "teto_agl": 18,
        "base_msl": 352,
@@ -2412,6 +2571,8 @@
        "elev": 21,
        "rumo": 114,
        "subida": 0.8,
+       "subida_p90": 1.3,
+       "chegada": false,
        "teto_msl": 39,
        "teto_agl": 18,
        "base_msl": 352,
@@ -2433,6 +2594,8 @@
        "elev": 0,
        "rumo": 114,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": false,
        "teto_msl": 0,
        "teto_agl": 0,
        "base_msl": 250,
@@ -2454,6 +2617,8 @@
        "elev": 0,
        "rumo": 97,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": false,
        "teto_msl": 0,
        "teto_agl": 0,
        "base_msl": 250,
@@ -2475,6 +2640,8 @@
        "elev": 6,
        "rumo": 97,
        "subida": 0.6,
+       "subida_p90": 1.0,
+       "chegada": true,
        "teto_msl": 6,
        "teto_agl": 0,
        "base_msl": 306,
@@ -2498,9 +2665,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     }
    }
@@ -2523,7 +2691,8 @@
      "janela": "11:00 às 15:00",
      "horas": 4,
      "subida_media": 0.7,
-     "vel_cross_ar": 13,
+     "subida_p90": 1.1,
+     "vel_cross_ar": 18,
      "rota_km": 68,
      "dist_est_km": 0,
      "razao": 0.0,
@@ -2575,6 +2744,8 @@
        "elev": 678,
        "rumo": 146,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": false,
        "teto_msl": 832,
        "teto_agl": 154,
        "base_msl": 1216,
@@ -2596,6 +2767,8 @@
        "elev": 539,
        "rumo": 146,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 703,
        "teto_agl": 164,
        "base_msl": 1092,
@@ -2617,6 +2790,8 @@
        "elev": 539,
        "rumo": 326,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 703,
        "teto_agl": 164,
        "base_msl": 1092,
@@ -2638,6 +2813,8 @@
        "elev": 678,
        "rumo": 326,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": false,
        "teto_msl": 832,
        "teto_agl": 154,
        "base_msl": 1216,
@@ -2657,9 +2834,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-10": {
@@ -2675,7 +2853,8 @@
      "janela": "11:00 às 16:00",
      "horas": 5,
      "subida_media": 1.0,
-     "vel_cross_ar": 17,
+     "subida_p90": 1.6,
+     "vel_cross_ar": 21,
      "rota_km": 68,
      "dist_est_km": 0,
      "razao": 0.0,
@@ -2727,6 +2906,8 @@
        "elev": 678,
        "rumo": 146,
        "subida": 1.0,
+       "subida_p90": 1.6,
+       "chegada": false,
        "teto_msl": 1455,
        "teto_agl": 777,
        "base_msl": 2166,
@@ -2748,6 +2929,8 @@
        "elev": 539,
        "rumo": 146,
        "subida": 1.0,
+       "subida_p90": 1.7,
+       "chegada": false,
        "teto_msl": 1304,
        "teto_agl": 765,
        "base_msl": 2008,
@@ -2769,6 +2952,8 @@
        "elev": 539,
        "rumo": 326,
        "subida": 1.0,
+       "subida_p90": 1.7,
+       "chegada": false,
        "teto_msl": 1304,
        "teto_agl": 765,
        "base_msl": 2008,
@@ -2790,6 +2975,8 @@
        "elev": 678,
        "rumo": 326,
        "subida": 1.0,
+       "subida_p90": 1.6,
+       "chegada": false,
        "teto_msl": 1455,
        "teto_agl": 777,
        "base_msl": 2166,
@@ -2809,13 +2996,14 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-11": {
-     "nota": 0.2,
+     "nota": 0.3,
      "classe": "Fraco",
      "motivos": [
       "vento na decolagem no limite (intensidade ou direção): SE 7.4 km/h, máx. 10.7, rajada 16.4 km/h",
@@ -2825,10 +3013,11 @@
      "janela": "11:00 às 13:00",
      "horas": 2,
      "subida_media": 0.6,
-     "vel_cross_ar": 12,
+     "subida_p90": 0.9,
+     "vel_cross_ar": 16,
      "rota_km": 68,
-     "dist_est_km": 15,
-     "razao": 0.22,
+     "dist_est_km": 25,
+     "razao": 0.37,
      "direcao_voo": null,
      "cauda_media": 0,
      "teto_min_agl": 47,
@@ -2877,6 +3066,8 @@
        "elev": 678,
        "rumo": 146,
        "subida": 0.6,
+       "subida_p90": 0.9,
+       "chegada": false,
        "teto_msl": 725,
        "teto_agl": 47,
        "base_msl": 1053,
@@ -2898,6 +3089,8 @@
        "elev": 539,
        "rumo": 146,
        "subida": 0.6,
+       "subida_p90": 1.0,
+       "chegada": false,
        "teto_msl": 670,
        "teto_agl": 131,
        "base_msl": 1067,
@@ -2919,6 +3112,8 @@
        "elev": 539,
        "rumo": 326,
        "subida": 0.6,
+       "subida_p90": 1.0,
+       "chegada": false,
        "teto_msl": 670,
        "teto_agl": 131,
        "base_msl": 1067,
@@ -2940,6 +3135,8 @@
        "elev": 678,
        "rumo": 326,
        "subida": 0.6,
+       "subida_p90": 0.9,
+       "chegada": false,
        "teto_msl": 725,
        "teto_agl": 47,
        "base_msl": 1053,
@@ -2959,13 +3156,14 @@
      ],
      "tendencia": {
       "serie": [
-       0.2
+       0.2,
+       0.3
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-12": {
-     "nota": 0.0,
+     "nota": 0.9,
      "classe": "Fraco",
      "motivos": [
       "teto baixo em parte da rota (133 m acima do terreno)",
@@ -2974,10 +3172,11 @@
      "janela": "13:00 às 15:00",
      "horas": 2,
      "subida_media": 0.8,
-     "vel_cross_ar": 15,
+     "subida_p90": 1.4,
+     "vel_cross_ar": 20,
      "rota_km": 68,
-     "dist_est_km": 0,
-     "razao": 0.0,
+     "dist_est_km": 19,
+     "razao": 0.28,
      "direcao_voo": null,
      "cauda_media": 0,
      "teto_min_agl": 133,
@@ -3026,6 +3225,8 @@
        "elev": 678,
        "rumo": 146,
        "subida": 1.0,
+       "subida_p90": 1.7,
+       "chegada": false,
        "teto_msl": 916,
        "teto_agl": 238,
        "base_msl": 1344,
@@ -3047,6 +3248,8 @@
        "elev": 539,
        "rumo": 146,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 672,
        "teto_agl": 133,
        "base_msl": 1045,
@@ -3068,6 +3271,8 @@
        "elev": 539,
        "rumo": 326,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 672,
        "teto_agl": 133,
        "base_msl": 1045,
@@ -3089,6 +3294,8 @@
        "elev": 678,
        "rumo": 326,
        "subida": 1.0,
+       "subida_p90": 1.7,
+       "chegada": false,
        "teto_msl": 916,
        "teto_agl": 238,
        "base_msl": 1344,
@@ -3108,9 +3315,10 @@
      ],
      "tendencia": {
       "serie": [
-       0.0
+       0.0,
+       0.9
       ],
-      "estado": "primeira leitura"
+      "estado": "melhorando"
      }
     },
     "2026-12-13": {
@@ -3127,7 +3335,8 @@
      "janela": "12:00 às 13:00",
      "horas": 1,
      "subida_media": 0.7,
-     "vel_cross_ar": 13,
+     "subida_p90": 1.1,
+     "vel_cross_ar": 17,
      "rota_km": 68,
      "dist_est_km": 0,
      "razao": 0.0,
@@ -3179,6 +3388,8 @@
        "elev": 678,
        "rumo": 146,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": false,
        "teto_msl": 717,
        "teto_agl": 39,
        "base_msl": 1040,
@@ -3200,6 +3411,8 @@
        "elev": 539,
        "rumo": 146,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": false,
        "teto_msl": 709,
        "teto_agl": 170,
        "base_msl": 1102,
@@ -3221,6 +3434,8 @@
        "elev": 539,
        "rumo": 326,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": false,
        "teto_msl": 709,
        "teto_agl": 170,
        "base_msl": 1102,
@@ -3242,6 +3457,8 @@
        "elev": 678,
        "rumo": 326,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": false,
        "teto_msl": 717,
        "teto_agl": 39,
        "base_msl": 1040,
@@ -3261,9 +3478,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-14": {
@@ -3280,7 +3498,8 @@
      "janela": "11:00 às 15:00",
      "horas": 4,
      "subida_media": 0.8,
-     "vel_cross_ar": 14,
+     "subida_p90": 1.3,
+     "vel_cross_ar": 19,
      "rota_km": 68,
      "dist_est_km": 0,
      "razao": 0.0,
@@ -3332,6 +3551,8 @@
        "elev": 678,
        "rumo": 146,
        "subida": 0.8,
+       "subida_p90": 1.3,
+       "chegada": false,
        "teto_msl": 774,
        "teto_agl": 96,
        "base_msl": 1128,
@@ -3353,6 +3574,8 @@
        "elev": 539,
        "rumo": 146,
        "subida": 0.8,
+       "subida_p90": 1.3,
+       "chegada": false,
        "teto_msl": 732,
        "teto_agl": 193,
        "base_msl": 1136,
@@ -3374,6 +3597,8 @@
        "elev": 539,
        "rumo": 326,
        "subida": 0.8,
+       "subida_p90": 1.3,
+       "chegada": false,
        "teto_msl": 732,
        "teto_agl": 193,
        "base_msl": 1136,
@@ -3395,6 +3620,8 @@
        "elev": 678,
        "rumo": 326,
        "subida": 0.8,
+       "subida_p90": 1.3,
+       "chegada": false,
        "teto_msl": 774,
        "teto_agl": 96,
        "base_msl": 1128,
@@ -3414,9 +3641,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-15": {
@@ -3431,7 +3659,8 @@
      "janela": "11:00 às 15:00",
      "horas": 4,
      "subida_media": 0.8,
-     "vel_cross_ar": 14,
+     "subida_p90": 1.2,
+     "vel_cross_ar": 19,
      "rota_km": 68,
      "dist_est_km": 0,
      "razao": 0.0,
@@ -3483,6 +3712,8 @@
        "elev": 678,
        "rumo": 146,
        "subida": 0.8,
+       "subida_p90": 1.3,
+       "chegada": false,
        "teto_msl": 678,
        "teto_agl": 0,
        "base_msl": 953,
@@ -3504,6 +3735,8 @@
        "elev": 539,
        "rumo": 146,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 540,
        "teto_agl": 1,
        "base_msl": 836,
@@ -3525,6 +3758,8 @@
        "elev": 539,
        "rumo": 326,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 540,
        "teto_agl": 1,
        "base_msl": 836,
@@ -3546,6 +3781,8 @@
        "elev": 678,
        "rumo": 326,
        "subida": 0.8,
+       "subida_p90": 1.3,
+       "chegada": false,
        "teto_msl": 678,
        "teto_agl": 0,
        "base_msl": 953,
@@ -3565,9 +3802,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     }
    }
@@ -3582,20 +3820,21 @@
      "motivos": [
       "vento fora do quadrante da decolagem: NE 14.6 km/h, máx. 18.2, rajada 30.8 km/h",
       "vento forte demais para parapente na camada de voo (44 km/h)",
-      "teto baixo em parte da rota (63 m acima do terreno)",
+      "teto baixo em parte da rota (195 m acima do terreno)",
       "instabilidade moderada (CAPE até 660 J/kg)",
       "chuva provável na janela (74%)"
      ],
      "janela": "11:00 às 14:00",
      "horas": 3,
      "subida_media": 0.8,
-     "vel_cross_ar": 14,
+     "subida_p90": 1.2,
+     "vel_cross_ar": 19,
      "rota_km": 77,
      "dist_est_km": 0,
      "razao": 0.0,
      "direcao_voo": null,
      "cauda_media": -43,
-     "teto_min_agl": 63,
+     "teto_min_agl": 195,
      "base_min_msl": 1139,
      "rampa": {
       "dir": "NE",
@@ -3641,6 +3880,8 @@
        "elev": 539,
        "rumo": 359,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 734,
        "teto_agl": 195,
        "base_msl": 1139,
@@ -3662,6 +3903,8 @@
        "elev": 841,
        "rumo": 359,
        "subida": 0.8,
+       "subida_p90": 1.3,
+       "chegada": true,
        "teto_msl": 904,
        "teto_agl": 63,
        "base_msl": 1241,
@@ -3681,9 +3924,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-10": {
@@ -3693,7 +3937,7 @@
       "vento forte demais para decolar com segurança: NW 26.6 km/h, máx. 28.2, rajada 46.2 km/h",
       "vento forte demais para parapente na camada de voo (57 km/h)",
       "vento de través de 51 km/h na rota",
-      "teto baixo em parte da rota (424 m acima do terreno)",
+      "teto limitado em parte da rota (765 m acima do terreno)",
       "atmosfera instável (CAPE até 1205 J/kg)",
       "risco alto de sobredesenvolvimento",
       "chance de chuva na janela (36%)"
@@ -3701,13 +3945,14 @@
      "janela": "11:00 às 16:00",
      "horas": 5,
      "subida_media": 0.9,
-     "vel_cross_ar": 16,
+     "subida_p90": 1.6,
+     "vel_cross_ar": 21,
      "rota_km": 77,
      "dist_est_km": 0,
      "razao": 0.0,
      "direcao_voo": null,
      "cauda_media": -24,
-     "teto_min_agl": 424,
+     "teto_min_agl": 765,
      "base_min_msl": 1791,
      "rampa": {
       "dir": "NW",
@@ -3753,6 +3998,8 @@
        "elev": 539,
        "rumo": 359,
        "subida": 1.0,
+       "subida_p90": 1.7,
+       "chegada": false,
        "teto_msl": 1304,
        "teto_agl": 765,
        "base_msl": 2008,
@@ -3774,6 +4021,8 @@
        "elev": 841,
        "rumo": 359,
        "subida": 0.9,
+       "subida_p90": 1.5,
+       "chegada": true,
        "teto_msl": 1265,
        "teto_agl": 424,
        "base_msl": 1791,
@@ -3793,28 +4042,30 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-11": {
-     "nota": 0.0,
+     "nota": 0.2,
      "classe": "Fraco",
      "motivos": [
-      "teto baixo em parte da rota (9 m acima do terreno)",
+      "teto baixo em parte da rota (131 m acima do terreno)",
       "chuva provável na janela (77%)"
      ],
      "janela": "11:00 às 13:00",
      "horas": 2,
      "subida_media": 0.6,
-     "vel_cross_ar": 12,
+     "subida_p90": 1.0,
+     "vel_cross_ar": 17,
      "rota_km": 77,
-     "dist_est_km": 1,
-     "razao": 0.01,
+     "dist_est_km": 10,
+     "razao": 0.13,
      "direcao_voo": null,
      "cauda_media": -12,
-     "teto_min_agl": 9,
+     "teto_min_agl": 131,
      "base_min_msl": 1067,
      "rampa": {
       "dir": "SE",
@@ -3860,6 +4111,8 @@
        "elev": 539,
        "rumo": 359,
        "subida": 0.6,
+       "subida_p90": 1.0,
+       "chegada": false,
        "teto_msl": 670,
        "teto_agl": 131,
        "base_msl": 1067,
@@ -3881,6 +4134,8 @@
        "elev": 841,
        "rumo": 359,
        "subida": 0.6,
+       "subida_p90": 1.0,
+       "chegada": true,
        "teto_msl": 850,
        "teto_agl": 9,
        "base_msl": 1128,
@@ -3900,9 +4155,10 @@
      ],
      "tendencia": {
       "serie": [
-       0.0
+       0.0,
+       0.2
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-12": {
@@ -3910,7 +4166,7 @@
      "classe": "Fraco",
      "motivos": [
       "vento na decolagem no limite (intensidade ou direção): E 8.0 km/h, máx. 9.7, rajada 15.8 km/h",
-      "teto baixo em parte da rota (104 m acima do terreno)",
+      "teto baixo em parte da rota (154 m acima do terreno)",
       "instabilidade moderada (CAPE até 860 J/kg)",
       "risco moderado de sobredesenvolvimento",
       "chuva provável na janela (62%)"
@@ -3918,13 +4174,14 @@
      "janela": "11:00 às 15:00",
      "horas": 4,
      "subida_media": 0.8,
-     "vel_cross_ar": 14,
+     "subida_p90": 1.2,
+     "vel_cross_ar": 19,
      "rota_km": 77,
-     "dist_est_km": 0,
-     "razao": 0.0,
+     "dist_est_km": 7,
+     "razao": 0.08,
      "direcao_voo": null,
      "cauda_media": -17,
-     "teto_min_agl": 104,
+     "teto_min_agl": 154,
      "base_min_msl": 1076,
      "rampa": {
       "dir": "E",
@@ -3970,6 +4227,8 @@
        "elev": 539,
        "rumo": 359,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 693,
        "teto_agl": 154,
        "base_msl": 1076,
@@ -3991,6 +4250,8 @@
        "elev": 841,
        "rumo": 359,
        "subida": 0.8,
+       "subida_p90": 1.3,
+       "chegada": true,
        "teto_msl": 945,
        "teto_agl": 104,
        "base_msl": 1304,
@@ -4010,9 +4271,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-13": {
@@ -4022,7 +4284,7 @@
       "vento fora do quadrante da decolagem: N 10.5 km/h, máx. 13.1, rajada 22.5 km/h",
       "vento forte demais para parapente na camada de voo (36 km/h)",
       "vento de través de 16 km/h na rota",
-      "teto baixo em parte da rota (0 m acima do terreno)",
+      "teto baixo em parte da rota (170 m acima do terreno)",
       "atmosfera instável (CAPE até 1860 J/kg)",
       "risco alto de sobredesenvolvimento",
       "chuva provável na janela (78%)"
@@ -4030,13 +4292,14 @@
      "janela": "12:00 às 13:00",
      "horas": 1,
      "subida_media": 0.6,
-     "vel_cross_ar": 13,
+     "subida_p90": 1.1,
+     "vel_cross_ar": 17,
      "rota_km": 77,
      "dist_est_km": 0,
      "razao": 0.0,
      "direcao_voo": null,
      "cauda_media": -30,
-     "teto_min_agl": 0,
+     "teto_min_agl": 170,
      "base_min_msl": 1041,
      "rampa": {
       "dir": "N",
@@ -4082,6 +4345,8 @@
        "elev": 539,
        "rumo": 359,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": false,
        "teto_msl": 709,
        "teto_agl": 170,
        "base_msl": 1102,
@@ -4103,6 +4368,8 @@
        "elev": 841,
        "rumo": 359,
        "subida": 0.6,
+       "subida_p90": 1.0,
+       "chegada": true,
        "teto_msl": 841,
        "teto_agl": 0,
        "base_msl": 1041,
@@ -4122,9 +4389,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-14": {
@@ -4134,7 +4402,7 @@
       "vento fora do quadrante da decolagem: NW 15.4 km/h, máx. 20.5, rajada 32.5 km/h",
       "vento forte demais para parapente na camada de voo (50 km/h)",
       "vento de través de 42 km/h na rota",
-      "teto baixo em parte da rota (0 m acima do terreno)",
+      "teto baixo em parte da rota (232 m acima do terreno)",
       "atmosfera instável (CAPE até 1465 J/kg)",
       "risco alto de sobredesenvolvimento",
       "chuva provável na janela (86%)"
@@ -4142,13 +4410,14 @@
      "janela": "12:00 às 15:00",
      "horas": 3,
      "subida_media": 0.9,
-     "vel_cross_ar": 15,
+     "subida_p90": 1.4,
+     "vel_cross_ar": 20,
      "rota_km": 77,
      "dist_est_km": 0,
      "razao": 0.0,
      "direcao_voo": null,
      "cauda_media": -30,
-     "teto_min_agl": 0,
+     "teto_min_agl": 232,
      "base_min_msl": 1010,
      "rampa": {
       "dir": "NW",
@@ -4194,6 +4463,8 @@
        "elev": 539,
        "rumo": 359,
        "subida": 0.8,
+       "subida_p90": 1.4,
+       "chegada": false,
        "teto_msl": 771,
        "teto_agl": 232,
        "base_msl": 1195,
@@ -4215,6 +4486,8 @@
        "elev": 841,
        "rumo": 359,
        "subida": 0.9,
+       "subida_p90": 1.5,
+       "chegada": true,
        "teto_msl": 841,
        "teto_agl": 0,
        "base_msl": 1010,
@@ -4234,9 +4507,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-15": {
@@ -4245,20 +4519,21 @@
      "motivos": [
       "vento forte na camada de voo (33 km/h)",
       "vento de través de 30 km/h na rota",
-      "teto baixo em parte da rota (0 m acima do terreno)",
+      "teto baixo em parte da rota (2 m acima do terreno)",
       "instabilidade moderada (CAPE até 730 J/kg)",
       "chuva provável na janela (64%)"
      ],
      "janela": "12:00 às 15:00",
      "horas": 3,
      "subida_media": 0.8,
-     "vel_cross_ar": 14,
+     "subida_p90": 1.2,
+     "vel_cross_ar": 19,
      "rota_km": 77,
-     "dist_est_km": 12,
-     "razao": 0.15,
+     "dist_est_km": 26,
+     "razao": 0.34,
      "direcao_voo": null,
      "cauda_media": -10,
-     "teto_min_agl": 0,
+     "teto_min_agl": 2,
      "base_min_msl": 845,
      "rampa": {
       "dir": "NW",
@@ -4304,6 +4579,8 @@
        "elev": 539,
        "rumo": 359,
        "subida": 0.8,
+       "subida_p90": 1.3,
+       "chegada": false,
        "teto_msl": 541,
        "teto_agl": 2,
        "base_msl": 845,
@@ -4325,6 +4602,8 @@
        "elev": 841,
        "rumo": 359,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": true,
        "teto_msl": 841,
        "teto_agl": 0,
        "base_msl": 1053,
@@ -4344,9 +4623,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.1,
        0.1
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     }
    }
@@ -4369,10 +4649,11 @@
      "janela": "12:00 às 15:00",
      "horas": 3,
      "subida_media": 0.9,
-     "vel_cross_ar": 16,
+     "subida_p90": 1.4,
+     "vel_cross_ar": 20,
      "rota_km": null,
-     "dist_est_km": 140,
-     "razao": 0.7,
+     "dist_est_km": 153,
+     "razao": 0.76,
      "direcao_voo": "S",
      "cauda_media": null,
      "teto_min_agl": 68,
@@ -4421,6 +4702,8 @@
        "elev": 409,
        "rumo": null,
        "subida": 0.9,
+       "subida_p90": 1.4,
+       "chegada": false,
        "teto_msl": 477,
        "teto_agl": 68,
        "base_msl": 815,
@@ -4440,9 +4723,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-10": {
@@ -4456,10 +4740,11 @@
      "janela": "11:00 às 16:00",
      "horas": 5,
      "subida_media": 0.9,
-     "vel_cross_ar": 16,
+     "subida_p90": 1.5,
+     "vel_cross_ar": 20,
      "rota_km": null,
-     "dist_est_km": 277,
-     "razao": 1.39,
+     "dist_est_km": 301,
+     "razao": 1.51,
      "direcao_voo": "E",
      "cauda_media": null,
      "teto_min_agl": 538,
@@ -4508,6 +4793,8 @@
        "elev": 409,
        "rumo": null,
        "subida": 0.9,
+       "subida_p90": 1.5,
+       "chegada": false,
        "teto_msl": 947,
        "teto_agl": 538,
        "base_msl": 1672,
@@ -4527,13 +4814,14 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-11": {
-     "nota": 1.3,
+     "nota": 1.5,
      "classe": "Fraco",
      "motivos": [
       "vento na decolagem no limite (intensidade ou direção): E 19.0 km/h, máx. 23.9, rajada 30.8 km/h",
@@ -4543,10 +4831,11 @@
      "janela": "12:00 às 16:00",
      "horas": 4,
      "subida_media": 0.7,
-     "vel_cross_ar": 13,
+     "subida_p90": 1.2,
+     "vel_cross_ar": 18,
      "rota_km": null,
-     "dist_est_km": 131,
-     "razao": 0.66,
+     "dist_est_km": 151,
+     "razao": 0.76,
      "direcao_voo": "W",
      "cauda_media": null,
      "teto_min_agl": 131,
@@ -4595,6 +4884,8 @@
        "elev": 409,
        "rumo": null,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 540,
        "teto_agl": 131,
        "base_msl": 912,
@@ -4614,9 +4905,10 @@
      ],
      "tendencia": {
       "serie": [
-       1.3
+       1.3,
+       1.5
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-12": {
@@ -4629,10 +4921,11 @@
      "janela": "10:00 às 11:00",
      "horas": 1,
      "subida_media": 1.0,
-     "vel_cross_ar": 17,
+     "subida_p90": 1.6,
+     "vel_cross_ar": 21,
      "rota_km": null,
-     "dist_est_km": 39,
-     "razao": 0.2,
+     "dist_est_km": 44,
+     "razao": 0.22,
      "direcao_voo": "SW",
      "cauda_media": null,
      "teto_min_agl": 227,
@@ -4681,6 +4974,8 @@
        "elev": 409,
        "rumo": null,
        "subida": 1.0,
+       "subida_p90": 1.6,
+       "chegada": false,
        "teto_msl": 636,
        "teto_agl": 227,
        "base_msl": 1059,
@@ -4700,9 +4995,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.8,
        0.8
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-13": {
@@ -4719,10 +5015,11 @@
      "janela": "11:00 às 16:00",
      "horas": 5,
      "subida_media": 0.7,
-     "vel_cross_ar": 13,
+     "subida_p90": 1.1,
+     "vel_cross_ar": 17,
      "rota_km": null,
-     "dist_est_km": 257,
-     "razao": 1.28,
+     "dist_est_km": 277,
+     "razao": 1.39,
      "direcao_voo": "SE",
      "cauda_media": null,
      "teto_min_agl": 0,
@@ -4771,6 +5068,8 @@
        "elev": 409,
        "rumo": null,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": false,
        "teto_msl": 409,
        "teto_agl": 0,
        "base_msl": 621,
@@ -4790,9 +5089,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-14": {
@@ -4808,10 +5108,11 @@
      "janela": "11:00 às 15:00",
      "horas": 4,
      "subida_media": 0.7,
-     "vel_cross_ar": 13,
+     "subida_p90": 1.2,
+     "vel_cross_ar": 18,
      "rota_km": null,
-     "dist_est_km": 306,
-     "razao": 1.53,
+     "dist_est_km": 325,
+     "razao": 1.63,
      "direcao_voo": "SE",
      "cauda_media": null,
      "teto_min_agl": 0,
@@ -4860,6 +5161,8 @@
        "elev": 409,
        "rumo": null,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 409,
        "teto_agl": 0,
        "base_msl": 571,
@@ -4879,13 +5182,14 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-15": {
-     "nota": 1.8,
+     "nota": 2.1,
      "classe": "Fraco",
      "motivos": [
       "teto baixo em parte da rota (394 m acima do terreno)",
@@ -4894,10 +5198,11 @@
      "janela": "12:00 às 16:00",
      "horas": 4,
      "subida_media": 1.0,
-     "vel_cross_ar": 17,
+     "subida_p90": 1.6,
+     "vel_cross_ar": 21,
      "rota_km": null,
-     "dist_est_km": 153,
-     "razao": 0.77,
+     "dist_est_km": 171,
+     "razao": 0.85,
      "direcao_voo": "NE",
      "cauda_media": null,
      "teto_min_agl": 394,
@@ -4946,6 +5251,8 @@
        "elev": 409,
        "rumo": null,
        "subida": 1.0,
+       "subida_p90": 1.6,
+       "chegada": false,
        "teto_msl": 803,
        "teto_agl": 394,
        "base_msl": 1312,
@@ -4965,9 +5272,10 @@
      ],
      "tendencia": {
       "serie": [
-       1.8
+       1.8,
+       2.1
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     }
    }
@@ -4989,10 +5297,11 @@
      "janela": "11:00 às 15:00",
      "horas": 4,
      "subida_media": 0.7,
-     "vel_cross_ar": 13,
+     "subida_p90": 1.2,
+     "vel_cross_ar": 18,
      "rota_km": null,
-     "dist_est_km": 186,
-     "razao": 0.74,
+     "dist_est_km": 206,
+     "razao": 0.82,
      "direcao_voo": "S",
      "cauda_media": null,
      "teto_min_agl": 143,
@@ -5041,6 +5350,8 @@
        "elev": 331,
        "rumo": null,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 474,
        "teto_agl": 143,
        "base_msl": 853,
@@ -5060,9 +5371,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-10": {
@@ -5076,10 +5388,11 @@
      "janela": "10:00 às 16:00",
      "horas": 6,
      "subida_media": 1.1,
-     "vel_cross_ar": 17,
+     "subida_p90": 1.8,
+     "vel_cross_ar": 22,
      "rota_km": null,
-     "dist_est_km": 456,
-     "razao": 1.82,
+     "dist_est_km": 484,
+     "razao": 1.94,
      "direcao_voo": "E",
      "cauda_media": null,
      "teto_min_agl": 663,
@@ -5128,6 +5441,8 @@
        "elev": 331,
        "rumo": null,
        "subida": 1.1,
+       "subida_p90": 1.8,
+       "chegada": false,
        "teto_msl": 994,
        "teto_agl": 663,
        "base_msl": 1672,
@@ -5147,13 +5462,14 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-11": {
-     "nota": 2.8,
+     "nota": 3.1,
      "classe": "Fraco",
      "motivos": [
       "teto baixo em parte da rota (558 m acima do terreno)"
@@ -5161,10 +5477,11 @@
      "janela": "12:00 às 16:00",
      "horas": 4,
      "subida_media": 0.9,
-     "vel_cross_ar": 16,
+     "subida_p90": 1.4,
+     "vel_cross_ar": 20,
      "rota_km": null,
-     "dist_est_km": 144,
-     "razao": 0.57,
+     "dist_est_km": 160,
+     "razao": 0.64,
      "direcao_voo": "W",
      "cauda_media": null,
      "teto_min_agl": 558,
@@ -5213,6 +5530,8 @@
        "elev": 331,
        "rumo": null,
        "subida": 0.9,
+       "subida_p90": 1.4,
+       "chegada": false,
        "teto_msl": 889,
        "teto_agl": 558,
        "base_msl": 1484,
@@ -5232,9 +5551,10 @@
      ],
      "tendencia": {
       "serie": [
-       2.8
+       2.8,
+       3.1
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-12": {
@@ -5247,10 +5567,11 @@
      "janela": "11:00 às 16:00",
      "horas": 5,
      "subida_media": 0.9,
-     "vel_cross_ar": 16,
+     "subida_p90": 1.5,
+     "vel_cross_ar": 20,
      "rota_km": null,
-     "dist_est_km": 193,
-     "razao": 0.77,
+     "dist_est_km": 217,
+     "razao": 0.87,
      "direcao_voo": "SW",
      "cauda_media": null,
      "teto_min_agl": 453,
@@ -5299,6 +5620,8 @@
        "elev": 331,
        "rumo": null,
        "subida": 0.9,
+       "subida_p90": 1.5,
+       "chegada": false,
        "teto_msl": 784,
        "teto_agl": 453,
        "base_msl": 1325,
@@ -5318,9 +5641,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-13": {
@@ -5336,10 +5660,11 @@
      "janela": "12:00 às 14:00",
      "horas": 2,
      "subida_media": 0.7,
-     "vel_cross_ar": 13,
+     "subida_p90": 1.1,
+     "vel_cross_ar": 17,
      "rota_km": null,
-     "dist_est_km": 83,
-     "razao": 0.33,
+     "dist_est_km": 91,
+     "razao": 0.37,
      "direcao_voo": "S",
      "cauda_media": null,
      "teto_min_agl": 26,
@@ -5388,6 +5713,8 @@
        "elev": 331,
        "rumo": null,
        "subida": 0.7,
+       "subida_p90": 1.1,
+       "chegada": false,
        "teto_msl": 357,
        "teto_agl": 26,
        "base_msl": 675,
@@ -5407,9 +5734,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-14": {
@@ -5424,10 +5752,11 @@
      "janela": "12:00 às 16:00",
      "horas": 4,
      "subida_media": 0.7,
-     "vel_cross_ar": 13,
+     "subida_p90": 1.2,
+     "vel_cross_ar": 18,
      "rota_km": null,
-     "dist_est_km": 274,
-     "razao": 1.1,
+     "dist_est_km": 294,
+     "razao": 1.18,
      "direcao_voo": "SE",
      "cauda_media": null,
      "teto_min_agl": 0,
@@ -5476,6 +5805,8 @@
        "elev": 331,
        "rumo": null,
        "subida": 0.7,
+       "subida_p90": 1.2,
+       "chegada": false,
        "teto_msl": 331,
        "teto_agl": 0,
        "base_msl": 537,
@@ -5495,9 +5826,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     },
     "2026-12-15": {
@@ -5512,10 +5844,11 @@
      "janela": "12:00 às 17:00",
      "horas": 5,
      "subida_media": 1.0,
-     "vel_cross_ar": 17,
+     "subida_p90": 1.7,
+     "vel_cross_ar": 22,
      "rota_km": null,
-     "dist_est_km": 216,
-     "razao": 0.87,
+     "dist_est_km": 241,
+     "razao": 0.97,
      "direcao_voo": "E",
      "cauda_media": null,
      "teto_min_agl": 572,
@@ -5564,6 +5897,8 @@
        "elev": 331,
        "rumo": null,
        "subida": 1.0,
+       "subida_p90": 1.7,
+       "chegada": false,
        "teto_msl": 903,
        "teto_agl": 572,
        "base_msl": 1506,
@@ -5583,9 +5918,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     }
    }
