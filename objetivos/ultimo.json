@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-16T06:36",
+ "gerado": "2026-12-16T15:26",
  "nota_boa": 7.0,
  "nota_possivel": 5.0,
  "pendentes": {},
@@ -7,36 +7,38 @@
   "SAPIRANGA_PRAIA": {
    "nome": "Sapiranga → Praia",
    "obs": "Chegada em qualquer praia: avalia o trajeto cadastrado e as praias de Cidreira a Torres a partir do Sap_Praia002.",
+   "gerado": "2026-12-16T15:26",
    "dias": {
     "2026-12-16": {
-     "nota": 5.2,
-     "classe": "Possível",
+     "nota": 3.1,
+     "classe": "Fraco",
      "motivos": [
-      "vento pouco alinhado entre as camadas (50° em Praia de Tramandaí)",
+      "vento forte na camada de voo (até 36 km/h)",
+      "vento pouco alinhado entre as camadas (58° em Praia (Sap_Praia004))",
       "vento de través de 18 km/h na rota",
       "teto limitado em parte da rota (707 m acima do terreno)",
-      "brisa marítima fraca contrária na chegada (SE 14 km/h)"
+      "brisa marítima fraca contrária na chegada (SE 15 km/h)"
      ],
-     "janela": "11:00 às 17:00",
-     "horas": 6,
+     "janela": "10:00 às 17:00",
+     "horas": 7,
      "decolagem": {
-      "inicio": 11,
+      "inicio": 10,
       "limite": 14,
-      "tempo_rota_h": 2.8,
-      "chegada": "13:50",
-      "texto": "decolar entre 11h e 14h; rota estimada em 2.8 h (decolando às 11h, chegada por volta das 13:50), janela térmica até 17h"
+      "tempo_rota_h": 2.7,
+      "chegada": "12:43",
+      "texto": "decolar entre 10h e 14h; rota estimada em 2.7 h (decolando às 10h, chegada por volta das 12:43), janela térmica até 17h"
      },
-     "teto_trajeto": "decolagem 1.404 m · km 26 892 m · km 59 707 m · chegada (km 93) 420 m",
+     "teto_trajeto": "decolagem 1.435 m · km 26 925 m · km 77 707 m · chegada (km 93) 188 m",
      "alinhamento": {
-      "dif_graus": 50,
+      "dif_graus": 58,
       "estado": "pouco desalinhado",
-      "vento_max": 35,
-      "texto": "pouco desalinhado (50° entre 950 a 800 hPa; 950 hPa (~546 m) SW 18 · 925 hPa (~776 m) SW 19 · 900 hPa (~1012 m) SW 23 · 850 hPa (~1497 m) W 25 · 800 hPa (~2004 m) W 32)"
+      "vento_max": 36,
+      "texto": "pouco desalinhado (58° entre 950 a 800 hPa; 950 hPa (~548 m) SW 16 · 925 hPa (~778 m) SW 18 · 900 hPa (~1013 m) SW 21 · 850 hPa (~1498 m) W 28 · 800 hPa (~2007 m) W 32)"
      },
      "excepcional": {
       "flag": false,
-      "potencial": 2.11,
-      "potencial_km": 196,
+      "potencial": 2.57,
+      "potencial_km": 238,
       "texto": ""
      },
      "subida_media": 1.2,
@@ -44,47 +46,47 @@
      "vel_cross_ar": 23,
      "rota_km": 93,
      "dist_est_km": 93,
-     "razao": 2.11,
+     "razao": 2.57,
      "direcao_voo": null,
-     "cauda_media": 14,
+     "cauda_media": 17,
      "teto_min_agl": 707,
-     "base_min_msl": 1194,
+     "base_min_msl": 1125,
      "rampa": {
       "dir": "SW",
-      "kmh": 10.0,
-      "rajada": 19.8,
+      "kmh": 9.6,
+      "rajada": 19.6,
       "risco": "green"
      },
      "perfil_13h": [
       {
        "nivel": "10 m",
-       "dir": 226,
+       "dir": 225,
        "card": "SW",
        "kmh": 9
       },
       {
-       "nivel": "925 hPa (~779 m)",
-       "dir": 238,
+       "nivel": "925 hPa (~780 m)",
+       "dir": 236,
        "card": "SW",
        "kmh": 15
       },
       {
-       "nivel": "850 hPa (~1504 m)",
-       "dir": 258,
+       "nivel": "850 hPa (~1506 m)",
+       "dir": 250,
        "card": "W",
        "kmh": 14
       },
       {
-       "nivel": "800 hPa (~2013 m)",
-       "dir": 273,
+       "nivel": "800 hPa (~2016 m)",
+       "dir": 269,
        "card": "W",
-       "kmh": 14
+       "kmh": 15
       },
       {
-       "nivel": "700 hPa (~3119 m)",
-       "dir": 246,
+       "nivel": "700 hPa (~3121 m)",
+       "dir": 245,
        "card": "SW",
-       "kmh": 31
+       "kmh": 33
       }
      ],
      "pontos": [
@@ -94,22 +96,22 @@
        "elev": 539,
        "rumo": 103,
        "subida": 1.2,
-       "subida_p90": 2.0,
+       "subida_p90": 2.1,
        "chegada": false,
-       "teto_msl": 1404,
-       "teto_agl": 865,
-       "base_msl": 2161,
+       "teto_msl": 1435,
+       "teto_agl": 896,
+       "base_msl": 2208,
        "vento_kmh": 15,
-       "vento_dir": 253,
+       "vento_dir": 250,
        "vento_card": "W",
        "cauda": 13,
-       "traves": -7,
+       "traves": -8,
        "hora_passagem": null,
        "cape_max": 65,
-       "li_min": 0.9,
+       "li_min": 1.5,
        "estab": "Estável",
        "sobredes": "Baixo",
-       "chuva_prob": 1,
+       "chuva_prob": 0,
        "chuva_mm": 0.0,
        "brisa": null
       },
@@ -121,17 +123,17 @@
        "subida": 1.2,
        "subida_p90": 2.1,
        "chegada": false,
-       "teto_msl": 892,
-       "teto_agl": 871,
-       "base_msl": 1652,
-       "vento_kmh": 16,
-       "vento_dir": 254,
+       "teto_msl": 925,
+       "teto_agl": 904,
+       "base_msl": 1702,
+       "vento_kmh": 17,
+       "vento_dir": 250,
        "vento_card": "W",
-       "cauda": 15,
-       "traves": -9,
-       "hora_passagem": "11:43",
-       "cape_max": 145,
-       "li_min": 0.5,
+       "cauda": 16,
+       "traves": -13,
+       "hora_passagem": "10:44",
+       "cape_max": 100,
+       "li_min": 1.2,
        "estab": "Estável",
        "sobredes": "Baixo",
        "chuva_prob": 2,
@@ -142,21 +144,21 @@
        "nome": "Sap_Praia002",
        "km": 26,
        "elev": 21,
-       "rumo": 123,
+       "rumo": 114,
        "subida": 1.2,
        "subida_p90": 2.1,
        "chegada": false,
-       "teto_msl": 892,
-       "teto_agl": 871,
-       "base_msl": 1652,
-       "vento_kmh": 16,
-       "vento_dir": 254,
+       "teto_msl": 925,
+       "teto_agl": 904,
+       "base_msl": 1702,
+       "vento_kmh": 17,
+       "vento_dir": 250,
        "vento_card": "W",
-       "cauda": 11,
+       "cauda": 12,
        "traves": -12,
        "hora_passagem": null,
-       "cape_max": 145,
-       "li_min": 0.5,
+       "cape_max": 100,
+       "li_min": 1.2,
        "estab": "Estável",
        "sobredes": "Baixo",
        "chuva_prob": 2,
@@ -164,57 +166,82 @@
        "brisa": null
       },
       {
-       "nome": "Sap_Praia002→Praia de Tramandaí 50%",
-       "km": 59,
+       "nome": "Sap_Praia003",
+       "km": 77,
        "elev": 0,
-       "rumo": 123,
+       "rumo": 114,
        "subida": 1.2,
-       "subida_p90": 1.9,
+       "subida_p90": 2.0,
        "chegada": false,
        "teto_msl": 707,
        "teto_agl": 707,
        "base_msl": 1381,
        "vento_kmh": 23,
-       "vento_dir": 259,
+       "vento_dir": 255,
        "vento_card": "W",
-       "cauda": 15,
-       "traves": -17,
-       "hora_passagem": "12:48",
+       "cauda": 17,
+       "traves": -18,
+       "hora_passagem": "12:23",
        "cape_max": 45,
-       "li_min": 0.3,
+       "li_min": 1.0,
        "estab": "Estável",
        "sobredes": "Baixo",
-       "chuva_prob": 0,
+       "chuva_prob": 2,
        "chuva_mm": 0.0,
        "brisa": null
       },
       {
-       "nome": "Praia de Tramandaí",
-       "km": 93,
-       "elev": 3,
-       "rumo": 123,
-       "subida": 1.1,
-       "subida_p90": 1.9,
-       "chegada": true,
-       "teto_msl": 420,
-       "teto_agl": 417,
-       "base_msl": 1194,
-       "vento_kmh": 26,
-       "vento_dir": 260,
+       "nome": "Sap_Praia003",
+       "km": 77,
+       "elev": 0,
+       "rumo": 97,
+       "subida": 1.2,
+       "subida_p90": 2.0,
+       "chegada": false,
+       "teto_msl": 707,
+       "teto_agl": 707,
+       "base_msl": 1381,
+       "vento_kmh": 23,
+       "vento_dir": 255,
        "vento_card": "W",
-       "cauda": 18,
-       "traves": -18,
-       "hora_passagem": "13:50",
-       "cape_max": 40,
-       "li_min": 0.1,
+       "cauda": 21,
+       "traves": -9,
+       "hora_passagem": null,
+       "cape_max": 45,
+       "li_min": 1.0,
        "estab": "Estável",
        "sobredes": "Baixo",
-       "chuva_prob": 0,
+       "chuva_prob": 2,
+       "chuva_mm": 0.0,
+       "brisa": null
+      },
+      {
+       "nome": "Praia (Sap_Praia004)",
+       "km": 93,
+       "elev": 6,
+       "rumo": 97,
+       "subida": 1.1,
+       "subida_p90": 1.8,
+       "chegada": true,
+       "teto_msl": 188,
+       "teto_agl": 182,
+       "base_msl": 1125,
+       "vento_kmh": 27,
+       "vento_dir": 256,
+       "vento_card": "W",
+       "cauda": 24,
+       "traves": -9,
+       "hora_passagem": "12:43",
+       "cape_max": 25,
+       "li_min": 1.3,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 2,
        "chuva_mm": 0.0,
        "brisa": {
-        "kmh": 14,
+        "kmh": 15,
         "card": "SE",
-        "contra": 13
+        "contra": 11
        }
       }
      ],
@@ -224,78 +251,71 @@
        "ate_km": 26,
        "km": 26.0,
        "rumo": 103,
-       "hora": "11h",
-       "vento": "W 18 km/h",
-       "cauda": 15,
-       "traves": -9,
-       "vel_solo": 37,
+       "hora": "10h",
+       "vento": "SW 21 km/h",
+       "cauda": 16,
+       "traves": -13,
+       "vel_solo": 35,
        "ate": 1,
-       "chegada": "11:43"
+       "chegada": "10:44"
       },
       {
        "de_km": 26,
-       "ate_km": 59,
-       "km": 33.4,
-       "rumo": 123,
-       "hora": "11h",
-       "vento": "W 23 km/h",
-       "cauda": 15,
-       "traves": -17,
+       "ate_km": 77,
+       "km": 51.2,
+       "rumo": 114,
+       "hora": "10h",
+       "vento": "SW 25 km/h",
+       "cauda": 17,
+       "traves": -18,
        "vel_solo": 31,
        "ate": 3,
-       "chegada": "12:48"
+       "chegada": "12:23"
       },
       {
-       "de_km": 59,
+       "de_km": 77,
        "ate_km": 93,
-       "km": 33.4,
-       "rumo": 123,
+       "km": 15.5,
+       "rumo": 97,
        "hora": "12h",
-       "vento": "W 25 km/h",
-       "cauda": 18,
-       "traves": -18,
-       "vel_solo": 32,
-       "ate": 4,
-       "chegada": "13:50"
+       "vento": "W 26 km/h",
+       "cauda": 24,
+       "traves": -9,
+       "vel_solo": 45,
+       "ate": 5,
+       "chegada": "12:43"
       }
      ],
      "via": "trajeto cadastrado",
-     "chegada_nome": "Praia de Tramandaí",
+     "chegada_nome": "Praia (Sap_Praia004)",
      "alternativas": [
       {
        "via": "trajeto cadastrado",
-       "praia": "Praia de Tramandaí",
-       "nota": 5.2,
+       "praia": "Praia (Sap_Praia004)",
+       "nota": 3.1,
        "rota_km": 93,
-       "tempo_h": 2.8
+       "tempo_h": 2.7
       },
       {
        "via": "trajeto cadastrado",
-       "praia": "Praia de Cidreira",
+       "praia": "Praia de Tramandaí",
        "nota": 3.1,
-       "rota_km": 102,
-       "tempo_h": 4.6
+       "rota_km": 93,
+       "tempo_h": 3.2
       },
       {
        "via": "trajeto cadastrado",
        "praia": "Praia de Capão da Canoa",
        "nota": 2.6,
        "rota_km": 95,
-       "tempo_h": 2.3
-      },
-      {
-       "via": "trajeto cadastrado",
-       "praia": "Praia (Sap_Praia004)",
-       "nota": 2.6,
-       "rota_km": 93,
-       "tempo_h": 2.5
+       "tempo_h": 2.4
       },
       {
        "via": "trajeto cadastrado",
        "praia": "Praia de Arroio do Sal",
        "nota": 1.7,
        "rota_km": 106,
-       "tempo_h": 2.5
+       "tempo_h": 2.4
       },
       {
        "via": "trajeto cadastrado",
@@ -303,6 +323,13 @@
        "nota": 1.4,
        "rota_km": 127,
        "tempo_h": 3.0
+      },
+      {
+       "via": "trajeto cadastrado",
+       "praia": "Praia de Cidreira",
+       "nota": 0.0,
+       "rota_km": 102,
+       "tempo_h": null
       }
      ],
      "tendencia": {
@@ -315,7 +342,8 @@
        5.2,
        3.1,
        6.1,
-       5.2
+       5.2,
+       3.1
       ],
       "estado": "piorando"
      }
@@ -324,78 +352,78 @@
      "nota": 2.0,
      "classe": "Fraco",
      "motivos": [
-      "vento desalinhado entre as camadas (124° em Sap_Praia002→Praia de Cidreira 50%)",
-      "teto baixo em parte da rota (419 m acima do terreno)",
-      "instabilidade moderada (CAPE até 565 J/kg)"
+      "vento desalinhado entre as camadas (133° em Sap_Praia002→Praia de Cidreira 50%)",
+      "teto baixo em parte da rota (487 m acima do terreno)",
+      "instabilidade moderada (CAPE até 705 J/kg)"
      ],
-     "janela": "10:00 às 17:00",
-     "horas": 7,
+     "janela": "11:00 às 16:00",
+     "horas": 5,
      "decolagem": {
       "inicio": 11,
-      "limite": 13,
-      "tempo_rota_h": 3.2,
-      "chegada": "14:10",
-      "texto": "decolar entre 11h e 13h; rota estimada em 3.2 h (decolando às 11h, chegada por volta das 14:10), janela térmica até 17h"
+      "limite": 12,
+      "tempo_rota_h": 3.3,
+      "chegada": "14:21",
+      "texto": "decolar entre 11h e 12h; rota estimada em 3.3 h (decolando às 11h, chegada por volta das 14:21), janela térmica até 16h"
      },
-     "teto_trajeto": "decolagem 1.542 m · km 26 637 m · km 64 419 m · chegada (km 102) 228 m",
+     "teto_trajeto": "decolagem 1.679 m · km 26 796 m · km 64 487 m · chegada (km 102) 424 m",
      "alinhamento": {
-      "dif_graus": 124,
+      "dif_graus": 133,
       "estado": "desalinhado",
-      "vento_max": 32,
-      "texto": "desalinhado (124° entre 950 a 800 hPa; 950 hPa (~537 m) NE 17 · 925 hPa (~769 m) NE 12 · 900 hPa (~1005 m) NE 9 · 850 hPa (~1495 m) NW 7 · 800 hPa (~2007 m) NW 22)"
+      "vento_max": 22,
+      "texto": "desalinhado (133° entre 950 a 800 hPa; 950 hPa (~536 m) E 15 · 925 hPa (~769 m) E 11 · 900 hPa (~1006 m) E 8 · 850 hPa (~1497 m) NW 7 · 800 hPa (~2010 m) NW 18)"
      },
      "excepcional": {
       "flag": false,
-      "potencial": 1.89,
-      "potencial_km": 192,
+      "potencial": 1.49,
+      "potencial_km": 152,
       "texto": ""
      },
-     "subida_media": 1.1,
-     "subida_p90": 1.9,
-     "vel_cross_ar": 22,
+     "subida_media": 1.2,
+     "subida_p90": 2.0,
+     "vel_cross_ar": 23,
      "rota_km": 102,
      "dist_est_km": 102,
-     "razao": 1.89,
+     "razao": 1.49,
      "direcao_voo": null,
-     "cauda_media": 8,
-     "teto_min_agl": 419,
-     "base_min_msl": 1068,
+     "cauda_media": 7,
+     "teto_min_agl": 487,
+     "base_min_msl": 1093,
      "rampa": {
-      "dir": "N",
-      "kmh": 7.2,
-      "rajada": 22.8,
+      "dir": "S",
+      "kmh": 6.3,
+      "rajada": 18.9,
       "risco": "green"
      },
      "perfil_13h": [
       {
        "nivel": "10 m",
-       "dir": 194,
+       "dir": 195,
        "card": "S",
        "kmh": 6
       },
       {
-       "nivel": "925 hPa (~764 m)",
-       "dir": 264,
+       "nivel": "925 hPa (~765 m)",
+       "dir": 280,
        "card": "W",
-       "kmh": 5
+       "kmh": 6
       },
       {
-       "nivel": "850 hPa (~1498 m)",
-       "dir": 314,
+       "nivel": "850 hPa (~1499 m)",
+       "dir": 323,
        "card": "NW",
-       "kmh": 9
+       "kmh": 8
       },
       {
-       "nivel": "800 hPa (~2012 m)",
-       "dir": 330,
+       "nivel": "800 hPa (~2015 m)",
+       "dir": 337,
        "card": "NW",
-       "kmh": 13
+       "kmh": 12
       },
       {
-       "nivel": "700 hPa (~3122 m)",
-       "dir": 301,
+       "nivel": "700 hPa (~3124 m)",
+       "dir": 303,
        "card": "NW",
-       "kmh": 20
+       "kmh": 18
       }
      ],
      "pontos": [
@@ -404,20 +432,20 @@
        "km": 0,
        "elev": 539,
        "rumo": 103,
-       "subida": 1.2,
-       "subida_p90": 2.0,
+       "subida": 1.3,
+       "subida_p90": 2.1,
        "chegada": false,
-       "teto_msl": 1542,
-       "teto_agl": 1003,
-       "base_msl": 2570,
-       "vento_kmh": 6,
-       "vento_dir": 314,
+       "teto_msl": 1679,
+       "teto_agl": 1140,
+       "base_msl": 2633,
+       "vento_kmh": 8,
+       "vento_dir": 322,
        "vento_card": "NW",
-       "cauda": 5,
-       "traves": 3,
+       "cauda": 6,
+       "traves": 5,
        "hora_passagem": null,
-       "cape_max": 340,
-       "li_min": -2.2,
+       "cape_max": 420,
+       "li_min": -3.0,
        "estab": "Moderado",
        "sobredes": "Baixo",
        "chuva_prob": 0,
@@ -430,22 +458,22 @@
        "elev": 21,
        "rumo": 103,
        "subida": 1.2,
-       "subida_p90": 1.9,
+       "subida_p90": 2.0,
        "chegada": false,
-       "teto_msl": 637,
-       "teto_agl": 616,
-       "base_msl": 1852,
+       "teto_msl": 796,
+       "teto_agl": 775,
+       "base_msl": 2177,
        "vento_kmh": 8,
-       "vento_dir": 324,
+       "vento_dir": 325,
        "vento_card": "NW",
-       "cauda": 7,
+       "cauda": 6,
        "traves": 7,
-       "hora_passagem": "11:55",
-       "cape_max": 565,
-       "li_min": -2.6,
+       "hora_passagem": "11:56",
+       "cape_max": 705,
+       "li_min": -2.4,
        "estab": "Moderado",
        "sobredes": "Baixo",
-       "chuva_prob": 0,
+       "chuva_prob": 2,
        "chuva_mm": 0.0,
        "brisa": null
       },
@@ -455,22 +483,22 @@
        "elev": 21,
        "rumo": 140,
        "subida": 1.2,
-       "subida_p90": 1.9,
+       "subida_p90": 2.0,
        "chegada": false,
-       "teto_msl": 637,
-       "teto_agl": 616,
-       "base_msl": 1852,
+       "teto_msl": 796,
+       "teto_agl": 775,
+       "base_msl": 2177,
        "vento_kmh": 8,
-       "vento_dir": 324,
+       "vento_dir": 325,
        "vento_card": "NW",
        "cauda": 8,
-       "traves": 0,
+       "traves": 1,
        "hora_passagem": null,
-       "cape_max": 565,
-       "li_min": -2.6,
+       "cape_max": 705,
+       "li_min": -2.4,
        "estab": "Moderado",
        "sobredes": "Baixo",
-       "chuva_prob": 0,
+       "chuva_prob": 2,
        "chuva_mm": 0.0,
        "brisa": null
       },
@@ -482,17 +510,17 @@
        "subida": 1.1,
        "subida_p90": 1.9,
        "chegada": false,
-       "teto_msl": 419,
-       "teto_agl": 419,
-       "base_msl": 1375,
-       "vento_kmh": 9,
-       "vento_dir": 327,
+       "teto_msl": 487,
+       "teto_agl": 487,
+       "base_msl": 1544,
+       "vento_kmh": 7,
+       "vento_dir": 326,
        "vento_card": "NW",
-       "cauda": 10,
-       "traves": 0,
-       "hora_passagem": "13:04",
-       "cape_max": 405,
-       "li_min": -1.0,
+       "cauda": 8,
+       "traves": 1,
+       "hora_passagem": "13:09",
+       "cape_max": 400,
+       "li_min": -0.7,
        "estab": "Estável",
        "sobredes": "Baixo",
        "chuva_prob": 0,
@@ -504,28 +532,28 @@
        "km": 102,
        "elev": 5,
        "rumo": 140,
-       "subida": 1.0,
-       "subida_p90": 1.7,
+       "subida": 1.1,
+       "subida_p90": 1.8,
        "chegada": true,
-       "teto_msl": 228,
-       "teto_agl": 223,
-       "base_msl": 1068,
-       "vento_kmh": 10,
-       "vento_dir": 319,
+       "teto_msl": 424,
+       "teto_agl": 419,
+       "base_msl": 1093,
+       "vento_kmh": 9,
+       "vento_dir": 316,
        "vento_card": "NW",
-       "cauda": 12,
+       "cauda": 9,
        "traves": -1,
-       "hora_passagem": "14:10",
-       "cape_max": 395,
-       "li_min": -1.3,
-       "estab": "Estável",
+       "hora_passagem": "14:21",
+       "cape_max": 515,
+       "li_min": -1.8,
+       "estab": "Moderado",
        "sobredes": "Baixo",
        "chuva_prob": 0,
        "chuva_mm": 0.0,
        "brisa": {
-        "kmh": 21,
+        "kmh": 20,
         "card": "NE",
-        "contra": 5
+        "contra": 4
        }
       }
      ],
@@ -536,12 +564,12 @@
        "km": 26.0,
        "rumo": 103,
        "hora": "11h",
-       "vento": "NW 10 km/h",
-       "cauda": 7,
+       "vento": "NW 9 km/h",
+       "cauda": 6,
        "traves": 7,
-       "vel_solo": 29,
+       "vel_solo": 28,
        "ate": 1,
-       "chegada": "11:55"
+       "chegada": "11:56"
       },
       {
        "de_km": 26,
@@ -549,12 +577,12 @@
        "km": 37.9,
        "rumo": 140,
        "hora": "11h",
-       "vento": "NW 10 km/h",
-       "cauda": 10,
-       "traves": 0,
-       "vel_solo": 33,
+       "vento": "NW 8 km/h",
+       "cauda": 8,
+       "traves": 1,
+       "vel_solo": 31,
        "ate": 3,
-       "chegada": "13:04"
+       "chegada": "13:09"
       },
       {
        "de_km": 64,
@@ -562,12 +590,12 @@
        "km": 37.9,
        "rumo": 140,
        "hora": "13h",
-       "vento": "NW 12 km/h",
-       "cauda": 12,
+       "vento": "NW 9 km/h",
+       "cauda": 9,
        "traves": -1,
-       "vel_solo": 34,
+       "vel_solo": 32,
        "ate": 4,
-       "chegada": "14:10"
+       "chegada": "14:21"
       }
      ],
      "via": "trajeto cadastrado",
@@ -578,40 +606,40 @@
        "praia": "Praia de Cidreira",
        "nota": 2.0,
        "rota_km": 102,
-       "tempo_h": 3.2
+       "tempo_h": 3.3
       },
       {
        "via": "trajeto cadastrado",
        "praia": "Praia de Tramandaí",
        "nota": 1.7,
        "rota_km": 93,
-       "tempo_h": 2.9
+       "tempo_h": 3.1
       },
       {
        "via": "trajeto cadastrado",
        "praia": "Praia (Sap_Praia004)",
        "nota": 1.4,
        "rota_km": 93,
-       "tempo_h": 3.1
+       "tempo_h": 3.2
       },
       {
        "via": "trajeto cadastrado",
        "praia": "Praia de Capão da Canoa",
        "nota": 1.4,
        "rota_km": 95,
-       "tempo_h": 3.2
+       "tempo_h": 3.3
       },
       {
        "via": "trajeto cadastrado",
        "praia": "Praia de Arroio do Sal",
        "nota": 1.4,
        "rota_km": 106,
-       "tempo_h": 3.9
+       "tempo_h": 4.0
       },
       {
        "via": "trajeto cadastrado",
        "praia": "Praia de Torres",
-       "nota": 1.3,
+       "nota": 1.1,
        "rota_km": 127,
        "tempo_h": 5.3
       }
@@ -625,427 +653,93 @@
        2.4,
        2.4,
        2.0,
+       2.0,
        2.0
       ],
       "estado": "estável"
      }
     },
     "2026-12-18": {
-     "nota": 0.0,
+     "nota": 1.1,
      "classe": "Fraco",
      "motivos": [
-      "vento na decolagem no limite (intensidade ou direção): NW 12.9 km/h, máx. 16.3, rajada 29.0 km/h",
-      "vento forte demais na camada de voo (até 44 km/h; limite 40)",
-      "teto limitado em parte da rota (937 m acima do terreno)",
-      "atmosfera instável (CAPE até 1855 J/kg)",
+      "vento na decolagem no limite (intensidade ou direção): W 12.8 km/h, máx. 16.6, rajada 30.4 km/h",
+      "vento forte na camada de voo (até 40 km/h)",
+      "vento pouco alinhado entre as camadas (31° em Praia de Capão da Canoa)",
+      "teto limitado em parte da rota (938 m acima do terreno)",
+      "instabilidade moderada (CAPE até 1300 J/kg)",
       "risco moderado de sobredesenvolvimento",
-      "brisa marítima fraca contrária na chegada (E 11 km/h)"
+      "chance de chuva na janela (41%)",
+      "brisa marítima fraca contrária na chegada (E 12 km/h)"
      ],
-     "janela": "10:00 às 16:00",
-     "horas": 6,
+     "janela": "10:00 às 17:00",
+     "horas": 7,
      "decolagem": {
       "inicio": 11,
-      "limite": 14,
-      "tempo_rota_h": 1.7,
-      "chegada": "12:43",
-      "texto": "decolar entre 11h e 14h; rota estimada em 1.7 h (decolando às 11h, chegada por volta das 12:43), janela térmica até 16h"
+      "limite": 15,
+      "tempo_rota_h": 1.8,
+      "chegada": "12:49",
+      "texto": "decolar entre 11h e 15h; rota estimada em 1.8 h (decolando às 11h, chegada por volta das 12:49), janela térmica até 17h"
      },
-     "teto_trajeto": "decolagem 1.605 m · km 26 1.102 m · km 77 937 m · chegada (km 93) 165 m",
+     "teto_trajeto": "decolagem 1.599 m · km 26 1.143 m · km 60 938 m · chegada (km 95) 52 m",
      "alinhamento": {
-      "dif_graus": 28,
-      "estado": "alinhado",
-      "vento_max": 44,
-      "texto": "alinhado (28° entre 950 a 800 hPa; 950 hPa (~514 m) W 19 · 925 hPa (~750 m) W 20 · 900 hPa (~991 m) W 23 · 850 hPa (~1488 m) W 29 · 800 hPa (~2007 m) W 30)"
+      "dif_graus": 31,
+      "estado": "pouco desalinhado",
+      "vento_max": 40,
+      "texto": "pouco desalinhado (31° entre 950 a 800 hPa; 950 hPa (~512 m) SW 7 · 925 hPa (~748 m) W 15 · 900 hPa (~989 m) W 20 · 850 hPa (~1487 m) W 28 · 800 hPa (~2006 m) W 34)"
      },
      "excepcional": {
       "flag": false,
-      "potencial": 2.91,
-      "potencial_km": 269,
+      "potencial": 3.31,
+      "potencial_km": 314,
       "texto": ""
      },
      "subida_media": 1.2,
      "subida_p90": 1.9,
      "vel_cross_ar": 23,
-     "rota_km": 93,
-     "dist_est_km": 93,
-     "razao": 2.91,
+     "rota_km": 95,
+     "dist_est_km": 95,
+     "razao": 3.31,
      "direcao_voo": null,
-     "cauda_media": 29,
-     "teto_min_agl": 937,
-     "base_min_msl": 1284,
+     "cauda_media": 27,
+     "teto_min_agl": 938,
+     "base_min_msl": 1338,
      "rampa": {
-      "dir": "NW",
-      "kmh": 12.9,
-      "rajada": 29.0,
+      "dir": "W",
+      "kmh": 12.8,
+      "rajada": 30.4,
       "risco": "yellow"
      },
      "perfil_13h": [
       {
        "nivel": "10 m",
-       "dir": 249,
+       "dir": 258,
        "card": "W",
        "kmh": 11
       },
       {
-       "nivel": "925 hPa (~749 m)",
-       "dir": 263,
+       "nivel": "925 hPa (~748 m)",
+       "dir": 268,
        "card": "W",
-       "kmh": 18
+       "kmh": 21
       },
       {
-       "nivel": "850 hPa (~1489 m)",
-       "dir": 274,
+       "nivel": "850 hPa (~1490 m)",
+       "dir": 279,
        "card": "W",
-       "kmh": 20
+       "kmh": 21
       },
       {
        "nivel": "800 hPa (~2009 m)",
-       "dir": 284,
+       "dir": 287,
        "card": "W",
-       "kmh": 22
-      },
-      {
-       "nivel": "700 hPa (~3125 m)",
-       "dir": 296,
-       "card": "NW",
-       "kmh": 22
-      }
-     ],
-     "pontos": [
-      {
-       "nome": "Sapiranga (Ferrabraz)",
-       "km": 0,
-       "elev": 539,
-       "rumo": 103,
-       "subida": 1.2,
-       "subida_p90": 2.0,
-       "chegada": false,
-       "teto_msl": 1605,
-       "teto_agl": 1066,
-       "base_msl": 2467,
-       "vento_kmh": 24,
-       "vento_dir": 278,
-       "vento_card": "W",
-       "cauda": 24,
-       "traves": -2,
-       "hora_passagem": null,
-       "cape_max": 1230,
-       "li_min": -3.7,
-       "estab": "Moderado",
-       "sobredes": "Moderado",
-       "chuva_prob": 24,
-       "chuva_mm": 0.1,
-       "brisa": null
-      },
-      {
-       "nome": "Sap_Praia002",
-       "km": 26,
-       "elev": 21,
-       "rumo": 103,
-       "subida": 1.2,
-       "subida_p90": 2.0,
-       "chegada": false,
-       "teto_msl": 1102,
-       "teto_agl": 1081,
-       "base_msl": 1971,
-       "vento_kmh": 27,
-       "vento_dir": 276,
-       "vento_card": "W",
-       "cauda": 32,
-       "traves": 0,
-       "hora_passagem": "11:28",
-       "cape_max": 1445,
-       "li_min": -3.5,
-       "estab": "Moderado",
-       "sobredes": "Moderado",
-       "chuva_prob": 12,
-       "chuva_mm": 0.0,
-       "brisa": null
-      },
-      {
-       "nome": "Sap_Praia002",
-       "km": 26,
-       "elev": 21,
-       "rumo": 114,
-       "subida": 1.2,
-       "subida_p90": 2.0,
-       "chegada": false,
-       "teto_msl": 1102,
-       "teto_agl": 1081,
-       "base_msl": 1971,
-       "vento_kmh": 27,
-       "vento_dir": 276,
-       "vento_card": "W",
-       "cauda": 26,
-       "traves": -8,
-       "hora_passagem": null,
-       "cape_max": 1445,
-       "li_min": -3.5,
-       "estab": "Moderado",
-       "sobredes": "Moderado",
-       "chuva_prob": 12,
-       "chuva_mm": 0.0,
-       "brisa": null
-      },
-      {
-       "nome": "Sap_Praia003",
-       "km": 77,
-       "elev": 0,
-       "rumo": 114,
-       "subida": 1.2,
-       "subida_p90": 2.0,
-       "chegada": false,
-       "teto_msl": 937,
-       "teto_agl": 937,
-       "base_msl": 1966,
-       "vento_kmh": 31,
-       "vento_dir": 269,
-       "vento_card": "W",
-       "cauda": 33,
-       "traves": -10,
-       "hora_passagem": "12:26",
-       "cape_max": 1855,
-       "li_min": -3.1,
-       "estab": "Instável",
-       "sobredes": "Moderado",
-       "chuva_prob": 12,
-       "chuva_mm": 0.1,
-       "brisa": null
-      },
-      {
-       "nome": "Sap_Praia003",
-       "km": 77,
-       "elev": 0,
-       "rumo": 97,
-       "subida": 1.2,
-       "subida_p90": 2.0,
-       "chegada": false,
-       "teto_msl": 937,
-       "teto_agl": 937,
-       "base_msl": 1966,
-       "vento_kmh": 31,
-       "vento_dir": 269,
-       "vento_card": "W",
-       "cauda": 30,
-       "traves": -5,
-       "hora_passagem": null,
-       "cape_max": 1855,
-       "li_min": -3.1,
-       "estab": "Instável",
-       "sobredes": "Moderado",
-       "chuva_prob": 12,
-       "chuva_mm": 0.1,
-       "brisa": null
-      },
-      {
-       "nome": "Praia (Sap_Praia004)",
-       "km": 93,
-       "elev": 6,
-       "rumo": 97,
-       "subida": 1.0,
-       "subida_p90": 1.7,
-       "chegada": true,
-       "teto_msl": 165,
-       "teto_agl": 159,
-       "base_msl": 1284,
-       "vento_kmh": 31,
-       "vento_dir": 266,
-       "vento_card": "W",
-       "cauda": 31,
-       "traves": -2,
-       "hora_passagem": "12:43",
-       "cape_max": 1595,
-       "li_min": -3.4,
-       "estab": "Instável",
-       "sobredes": "Baixo",
-       "chuva_prob": 8,
-       "chuva_mm": 0.3,
-       "brisa": {
-        "kmh": 11,
-        "card": "E",
-        "contra": 10
-       }
-      }
-     ],
-     "trechos": [
-      {
-       "de_km": 0,
-       "ate_km": 26,
-       "km": 26.0,
-       "rumo": 103,
-       "hora": "11h",
-       "vento": "W 32 km/h",
-       "cauda": 32,
-       "traves": 0,
-       "vel_solo": 55,
-       "ate": 1,
-       "chegada": "11:28"
-      },
-      {
-       "de_km": 26,
-       "ate_km": 77,
-       "km": 51.2,
-       "rumo": 114,
-       "hora": "11h",
-       "vento": "W 34 km/h",
-       "cauda": 33,
-       "traves": -10,
-       "vel_solo": 53,
-       "ate": 3,
-       "chegada": "12:26"
-      },
-      {
-       "de_km": 77,
-       "ate_km": 93,
-       "km": 15.5,
-       "rumo": 97,
-       "hora": "12h",
-       "vento": "W 31 km/h",
-       "cauda": 31,
-       "traves": -2,
-       "vel_solo": 54,
-       "ate": 5,
-       "chegada": "12:43"
-      }
-     ],
-     "via": "trajeto cadastrado",
-     "chegada_nome": "Praia (Sap_Praia004)",
-     "alternativas": [
-      {
-       "via": "trajeto cadastrado",
-       "praia": "Praia (Sap_Praia004)",
-       "nota": 0.0,
-       "rota_km": 93,
-       "tempo_h": 1.7
-      },
-      {
-       "via": "trajeto cadastrado",
-       "praia": "Praia de Capão da Canoa",
-       "nota": 0.0,
-       "rota_km": 95,
-       "tempo_h": 1.7
-      },
-      {
-       "via": "trajeto cadastrado",
-       "praia": "Praia de Tramandaí",
-       "nota": 0.0,
-       "rota_km": 93,
-       "tempo_h": 1.9
-      },
-      {
-       "via": "trajeto cadastrado",
-       "praia": "Praia de Arroio do Sal",
-       "nota": 0.0,
-       "rota_km": 106,
-       "tempo_h": 2.0
-      },
-      {
-       "via": "trajeto cadastrado",
-       "praia": "Praia de Torres",
-       "nota": 0.0,
-       "rota_km": 127,
-       "tempo_h": 2.8
-      },
-      {
-       "via": "trajeto cadastrado",
-       "praia": "Praia de Cidreira",
-       "nota": 0.0,
-       "rota_km": 102,
-       "tempo_h": null
-      }
-     ],
-     "tendencia": {
-      "serie": [
-       0.7,
-       1.0,
-       2.2,
-       0.9,
-       2.5,
-       0.0,
-       0.0
-      ],
-      "estado": "estável"
-     }
-    },
-    "2026-12-19": {
-     "nota": 0.0,
-     "classe": "Fraco",
-     "motivos": [
-      "trecho km 0 a 26 (rumo 103°) não fecha às 14h: vento SE 21 km/h, cauda -20 e través -6 km/h para cross de 17 km/h",
-      "vento pouco alinhado entre as camadas (39° em Sap_Praia003)",
-      "teto baixo em parte da rota (26 m acima do terreno)",
-      "instabilidade moderada (CAPE até 580 J/kg)",
-      "chuva provável na janela (74%)",
-      "brisa marítima fraca contrária na chegada (E 12 km/h)"
-     ],
-     "janela": "14:00 às 15:00",
-     "horas": 1,
-     "decolagem": {
-      "inicio": 14,
-      "limite": null,
-      "tempo_rota_h": null,
-      "chegada": null,
-      "texto": "a rota não fecha com o vento previsto (trecho km 0 a 26 (rumo 103°) não fecha às 14h: vento SE 21 km/h, cauda -20 e través -6 km/h para cross de 17 km/h)"
-     },
-     "teto_trajeto": "decolagem 565 m · km 26 93 m · km 77 141 m · chegada (km 93) 173 m",
-     "alinhamento": {
-      "dif_graus": 39,
-      "estado": "pouco desalinhado",
-      "vento_max": 26,
-      "texto": "pouco desalinhado (39° entre 950 a 800 hPa; 950 hPa (~530 m) E 14 · 925 hPa (~761 m) E 12 · 900 hPa (~997 m) E 14 · 850 hPa (~1487 m) E 15 · 800 hPa (~1998 m) E 15)"
-     },
-     "excepcional": {
-      "flag": false,
-      "potencial": 0.0,
-      "potencial_km": 0,
-      "texto": ""
-     },
-     "subida_media": 0.6,
-     "subida_p90": 1.1,
-     "vel_cross_ar": 17,
-     "rota_km": 93,
-     "dist_est_km": 26,
-     "razao": 0.0,
-     "direcao_voo": null,
-     "cauda_media": -18,
-     "teto_min_agl": 26,
-     "base_min_msl": 538,
-     "rampa": {
-      "dir": "SE",
-      "kmh": 7.4,
-      "rajada": 17.1,
-      "risco": "green"
-     },
-     "perfil_13h": [
-      {
-       "nivel": "10 m",
-       "dir": 141,
-       "card": "SE",
-       "kmh": 4
-      },
-      {
-       "nivel": "925 hPa (~762 m)",
-       "dir": 129,
-       "card": "SE",
-       "kmh": 10
-      },
-      {
-       "nivel": "850 hPa (~1485 m)",
-       "dir": 114,
-       "card": "SE",
-       "kmh": 27
-      },
-      {
-       "nivel": "800 hPa (~1997 m)",
-       "dir": 105,
-       "card": "E",
        "kmh": 24
       },
       {
-       "nivel": "700 hPa (~3108 m)",
-       "dir": 269,
+       "nivel": "700 hPa (~3127 m)",
+       "dir": 289,
        "card": "W",
-       "kmh": 21
+       "kmh": 28
       }
      ],
      "pontos": [
@@ -1054,24 +748,24 @@
        "km": 0,
        "elev": 539,
        "rumo": 103,
-       "subida": 0.7,
-       "subida_p90": 1.2,
+       "subida": 1.2,
+       "subida_p90": 2.0,
        "chegada": false,
-       "teto_msl": 565,
-       "teto_agl": 26,
-       "base_msl": 883,
-       "vento_kmh": 21,
-       "vento_dir": 123,
-       "vento_card": "SE",
-       "cauda": -20,
-       "traves": -7,
+       "teto_msl": 1599,
+       "teto_agl": 1060,
+       "base_msl": 2558,
+       "vento_kmh": 22,
+       "vento_dir": 280,
+       "vento_card": "W",
+       "cauda": 22,
+       "traves": -1,
        "hora_passagem": null,
-       "cape_max": 510,
-       "li_min": 2.1,
+       "cape_max": 1100,
+       "li_min": -2.8,
        "estab": "Moderado",
-       "sobredes": "Baixo",
-       "chuva_prob": 74,
-       "chuva_mm": 4.3,
+       "sobredes": "Moderado",
+       "chuva_prob": 15,
+       "chuva_mm": 0.1,
        "brisa": null
       },
       {
@@ -1079,124 +773,99 @@
        "km": 26,
        "elev": 21,
        "rumo": 103,
-       "subida": 0.6,
-       "subida_p90": 1.0,
+       "subida": 1.2,
+       "subida_p90": 2.0,
        "chegada": false,
-       "teto_msl": 93,
-       "teto_agl": 72,
-       "base_msl": 565,
-       "vento_kmh": 21,
-       "vento_dir": 117,
-       "vento_card": "SE",
-       "cauda": -20,
-       "traves": -6,
-       "hora_passagem": null,
-       "cape_max": 580,
-       "li_min": 2.2,
+       "teto_msl": 1143,
+       "teto_agl": 1122,
+       "base_msl": 2183,
+       "vento_kmh": 25,
+       "vento_dir": 278,
+       "vento_card": "W",
+       "cauda": 31,
+       "traves": 1,
+       "hora_passagem": "11:29",
+       "cape_max": 1300,
+       "li_min": -3.6,
        "estab": "Moderado",
-       "sobredes": "Baixo",
-       "chuva_prob": 74,
-       "chuva_mm": 3.6,
+       "sobredes": "Moderado",
+       "chuva_prob": 10,
+       "chuva_mm": 0.0,
        "brisa": null
       },
       {
        "nome": "Sap_Praia002",
        "km": 26,
        "elev": 21,
-       "rumo": 114,
-       "subida": 0.6,
-       "subida_p90": 1.0,
+       "rumo": 98,
+       "subida": 1.2,
+       "subida_p90": 2.0,
        "chegada": false,
-       "teto_msl": 93,
-       "teto_agl": 72,
-       "base_msl": 565,
-       "vento_kmh": 21,
-       "vento_dir": 117,
-       "vento_card": "SE",
-       "cauda": -21,
-       "traves": -1,
+       "teto_msl": 1143,
+       "teto_agl": 1122,
+       "base_msl": 2183,
+       "vento_kmh": 25,
+       "vento_dir": 278,
+       "vento_card": "W",
+       "cauda": 25,
+       "traves": 0,
        "hora_passagem": null,
-       "cape_max": 580,
-       "li_min": 2.2,
+       "cape_max": 1300,
+       "li_min": -3.6,
+       "estab": "Moderado",
+       "sobredes": "Moderado",
+       "chuva_prob": 10,
+       "chuva_mm": 0.0,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia002→Praia de Capão da Canoa 50%",
+       "km": 60,
+       "elev": 0,
+       "rumo": 98,
+       "subida": 1.2,
+       "subida_p90": 2.0,
+       "chegada": false,
+       "teto_msl": 938,
+       "teto_agl": 938,
+       "base_msl": 2125,
+       "vento_kmh": 26,
+       "vento_dir": 271,
+       "vento_card": "W",
+       "cauda": 31,
+       "traves": 2,
+       "hora_passagem": "12:08",
+       "cape_max": 1275,
+       "li_min": -2.8,
        "estab": "Moderado",
        "sobredes": "Baixo",
-       "chuva_prob": 74,
-       "chuva_mm": 3.6,
+       "chuva_prob": 10,
+       "chuva_mm": 0.0,
        "brisa": null
       },
       {
-       "nome": "Sap_Praia003",
-       "km": 77,
+       "nome": "Praia de Capão da Canoa",
+       "km": 95,
        "elev": 0,
-       "rumo": 114,
-       "subida": 0.6,
-       "subida_p90": 1.0,
-       "chegada": false,
-       "teto_msl": 141,
-       "teto_agl": 141,
-       "base_msl": 538,
-       "vento_kmh": 14,
-       "vento_dir": 92,
-       "vento_card": "E",
-       "cauda": -13,
-       "traves": 5,
-       "hora_passagem": null,
-       "cape_max": 305,
-       "li_min": 2.0,
-       "estab": "Estável",
-       "sobredes": "Baixo",
-       "chuva_prob": 68,
-       "chuva_mm": 2.1,
-       "brisa": null
-      },
-      {
-       "nome": "Sap_Praia003",
-       "km": 77,
-       "elev": 0,
-       "rumo": 97,
-       "subida": 0.6,
-       "subida_p90": 1.0,
-       "chegada": false,
-       "teto_msl": 141,
-       "teto_agl": 141,
-       "base_msl": 538,
-       "vento_kmh": 14,
-       "vento_dir": 92,
-       "vento_card": "E",
-       "cauda": -14,
-       "traves": 1,
-       "hora_passagem": null,
-       "cape_max": 305,
-       "li_min": 2.0,
-       "estab": "Estável",
-       "sobredes": "Baixo",
-       "chuva_prob": 68,
-       "chuva_mm": 2.1,
-       "brisa": null
-      },
-      {
-       "nome": "Praia (Sap_Praia004)",
-       "km": 93,
-       "elev": 6,
-       "rumo": 97,
-       "subida": 0.6,
-       "subida_p90": 1.1,
+       "rumo": 98,
+       "subida": 1.0,
+       "subida_p90": 1.6,
        "chegada": true,
-       "teto_msl": 173,
-       "teto_agl": 167,
-       "base_msl": 569,
-       "vento_kmh": 18,
-       "vento_dir": 95,
-       "vento_card": "E",
-       "cauda": -18,
-       "traves": 1,
-       "hora_passagem": null,
-       "cape_max": 355,
-       "li_min": 2.6,
-       "estab": "Estável",
+       "teto_msl": 52,
+       "teto_agl": 52,
+       "base_msl": 1338,
+       "vento_kmh": 27,
+       "vento_dir": 267,
+       "vento_card": "W",
+       "cauda": 28,
+       "traves": -1,
+       "hora_passagem": "12:49",
+       "cape_max": 1145,
+       "li_min": -2.1,
+       "estab": "Moderado",
        "sobredes": "Baixo",
-       "chuva_prob": 49,
-       "chuva_mm": 2.0,
+       "chuva_prob": 41,
+       "chuva_mm": 0.0,
        "brisa": {
         "kmh": 12,
         "card": "E",
@@ -1210,12 +879,376 @@
        "ate_km": 26,
        "km": 26.0,
        "rumo": 103,
-       "hora": "14h",
-       "vento": "SE 21 km/h",
-       "cauda": -20,
-       "traves": -6,
-       "vel_solo": 0,
+       "hora": "11h",
+       "vento": "W 31 km/h",
+       "cauda": 31,
+       "traves": 1,
+       "vel_solo": 54,
        "ate": 1,
+       "chegada": "11:29"
+      },
+      {
+       "de_km": 26,
+       "ate_km": 60,
+       "km": 34.4,
+       "rumo": 98,
+       "hora": "11h",
+       "vento": "W 31 km/h",
+       "cauda": 31,
+       "traves": 2,
+       "vel_solo": 53,
+       "ate": 3,
+       "chegada": "12:08"
+      },
+      {
+       "de_km": 60,
+       "ate_km": 95,
+       "km": 34.4,
+       "rumo": 98,
+       "hora": "12h",
+       "vento": "W 28 km/h",
+       "cauda": 28,
+       "traves": -1,
+       "vel_solo": 50,
+       "ate": 4,
+       "chegada": "12:49"
+      }
+     ],
+     "via": "trajeto cadastrado",
+     "chegada_nome": "Praia de Capão da Canoa",
+     "alternativas": [
+      {
+       "via": "trajeto cadastrado",
+       "praia": "Praia de Capão da Canoa",
+       "nota": 1.1,
+       "rota_km": 95,
+       "tempo_h": 1.8
+      },
+      {
+       "via": "trajeto cadastrado",
+       "praia": "Praia de Arroio do Sal",
+       "nota": 1.1,
+       "rota_km": 106,
+       "tempo_h": 2.2
+      },
+      {
+       "via": "trajeto cadastrado",
+       "praia": "Praia de Torres",
+       "nota": 0.2,
+       "rota_km": 127,
+       "tempo_h": 3.0
+      },
+      {
+       "via": "trajeto cadastrado",
+       "praia": "Praia (Sap_Praia004)",
+       "nota": 0.0,
+       "rota_km": 93,
+       "tempo_h": 1.8
+      },
+      {
+       "via": "trajeto cadastrado",
+       "praia": "Praia de Tramandaí",
+       "nota": 0.0,
+       "rota_km": 93,
+       "tempo_h": 1.9
+      },
+      {
+       "via": "trajeto cadastrado",
+       "praia": "Praia de Cidreira",
+       "nota": 0.0,
+       "rota_km": 102,
+       "tempo_h": 2.6
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.7,
+       1.0,
+       2.2,
+       0.9,
+       2.5,
+       0.0,
+       0.0,
+       1.1
+      ],
+      "estado": "melhorando"
+     }
+    },
+    "2026-12-19": {
+     "nota": 0.0,
+     "classe": "Fraco",
+     "motivos": [
+      "trecho km 77 a 93 (rumo 97°) não fecha às 18h: vento SE 17 km/h, cauda -14 e través -11 km/h para cross de 15 km/h",
+      "sem janela térmica utilizável na decolagem",
+      "vento desalinhado entre as camadas (169° em Sapiranga (Ferrabraz))",
+      "teto baixo em parte da rota (0 m acima do terreno)",
+      "chuva provável na janela (82%)",
+      "brisa marítima fraca contrária na chegada (E 12 km/h)"
+     ],
+     "janela": "—",
+     "horas": 0,
+     "decolagem": {
+      "inicio": null,
+      "limite": null,
+      "tempo_rota_h": null,
+      "chegada": null,
+      "texto": "sem horário seguro na janela"
+     },
+     "teto_trajeto": "decolagem 539 m · km 26 21 m · km 77 0 m · chegada (km 93) 6 m",
+     "alinhamento": {
+      "dif_graus": 169,
+      "estado": "desalinhado",
+      "vento_max": 33,
+      "texto": "desalinhado (169° entre 950 a 800 hPa; 950 hPa (~531 m) SE 9 · 925 hPa (~761 m) SE 11 · 900 hPa (~997 m) SE 12 · 850 hPa (~1483 m) NW 6 · 800 hPa (~1994 m) W 15)"
+     },
+     "excepcional": {
+      "flag": false,
+      "potencial": 0.0,
+      "potencial_km": 0,
+      "texto": ""
+     },
+     "subida_media": 0.5,
+     "subida_p90": 0.8,
+     "vel_cross_ar": 15,
+     "rota_km": 93,
+     "dist_est_km": 93,
+     "razao": 0.0,
+     "direcao_voo": null,
+     "cauda_media": -5,
+     "teto_min_agl": 0,
+     "base_min_msl": 256,
+     "rampa": {
+      "dir": "SE",
+      "kmh": 8.9,
+      "rajada": 16.2,
+      "risco": "green"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 138,
+       "card": "SE",
+       "kmh": 5
+      },
+      {
+       "nivel": "925 hPa (~764 m)",
+       "dir": 125,
+       "card": "SE",
+       "kmh": 9
+      },
+      {
+       "nivel": "850 hPa (~1485 m)",
+       "dir": 303,
+       "card": "NW",
+       "kmh": 10
+      },
+      {
+       "nivel": "800 hPa (~1996 m)",
+       "dir": 280,
+       "card": "W",
+       "kmh": 18
+      },
+      {
+       "nivel": "700 hPa (~3110 m)",
+       "dir": 281,
+       "card": "W",
+       "kmh": 31
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "km": 0,
+       "elev": 539,
+       "rumo": 103,
+       "subida": 0.4,
+       "subida_p90": 0.7,
+       "chegada": false,
+       "teto_msl": 539,
+       "teto_agl": 0,
+       "base_msl": 695,
+       "vento_kmh": 3,
+       "vento_dir": 284,
+       "vento_card": "W",
+       "cauda": 3,
+       "traves": 0,
+       "hora_passagem": null,
+       "cape_max": 470,
+       "li_min": 1.8,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 82,
+       "chuva_mm": 6.9,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia002",
+       "km": 26,
+       "elev": 21,
+       "rumo": 103,
+       "subida": 0.5,
+       "subida_p90": 0.8,
+       "chegada": false,
+       "teto_msl": 21,
+       "teto_agl": 0,
+       "base_msl": 315,
+       "vento_kmh": 10,
+       "vento_dir": 66,
+       "vento_card": "NE",
+       "cauda": 0,
+       "traves": 10,
+       "hora_passagem": "13:22",
+       "cape_max": 430,
+       "li_min": 1.9,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 73,
+       "chuva_mm": 3.1,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia002",
+       "km": 26,
+       "elev": 21,
+       "rumo": 114,
+       "subida": 0.5,
+       "subida_p90": 0.8,
+       "chegada": false,
+       "teto_msl": 21,
+       "teto_agl": 0,
+       "base_msl": 315,
+       "vento_kmh": 10,
+       "vento_dir": 66,
+       "vento_card": "NE",
+       "cauda": -6,
+       "traves": 7,
+       "hora_passagem": null,
+       "cape_max": 430,
+       "li_min": 1.9,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 73,
+       "chuva_mm": 3.1,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia003",
+       "km": 77,
+       "elev": 0,
+       "rumo": 114,
+       "subida": 0.5,
+       "subida_p90": 0.9,
+       "chegada": false,
+       "teto_msl": 0,
+       "teto_agl": 0,
+       "base_msl": 281,
+       "vento_kmh": 11,
+       "vento_dir": 57,
+       "vento_card": "NE",
+       "cauda": -6,
+       "traves": 10,
+       "hora_passagem": "23:34",
+       "cape_max": 100,
+       "li_min": 2.3,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 60,
+       "chuva_mm": 6.7,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia003",
+       "km": 77,
+       "elev": 0,
+       "rumo": 97,
+       "subida": 0.5,
+       "subida_p90": 0.9,
+       "chegada": false,
+       "teto_msl": 0,
+       "teto_agl": 0,
+       "base_msl": 281,
+       "vento_kmh": 11,
+       "vento_dir": 57,
+       "vento_card": "NE",
+       "cauda": -9,
+       "traves": 7,
+       "hora_passagem": null,
+       "cape_max": 100,
+       "li_min": 2.3,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 60,
+       "chuva_mm": 6.7,
+       "brisa": null
+      },
+      {
+       "nome": "Praia (Sap_Praia004)",
+       "km": 93,
+       "elev": 6,
+       "rumo": 97,
+       "subida": 0.5,
+       "subida_p90": 0.8,
+       "chegada": true,
+       "teto_msl": 6,
+       "teto_agl": 0,
+       "base_msl": 256,
+       "vento_kmh": 12,
+       "vento_dir": 73,
+       "vento_card": "E",
+       "cauda": -14,
+       "traves": -11,
+       "hora_passagem": null,
+       "cape_max": 105,
+       "li_min": 0.8,
+       "estab": "Estável",
+       "sobredes": "Baixo",
+       "chuva_prob": 52,
+       "chuva_mm": 6.2,
+       "brisa": {
+        "kmh": 12,
+        "card": "E",
+        "contra": 12
+       }
+      }
+     ],
+     "trechos": [
+      {
+       "de_km": 0,
+       "ate_km": 26,
+       "km": 26.0,
+       "rumo": 103,
+       "hora": "11h",
+       "vento": "N 10 km/h",
+       "cauda": 0,
+       "traves": 10,
+       "vel_solo": 11,
+       "ate": 1,
+       "chegada": "13:22"
+      },
+      {
+       "de_km": 26,
+       "ate_km": 77,
+       "km": 51.2,
+       "rumo": 114,
+       "hora": "13h",
+       "vento": "NE 11 km/h",
+       "cauda": -6,
+       "traves": 10,
+       "vel_solo": 5,
+       "ate": 3,
+       "chegada": "23:34"
+      },
+      {
+       "de_km": 77,
+       "ate_km": 93,
+       "km": 15.5,
+       "rumo": 97,
+       "hora": "18h",
+       "vento": "SE 17 km/h",
+       "cauda": -14,
+       "traves": -11,
+       "vel_solo": 0,
+       "ate": 5,
        "chegada": null
       }
      ],
@@ -1271,6 +1304,7 @@
        0.0,
        0.0,
        0.0,
+       0.0,
        0.0
       ],
       "estado": "estável"
@@ -1280,415 +1314,81 @@
      "nota": 0.1,
      "classe": "Fraco",
      "motivos": [
-      "vento desalinhado entre as camadas (160° em Sap_Praia003)",
-      "teto baixo em parte da rota (168 m acima do terreno)",
-      "atmosfera instável (CAPE até 1730 J/kg)",
+      "vento desalinhado entre as camadas (156° em Sap_Praia002→Praia de Tramandaí 50%)",
+      "teto baixo em parte da rota (159 m acima do terreno)",
+      "atmosfera instável (CAPE até 1325 J/kg)",
       "risco alto de sobredesenvolvimento",
-      "chance de chuva na janela (46%)",
-      "brisa marítima contrária na chegada (E 18 km/h à tarde)"
+      "chuva provável na janela (64%)",
+      "brisa marítima fraca contrária na chegada (E 16 km/h)"
      ],
-     "janela": "13:00 às 15:00",
-     "horas": 2,
+     "janela": "11:00 às 16:00",
+     "horas": 5,
      "decolagem": {
-      "inicio": 13,
-      "limite": null,
-      "tempo_rota_h": 3.3,
-      "chegada": "16:17",
-      "texto": "rota de 3.3 h não cabe na janela com decolagem segura (primeira hora segura 13h, janela até 15h)"
+      "inicio": 11,
+      "limite": 13,
+      "tempo_rota_h": 2.7,
+      "chegada": "13:42",
+      "texto": "decolar entre 11h e 13h; rota estimada em 2.7 h (decolando às 11h, chegada por volta das 13:42), janela térmica até 16h"
      },
-     "teto_trajeto": "decolagem 916 m · km 26 412 m · km 77 168 m · chegada (km 93) 135 m",
+     "teto_trajeto": "decolagem 730 m · km 26 285 m · km 59 159 m · chegada (km 93) 165 m",
      "alinhamento": {
-      "dif_graus": 160,
+      "dif_graus": 156,
       "estado": "desalinhado",
-      "vento_max": 26,
-      "texto": "desalinhado (160° entre 950 a 800 hPa; 950 hPa (~560 m) E 20 · 925 hPa (~791 m) E 18 · 900 hPa (~1026 m) NE 17 · 850 hPa (~1517 m) NW 15 · 800 hPa (~2034 m) W 17)"
+      "vento_max": 30,
+      "texto": "desalinhado (156° entre 950 a 800 hPa; 950 hPa (~557 m) E 20 · 925 hPa (~788 m) NE 21 · 900 hPa (~1025 m) NE 21 · 850 hPa (~1515 m) NW 20 · 800 hPa (~2031 m) W 27)"
      },
      "excepcional": {
       "flag": false,
-      "potencial": 0.61,
-      "potencial_km": 56,
+      "potencial": 1.85,
+      "potencial_km": 172,
       "texto": ""
      },
-     "subida_media": 1.0,
-     "subida_p90": 1.6,
-     "vel_cross_ar": 21,
+     "subida_media": 0.9,
+     "subida_p90": 1.4,
+     "vel_cross_ar": 20,
      "rota_km": 93,
-     "dist_est_km": 56,
-     "razao": 0.61,
+     "dist_est_km": 93,
+     "razao": 1.85,
      "direcao_voo": null,
-     "cauda_media": 6,
-     "teto_min_agl": 168,
-     "base_min_msl": 506,
+     "cauda_media": 14,
+     "teto_min_agl": 159,
+     "base_min_msl": 550,
      "rampa": {
       "dir": "S",
       "kmh": 8.2,
-      "rajada": 18.9,
+      "rajada": 17.2,
       "risco": "green"
      },
      "perfil_13h": [
       {
        "nivel": "10 m",
-       "dir": 177,
+       "dir": 170,
        "card": "S",
-       "kmh": 5
+       "kmh": 4
       },
       {
-       "nivel": "925 hPa (~787 m)",
-       "dir": 195,
+       "nivel": "925 hPa (~791 m)",
+       "dir": 191,
        "card": "S",
        "kmh": 8
       },
       {
-       "nivel": "850 hPa (~1521 m)",
-       "dir": 269,
+       "nivel": "850 hPa (~1520 m)",
+       "dir": 272,
        "card": "W",
-       "kmh": 7
+       "kmh": 13
       },
       {
-       "nivel": "800 hPa (~2037 m)",
-       "dir": 300,
-       "card": "NW",
-       "kmh": 12
-      },
-      {
-       "nivel": "700 hPa (~3153 m)",
-       "dir": 287,
-       "card": "W",
-       "kmh": 18
-      }
-     ],
-     "pontos": [
-      {
-       "nome": "Sapiranga (Ferrabraz)",
-       "km": 0,
-       "elev": 539,
-       "rumo": 103,
-       "subida": 1.0,
-       "subida_p90": 1.6,
-       "chegada": false,
-       "teto_msl": 916,
-       "teto_agl": 377,
-       "base_msl": 1417,
-       "vento_kmh": 7,
-       "vento_dir": 255,
-       "vento_card": "W",
-       "cauda": 6,
-       "traves": -3,
-       "hora_passagem": null,
-       "cape_max": 1730,
-       "li_min": -3.4,
-       "estab": "Instável",
-       "sobredes": "Alto",
-       "chuva_prob": 46,
-       "chuva_mm": 1.3,
-       "brisa": null
-      },
-      {
-       "nome": "Sap_Praia002",
-       "km": 26,
-       "elev": 21,
-       "rumo": 103,
-       "subida": 1.1,
-       "subida_p90": 1.8,
-       "chegada": false,
-       "teto_msl": 412,
-       "teto_agl": 391,
-       "base_msl": 1065,
-       "vento_kmh": 7,
-       "vento_dir": 265,
-       "vento_card": "W",
-       "cauda": 7,
-       "traves": -2,
-       "hora_passagem": "13:56",
-       "cape_max": 1435,
-       "li_min": -3.9,
-       "estab": "Moderado",
-       "sobredes": "Alto",
-       "chuva_prob": 28,
-       "chuva_mm": 0.1,
-       "brisa": null
-      },
-      {
-       "nome": "Sap_Praia002",
-       "km": 26,
-       "elev": 21,
-       "rumo": 114,
-       "subida": 1.1,
-       "subida_p90": 1.8,
-       "chegada": false,
-       "teto_msl": 412,
-       "teto_agl": 391,
-       "base_msl": 1065,
-       "vento_kmh": 7,
-       "vento_dir": 265,
-       "vento_card": "W",
-       "cauda": 6,
-       "traves": -4,
-       "hora_passagem": null,
-       "cape_max": 1435,
-       "li_min": -3.9,
-       "estab": "Moderado",
-       "sobredes": "Alto",
-       "chuva_prob": 28,
-       "chuva_mm": 0.1,
-       "brisa": null
-      },
-      {
-       "nome": "Sap_Praia003",
-       "km": 77,
-       "elev": 0,
-       "rumo": 114,
-       "subida": 0.8,
-       "subida_p90": 1.4,
-       "chegada": false,
-       "teto_msl": 168,
-       "teto_agl": 168,
-       "base_msl": 559,
-       "vento_kmh": 10,
-       "vento_dir": 326,
-       "vento_card": "NW",
-       "cauda": 8,
-       "traves": 2,
-       "hora_passagem": "15:42",
-       "cape_max": 655,
-       "li_min": -1.8,
-       "estab": "Moderado",
-       "sobredes": "Baixo",
-       "chuva_prob": 32,
-       "chuva_mm": 0.0,
-       "brisa": null
-      },
-      {
-       "nome": "Sap_Praia003",
-       "km": 77,
-       "elev": 0,
-       "rumo": 97,
-       "subida": 0.8,
-       "subida_p90": 1.4,
-       "chegada": false,
-       "teto_msl": 168,
-       "teto_agl": 168,
-       "base_msl": 559,
-       "vento_kmh": 10,
-       "vento_dir": 326,
-       "vento_card": "NW",
-       "cauda": 7,
-       "traves": 8,
-       "hora_passagem": null,
-       "cape_max": 655,
-       "li_min": -1.8,
-       "estab": "Moderado",
-       "sobredes": "Baixo",
-       "chuva_prob": 32,
-       "chuva_mm": 0.0,
-       "brisa": null
-      },
-      {
-       "nome": "Praia (Sap_Praia004)",
-       "km": 93,
-       "elev": 6,
-       "rumo": 97,
-       "subida": 0.9,
-       "subida_p90": 1.6,
-       "chegada": true,
-       "teto_msl": 135,
-       "teto_agl": 129,
-       "base_msl": 506,
-       "vento_kmh": 12,
-       "vento_dir": 323,
-       "vento_card": "NW",
-       "cauda": 5,
-       "traves": 3,
-       "hora_passagem": "16:17",
-       "cape_max": 505,
-       "li_min": -0.8,
-       "estab": "Moderado",
-       "sobredes": "Baixo",
-       "chuva_prob": 22,
-       "chuva_mm": 0.1,
-       "brisa": {
-        "kmh": 18,
-        "card": "E",
-        "contra": 17
-       }
-      }
-     ],
-     "trechos": [
-      {
-       "de_km": 0,
-       "ate_km": 26,
-       "km": 26.0,
-       "rumo": 103,
-       "hora": "13h",
-       "vento": "W 7 km/h",
-       "cauda": 7,
-       "traves": -2,
-       "vel_solo": 28,
-       "ate": 1,
-       "chegada": "13:56"
-      },
-      {
-       "de_km": 26,
-       "ate_km": 77,
-       "km": 51.2,
-       "rumo": 114,
-       "hora": "13h",
-       "vento": "NW 8 km/h",
-       "cauda": 8,
-       "traves": 2,
-       "vel_solo": 29,
-       "ate": 3,
-       "chegada": "15:42"
-      },
-      {
-       "de_km": 77,
-       "ate_km": 93,
-       "km": 15.5,
-       "rumo": 97,
-       "hora": "15h",
-       "vento": "NW 6 km/h",
-       "cauda": 5,
-       "traves": 3,
-       "vel_solo": 26,
-       "ate": 5,
-       "chegada": "16:17"
-      }
-     ],
-     "via": "trajeto cadastrado",
-     "chegada_nome": "Praia (Sap_Praia004)",
-     "alternativas": [
-      {
-       "via": "trajeto cadastrado",
-       "praia": "Praia (Sap_Praia004)",
-       "nota": 0.1,
-       "rota_km": 93,
-       "tempo_h": 3.3
-      },
-      {
-       "via": "trajeto cadastrado",
-       "praia": "Praia de Tramandaí",
-       "nota": 0.1,
-       "rota_km": 93,
-       "tempo_h": 3.3
-      },
-      {
-       "via": "trajeto cadastrado",
-       "praia": "Praia de Capão da Canoa",
-       "nota": 0.1,
-       "rota_km": 95,
-       "tempo_h": 3.5
-      },
-      {
-       "via": "trajeto cadastrado",
-       "praia": "Praia de Cidreira",
-       "nota": 0.1,
-       "rota_km": 102,
-       "tempo_h": 3.6
-      },
-      {
-       "via": "trajeto cadastrado",
-       "praia": "Praia de Arroio do Sal",
-       "nota": 0.1,
-       "rota_km": 106,
-       "tempo_h": 4.0
-      },
-      {
-       "via": "trajeto cadastrado",
-       "praia": "Praia de Torres",
-       "nota": 0.1,
-       "rota_km": 127,
-       "tempo_h": 4.7
-      }
-     ],
-     "tendencia": {
-      "serie": [
-       0.3,
-       0.1,
-       0.1,
-       0.1
-      ],
-      "estado": "estável"
-     }
-    },
-    "2026-12-21": {
-     "nota": 0.3,
-     "classe": "Fraco",
-     "motivos": [
-      "vento desalinhado entre as camadas (130° em Sap_Praia002→Praia de Tramandaí 50%)",
-      "teto baixo em parte da rota (252 m acima do terreno)",
-      "atmosfera instável (CAPE até 2815 J/kg)",
-      "risco alto de sobredesenvolvimento",
-      "chance de chuva na janela (34%)",
-      "brisa marítima fraca contrária na chegada (NE 18 km/h)"
-     ],
-     "janela": "10:00 às 16:00",
-     "horas": 6,
-     "decolagem": {
-      "inicio": 11,
-      "limite": 13,
-      "tempo_rota_h": 2.4,
-      "chegada": "13:23",
-      "texto": "decolar entre 11h e 13h; rota estimada em 2.4 h (decolando às 11h, chegada por volta das 13:23), janela térmica até 16h"
-     },
-     "teto_trajeto": "decolagem 872 m · km 26 295 m · km 59 252 m · chegada (km 93) 130 m",
-     "alinhamento": {
-      "dif_graus": 130,
-      "estado": "desalinhado",
-      "vento_max": 35,
-      "texto": "desalinhado (130° entre 950 a 800 hPa; 950 hPa (~543 m) NE 12 · 925 hPa (~777 m) N 3 · 900 hPa (~1017 m) NW 8 · 850 hPa (~1516 m) NW 21 · 800 hPa (~2036 m) NW 28)"
-     },
-     "excepcional": {
-      "flag": false,
-      "potencial": 2.1,
-      "potencial_km": 195,
-      "texto": ""
-     },
-     "subida_media": 0.9,
-     "subida_p90": 1.5,
-     "vel_cross_ar": 20,
-     "rota_km": 93,
-     "dist_est_km": 93,
-     "razao": 2.1,
-     "direcao_voo": null,
-     "cauda_media": 18,
-     "teto_min_agl": 252,
-     "base_min_msl": 656,
-     "rampa": {
-      "dir": "SW",
-      "kmh": 8.3,
-      "rajada": 19.4,
-      "risco": "green"
-     },
-     "perfil_13h": [
-      {
-       "nivel": "10 m",
-       "dir": 233,
-       "card": "SW",
-       "kmh": 7
-      },
-      {
-       "nivel": "925 hPa (~775 m)",
-       "dir": 262,
-       "card": "W",
-       "kmh": 10
-      },
-      {
-       "nivel": "850 hPa (~1518 m)",
-       "dir": 300,
-       "card": "NW",
-       "kmh": 12
-      },
-      {
-       "nivel": "800 hPa (~2042 m)",
-       "dir": 306,
-       "card": "NW",
-       "kmh": 26
-      },
-      {
-       "nivel": "700 hPa (~3166 m)",
+       "nivel": "800 hPa (~2035 m)",
        "dir": 295,
        "card": "NW",
-       "kmh": 36
+       "kmh": 20
+      },
+      {
+       "nivel": "700 hPa (~3156 m)",
+       "dir": 281,
+       "card": "W",
+       "kmh": 29
       }
      ],
      "pontos": [
@@ -1697,24 +1397,24 @@
        "km": 0,
        "elev": 539,
        "rumo": 103,
-       "subida": 1.0,
-       "subida_p90": 1.6,
+       "subida": 0.9,
+       "subida_p90": 1.5,
        "chegada": false,
-       "teto_msl": 872,
-       "teto_agl": 333,
-       "base_msl": 1417,
-       "vento_kmh": 16,
-       "vento_dir": 300,
-       "vento_card": "NW",
-       "cauda": 15,
-       "traves": 5,
+       "teto_msl": 730,
+       "teto_agl": 191,
+       "base_msl": 1183,
+       "vento_kmh": 11,
+       "vento_dir": 279,
+       "vento_card": "W",
+       "cauda": 11,
+       "traves": -1,
        "hora_passagem": null,
-       "cape_max": 2020,
-       "li_min": -6.2,
+       "cape_max": 1035,
+       "li_min": -4.2,
        "estab": "Instável",
-       "sobredes": "Alto",
-       "chuva_prob": 26,
-       "chuva_mm": 1.3,
+       "sobredes": "Moderado",
+       "chuva_prob": 64,
+       "chuva_mm": 2.3,
        "brisa": null
       },
       {
@@ -1725,21 +1425,21 @@
        "subida": 0.9,
        "subida_p90": 1.5,
        "chegada": false,
-       "teto_msl": 295,
-       "teto_agl": 274,
-       "base_msl": 1037,
-       "vento_kmh": 16,
-       "vento_dir": 299,
-       "vento_card": "NW",
-       "cauda": 17,
-       "traves": 6,
-       "hora_passagem": "11:43",
-       "cape_max": 2815,
-       "li_min": -6.6,
+       "teto_msl": 285,
+       "teto_agl": 264,
+       "base_msl": 934,
+       "vento_kmh": 13,
+       "vento_dir": 286,
+       "vento_card": "W",
+       "cauda": 14,
+       "traves": 9,
+       "hora_passagem": "11:50",
+       "cape_max": 1325,
+       "li_min": -4.1,
        "estab": "Instável",
-       "sobredes": "Moderado",
-       "chuva_prob": 34,
-       "chuva_mm": 0.8,
+       "sobredes": "Alto",
+       "chuva_prob": 51,
+       "chuva_mm": 0.9,
        "brisa": null
       },
       {
@@ -1750,21 +1450,21 @@
        "subida": 0.9,
        "subida_p90": 1.5,
        "chegada": false,
-       "teto_msl": 295,
-       "teto_agl": 274,
-       "base_msl": 1037,
-       "vento_kmh": 16,
-       "vento_dir": 299,
-       "vento_card": "NW",
-       "cauda": 16,
-       "traves": -1,
+       "teto_msl": 285,
+       "teto_agl": 264,
+       "base_msl": 934,
+       "vento_kmh": 13,
+       "vento_dir": 286,
+       "vento_card": "W",
+       "cauda": 13,
+       "traves": -4,
        "hora_passagem": null,
-       "cape_max": 2815,
-       "li_min": -6.6,
+       "cape_max": 1325,
+       "li_min": -4.1,
        "estab": "Instável",
-       "sobredes": "Moderado",
-       "chuva_prob": 34,
-       "chuva_mm": 0.8,
+       "sobredes": "Alto",
+       "chuva_prob": 51,
+       "chuva_mm": 0.9,
        "brisa": null
       },
       {
@@ -1772,24 +1472,24 @@
        "km": 59,
        "elev": 0,
        "rumo": 123,
-       "subida": 0.9,
-       "subida_p90": 1.5,
+       "subida": 0.8,
+       "subida_p90": 1.3,
        "chegada": false,
-       "teto_msl": 252,
-       "teto_agl": 252,
-       "base_msl": 688,
-       "vento_kmh": 19,
-       "vento_dir": 300,
+       "teto_msl": 159,
+       "teto_agl": 159,
+       "base_msl": 550,
+       "vento_kmh": 16,
+       "vento_dir": 315,
        "vento_card": "NW",
-       "cauda": 19,
-       "traves": -2,
-       "hora_passagem": "12:34",
-       "cape_max": 1545,
-       "li_min": -4.0,
-       "estab": "Instável",
-       "sobredes": "Alto",
-       "chuva_prob": 25,
-       "chuva_mm": 0.5,
+       "cauda": 16,
+       "traves": 6,
+       "hora_passagem": "12:46",
+       "cape_max": 610,
+       "li_min": -2.7,
+       "estab": "Moderado",
+       "sobredes": "Baixo",
+       "chuva_prob": 45,
+       "chuva_mm": 0.4,
        "brisa": null
       },
       {
@@ -1797,28 +1497,28 @@
        "km": 93,
        "elev": 3,
        "rumo": 123,
-       "subida": 0.9,
-       "subida_p90": 1.5,
+       "subida": 0.8,
+       "subida_p90": 1.3,
        "chegada": true,
-       "teto_msl": 130,
-       "teto_agl": 127,
-       "base_msl": 656,
-       "vento_kmh": 21,
-       "vento_dir": 299,
+       "teto_msl": 165,
+       "teto_agl": 162,
+       "base_msl": 553,
+       "vento_kmh": 13,
+       "vento_dir": 310,
        "vento_card": "NW",
-       "cauda": 21,
-       "traves": -2,
-       "hora_passagem": "13:23",
-       "cape_max": 935,
-       "li_min": -2.9,
+       "cauda": 16,
+       "traves": 3,
+       "hora_passagem": "13:42",
+       "cape_max": 545,
+       "li_min": -1.9,
        "estab": "Moderado",
-       "sobredes": "Moderado",
-       "chuva_prob": 16,
-       "chuva_mm": 0.0,
+       "sobredes": "Baixo",
+       "chuva_prob": 36,
+       "chuva_mm": 0.3,
        "brisa": {
-        "kmh": 18,
-        "card": "NE",
-        "contra": 10
+        "kmh": 16,
+        "card": "E",
+        "contra": 12
        }
       }
      ],
@@ -1829,12 +1529,12 @@
        "km": 26.0,
        "rumo": 103,
        "hora": "11h",
-       "vento": "NW 18 km/h",
-       "cauda": 17,
-       "traves": 6,
-       "vel_solo": 36,
+       "vento": "NW 17 km/h",
+       "cauda": 14,
+       "traves": 9,
+       "vel_solo": 31,
        "ate": 1,
-       "chegada": "11:43"
+       "chegada": "11:50"
       },
       {
        "de_km": 26,
@@ -1842,12 +1542,12 @@
        "km": 33.4,
        "rumo": 123,
        "hora": "11h",
-       "vento": "NW 19 km/h",
-       "cauda": 19,
-       "traves": -2,
-       "vel_solo": 39,
+       "vento": "NW 17 km/h",
+       "cauda": 16,
+       "traves": 6,
+       "vel_solo": 35,
        "ate": 3,
-       "chegada": "12:34"
+       "chegada": "12:46"
       },
       {
        "de_km": 59,
@@ -1855,12 +1555,12 @@
        "km": 33.4,
        "rumo": 123,
        "hora": "12h",
-       "vento": "NW 21 km/h",
-       "cauda": 21,
-       "traves": -2,
-       "vel_solo": 41,
+       "vento": "NW 17 km/h",
+       "cauda": 16,
+       "traves": 3,
+       "vel_solo": 36,
        "ate": 4,
-       "chegada": "13:23"
+       "chegada": "13:42"
       }
      ],
      "via": "trajeto cadastrado",
@@ -1869,51 +1569,388 @@
       {
        "via": "trajeto cadastrado",
        "praia": "Praia de Tramandaí",
-       "nota": 0.3,
+       "nota": 0.1,
        "rota_km": 93,
-       "tempo_h": 2.4
+       "tempo_h": 2.7
+      },
+      {
+       "via": "trajeto cadastrado",
+       "praia": "Praia (Sap_Praia004)",
+       "nota": 0.1,
+       "rota_km": 93,
+       "tempo_h": 2.9
       },
       {
        "via": "trajeto cadastrado",
        "praia": "Praia de Cidreira",
-       "nota": 0.3,
+       "nota": 0.1,
        "rota_km": 102,
-       "tempo_h": 2.8
+       "tempo_h": 2.9
+      },
+      {
+       "via": "trajeto cadastrado",
+       "praia": "Praia de Capão da Canoa",
+       "nota": 0.1,
+       "rota_km": 95,
+       "tempo_h": 3.1
       },
       {
        "via": "trajeto cadastrado",
        "praia": "Praia de Arroio do Sal",
-       "nota": 0.3,
+       "nota": 0.1,
        "rota_km": 106,
-       "tempo_h": 3.2
+       "tempo_h": 4.6
       },
+      {
+       "via": "trajeto cadastrado",
+       "praia": "Praia de Torres",
+       "nota": 0.1,
+       "rota_km": 127,
+       "tempo_h": 5.8
+      }
+     ],
+     "tendencia": {
+      "serie": [
+       0.3,
+       0.1,
+       0.1,
+       0.1,
+       0.1
+      ],
+      "estado": "estável"
+     }
+    },
+    "2026-12-21": {
+     "nota": 0.2,
+     "classe": "Fraco",
+     "motivos": [
+      "vento forte na camada de voo (até 37 km/h)",
+      "vento desalinhado entre as camadas (132° em Praia (Sap_Praia004))",
+      "teto baixo em parte da rota (236 m acima do terreno)",
+      "atmosfera instável (CAPE até 2460 J/kg)",
+      "risco alto de sobredesenvolvimento",
+      "chance de chuva na janela (38%)",
+      "brisa marítima fraca contrária na chegada (E 15 km/h)"
+     ],
+     "janela": "10:00 às 16:00",
+     "horas": 6,
+     "decolagem": {
+      "inicio": 10,
+      "limite": 13,
+      "tempo_rota_h": 2.2,
+      "chegada": "12:15",
+      "texto": "decolar entre 10h e 13h; rota estimada em 2.2 h (decolando às 10h, chegada por volta das 12:15), janela térmica até 16h"
+     },
+     "teto_trajeto": "decolagem 1.029 m · km 26 502 m · km 77 236 m · chegada (km 93) 178 m",
+     "alinhamento": {
+      "dif_graus": 132,
+      "estado": "desalinhado",
+      "vento_max": 37,
+      "texto": "desalinhado (132° entre 950 a 800 hPa; 950 hPa (~544 m) NE 14 · 925 hPa (~778 m) NE 5 · 900 hPa (~1018 m) W 10 · 850 hPa (~1517 m) W 25 · 800 hPa (~2038 m) NW 31)"
+     },
+     "excepcional": {
+      "flag": false,
+      "potencial": 2.67,
+      "potencial_km": 248,
+      "texto": ""
+     },
+     "subida_media": 1.0,
+     "subida_p90": 1.7,
+     "vel_cross_ar": 21,
+     "rota_km": 93,
+     "dist_est_km": 93,
+     "razao": 2.67,
+     "direcao_voo": null,
+     "cauda_media": 20,
+     "teto_min_agl": 236,
+     "base_min_msl": 618,
+     "rampa": {
+      "dir": "W",
+      "kmh": 7.8,
+      "rajada": 18.9,
+      "risco": "green"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 237,
+       "card": "SW",
+       "kmh": 7
+      },
+      {
+       "nivel": "925 hPa (~777 m)",
+       "dir": 282,
+       "card": "W",
+       "kmh": 13
+      },
+      {
+       "nivel": "850 hPa (~1520 m)",
+       "dir": 307,
+       "card": "NW",
+       "kmh": 17
+      },
+      {
+       "nivel": "800 hPa (~2042 m)",
+       "dir": 311,
+       "card": "NW",
+       "kmh": 25
+      },
+      {
+       "nivel": "700 hPa (~3167 m)",
+       "dir": 289,
+       "card": "W",
+       "kmh": 34
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Sapiranga (Ferrabraz)",
+       "km": 0,
+       "elev": 539,
+       "rumo": 103,
+       "subida": 1.0,
+       "subida_p90": 1.7,
+       "chegada": false,
+       "teto_msl": 1029,
+       "teto_agl": 490,
+       "base_msl": 1633,
+       "vento_kmh": 18,
+       "vento_dir": 304,
+       "vento_card": "NW",
+       "cauda": 17,
+       "traves": 6,
+       "hora_passagem": null,
+       "cape_max": 2170,
+       "li_min": -7.3,
+       "estab": "Instável",
+       "sobredes": "Alto",
+       "chuva_prob": 35,
+       "chuva_mm": 1.3,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia002",
+       "km": 26,
+       "elev": 21,
+       "rumo": 103,
+       "subida": 1.1,
+       "subida_p90": 1.8,
+       "chegada": false,
+       "teto_msl": 502,
+       "teto_agl": 481,
+       "base_msl": 1068,
+       "vento_kmh": 19,
+       "vento_dir": 299,
+       "vento_card": "NW",
+       "cauda": 19,
+       "traves": 8,
+       "hora_passagem": "10:40",
+       "cape_max": 2460,
+       "li_min": -6.8,
+       "estab": "Instável",
+       "sobredes": "Baixo",
+       "chuva_prob": 38,
+       "chuva_mm": 0.3,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia002",
+       "km": 26,
+       "elev": 21,
+       "rumo": 114,
+       "subida": 1.1,
+       "subida_p90": 1.8,
+       "chegada": false,
+       "teto_msl": 502,
+       "teto_agl": 481,
+       "base_msl": 1068,
+       "vento_kmh": 19,
+       "vento_dir": 299,
+       "vento_card": "NW",
+       "cauda": 19,
+       "traves": 2,
+       "hora_passagem": null,
+       "cape_max": 2460,
+       "li_min": -6.8,
+       "estab": "Instável",
+       "sobredes": "Baixo",
+       "chuva_prob": 38,
+       "chuva_mm": 0.3,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia003",
+       "km": 77,
+       "elev": 0,
+       "rumo": 114,
+       "subida": 0.9,
+       "subida_p90": 1.6,
+       "chegada": false,
+       "teto_msl": 236,
+       "teto_agl": 236,
+       "base_msl": 734,
+       "vento_kmh": 23,
+       "vento_dir": 297,
+       "vento_card": "NW",
+       "cauda": 21,
+       "traves": 2,
+       "hora_passagem": "11:53",
+       "cape_max": 1630,
+       "li_min": -4.6,
+       "estab": "Instável",
+       "sobredes": "Moderado",
+       "chuva_prob": 32,
+       "chuva_mm": 0.9,
+       "brisa": null
+      },
+      {
+       "nome": "Sap_Praia003",
+       "km": 77,
+       "elev": 0,
+       "rumo": 97,
+       "subida": 0.9,
+       "subida_p90": 1.6,
+       "chegada": false,
+       "teto_msl": 236,
+       "teto_agl": 236,
+       "base_msl": 734,
+       "vento_kmh": 23,
+       "vento_dir": 297,
+       "vento_card": "NW",
+       "cauda": 22,
+       "traves": 8,
+       "hora_passagem": null,
+       "cape_max": 1630,
+       "li_min": -4.6,
+       "estab": "Instável",
+       "sobredes": "Moderado",
+       "chuva_prob": 32,
+       "chuva_mm": 0.9,
+       "brisa": null
+      },
+      {
+       "nome": "Praia (Sap_Praia004)",
+       "km": 93,
+       "elev": 6,
+       "rumo": 97,
+       "subida": 0.9,
+       "subida_p90": 1.5,
+       "chegada": true,
+       "teto_msl": 178,
+       "teto_agl": 172,
+       "base_msl": 618,
+       "vento_kmh": 22,
+       "vento_dir": 294,
+       "vento_card": "NW",
+       "cauda": 22,
+       "traves": 7,
+       "hora_passagem": "12:15",
+       "cape_max": 945,
+       "li_min": -3.5,
+       "estab": "Moderado",
+       "sobredes": "Baixo",
+       "chuva_prob": 22,
+       "chuva_mm": 0.0,
+       "brisa": {
+        "kmh": 15,
+        "card": "E",
+        "contra": 14
+       }
+      }
+     ],
+     "trechos": [
+      {
+       "de_km": 0,
+       "ate_km": 26,
+       "km": 26.0,
+       "rumo": 103,
+       "hora": "10h",
+       "vento": "NW 20 km/h",
+       "cauda": 19,
+       "traves": 8,
+       "vel_solo": 39,
+       "ate": 1,
+       "chegada": "10:40"
+      },
+      {
+       "de_km": 26,
+       "ate_km": 77,
+       "km": 51.2,
+       "rumo": 114,
+       "hora": "10h",
+       "vento": "NW 21 km/h",
+       "cauda": 21,
+       "traves": 2,
+       "vel_solo": 42,
+       "ate": 3,
+       "chegada": "11:53"
+      },
+      {
+       "de_km": 77,
+       "ate_km": 93,
+       "km": 15.5,
+       "rumo": 97,
+       "hora": "11h",
+       "vento": "NW 23 km/h",
+       "cauda": 22,
+       "traves": 7,
+       "vel_solo": 42,
+       "ate": 5,
+       "chegada": "12:15"
+      }
+     ],
+     "via": "trajeto cadastrado",
+     "chegada_nome": "Praia (Sap_Praia004)",
+     "alternativas": [
       {
        "via": "trajeto cadastrado",
        "praia": "Praia (Sap_Praia004)",
        "nota": 0.2,
        "rota_km": 93,
-       "tempo_h": 2.5
+       "tempo_h": 2.2
+      },
+      {
+       "via": "trajeto cadastrado",
+       "praia": "Praia de Tramandaí",
+       "nota": 0.2,
+       "rota_km": 93,
+       "tempo_h": 2.2
+      },
+      {
+       "via": "trajeto cadastrado",
+       "praia": "Praia de Arroio do Sal",
+       "nota": 0.2,
+       "rota_km": 106,
+       "tempo_h": 3.0
       },
       {
        "via": "trajeto cadastrado",
        "praia": "Praia de Capão da Canoa",
-       "nota": 0.2,
+       "nota": 0.1,
        "rota_km": 95,
-       "tempo_h": 2.5
+       "tempo_h": 2.3
       },
       {
        "via": "trajeto cadastrado",
        "praia": "Praia de Torres",
-       "nota": 0.2,
+       "nota": 0.1,
        "rota_km": 127,
-       "tempo_h": 4.8
+       "tempo_h": 4.4
+      },
+      {
+       "via": "trajeto cadastrado",
+       "praia": "Praia de Cidreira",
+       "nota": 0.0,
+       "rota_km": 102,
+       "tempo_h": 2.5
       }
      ],
      "tendencia": {
       "serie": [
        0.6,
        0.3,
-       0.3
+       0.3,
+       0.2
       ],
       "estado": "estável"
      }
@@ -1922,49 +1959,49 @@
      "nota": 0.0,
      "classe": "Fraco",
      "motivos": [
-      "vento forte demais na camada de voo (até 48 km/h; limite 40)",
-      "vento desalinhado entre as camadas (66° em Sap_Praia002)",
-      "teto baixo em parte da rota (81 m acima do terreno)",
-      "atmosfera instável (CAPE até 2935 J/kg)",
+      "vento forte demais na camada de voo (até 46 km/h; limite 40)",
+      "vento pouco alinhado entre as camadas (47° em Sapiranga (Ferrabraz))",
+      "teto baixo em parte da rota (102 m acima do terreno)",
+      "atmosfera instável (CAPE até 2840 J/kg)",
       "risco alto de sobredesenvolvimento",
-      "chance de chuva na janela (36%)"
+      "chance de chuva na janela (51%)"
      ],
-     "janela": "11:00 às 13:00",
-     "horas": 2,
+     "janela": "12:00 às 16:00",
+     "horas": 4,
      "decolagem": {
-      "inicio": 11,
-      "limite": 11,
+      "inicio": 12,
+      "limite": 14,
       "tempo_rota_h": 1.8,
-      "chegada": "12:49",
-      "texto": "decolar às 11h; rota estimada em 1.8 h (decolando às 11h, chegada por volta das 12:49), janela térmica até 13h"
+      "chegada": "13:46",
+      "texto": "decolar entre 12h e 14h; rota estimada em 1.8 h (decolando às 12h, chegada por volta das 13:46), janela térmica até 16h"
      },
-     "teto_trajeto": "decolagem 639 m · km 26 102 m · km 77 95 m · chegada (km 93) 15 m",
+     "teto_trajeto": "decolagem 649 m · km 26 123 m · km 77 109 m · chegada (km 93) 53 m",
      "alinhamento": {
-      "dif_graus": 66,
-      "estado": "desalinhado",
-      "vento_max": 48,
-      "texto": "desalinhado (66° entre 950 a 800 hPa; 950 hPa (~550 m) SW 22 · 925 hPa (~785 m) SW 21 · 900 hPa (~1024 m) W 22 · 850 hPa (~1520 m) W 32 · 800 hPa (~2042 m) W 47)"
+      "dif_graus": 47,
+      "estado": "pouco desalinhado",
+      "vento_max": 46,
+      "texto": "pouco desalinhado (47° entre 950 a 800 hPa; 950 hPa (~540 m) SW 12 · 925 hPa (~774 m) SW 17 · 900 hPa (~1012 m) W 21 · 850 hPa (~1507 m) W 27 · 800 hPa (~2028 m) W 32)"
      },
      "excepcional": {
       "flag": false,
-      "potencial": 1.1,
-      "potencial_km": 102,
+      "potencial": 2.26,
+      "potencial_km": 209,
       "texto": ""
      },
-     "subida_media": 0.6,
-     "subida_p90": 1.0,
-     "vel_cross_ar": 16,
+     "subida_media": 0.7,
+     "subida_p90": 1.2,
+     "vel_cross_ar": 18,
      "rota_km": 93,
      "dist_est_km": 93,
-     "razao": 1.1,
+     "razao": 2.26,
      "direcao_voo": null,
-     "cauda_media": 36,
-     "teto_min_agl": 81,
-     "base_min_msl": 453,
+     "cauda_media": 33,
+     "teto_min_agl": 102,
+     "base_min_msl": 381,
      "rampa": {
-      "dir": "W",
-      "kmh": 10.8,
-      "rajada": 27.1,
+      "dir": "NW",
+      "kmh": 10.9,
+      "rajada": 26.6,
       "risco": "green"
      },
      "perfil_13h": [
@@ -1972,29 +2009,29 @@
        "nivel": "10 m",
        "dir": 281,
        "card": "W",
-       "kmh": 9
+       "kmh": 10
       },
       {
-       "nivel": "925 hPa (~784 m)",
-       "dir": 265,
+       "nivel": "925 hPa (~774 m)",
+       "dir": 248,
        "card": "W",
-       "kmh": 13
+       "kmh": 20
       },
       {
-       "nivel": "850 hPa (~1521 m)",
-       "dir": 285,
+       "nivel": "850 hPa (~1509 m)",
+       "dir": 279,
        "card": "W",
-       "kmh": 22
+       "kmh": 30
       },
       {
-       "nivel": "800 hPa (~2043 m)",
-       "dir": 286,
+       "nivel": "800 hPa (~2030 m)",
+       "dir": 287,
        "card": "W",
-       "kmh": 43
+       "kmh": 32
       },
       {
-       "nivel": "700 hPa (~3170 m)",
-       "dir": 286,
+       "nivel": "700 hPa (~3160 m)",
+       "dir": 287,
        "card": "W",
        "kmh": 48
       }
@@ -2008,21 +2045,21 @@
        "subida": 0.7,
        "subida_p90": 1.2,
        "chegada": false,
-       "teto_msl": 639,
-       "teto_agl": 100,
-       "base_msl": 995,
-       "vento_kmh": 29,
-       "vento_dir": 289,
+       "teto_msl": 649,
+       "teto_agl": 110,
+       "base_msl": 1011,
+       "vento_kmh": 26,
+       "vento_dir": 273,
        "vento_card": "W",
-       "cauda": 29,
-       "traves": 3,
+       "cauda": 26,
+       "traves": -5,
        "hora_passagem": null,
-       "cape_max": 2520,
-       "li_min": -7.9,
+       "cape_max": 2715,
+       "li_min": -9.3,
        "estab": "Instável",
        "sobredes": "Alto",
-       "chuva_prob": 36,
-       "chuva_mm": 6.8,
+       "chuva_prob": 51,
+       "chuva_mm": 10.1,
        "brisa": null
       },
       {
@@ -2030,24 +2067,24 @@
        "km": 26,
        "elev": 21,
        "rumo": 103,
-       "subida": 0.6,
-       "subida_p90": 0.9,
+       "subida": 0.7,
+       "subida_p90": 1.2,
        "chegada": false,
-       "teto_msl": 102,
-       "teto_agl": 81,
-       "base_msl": 509,
-       "vento_kmh": 33,
-       "vento_dir": 279,
+       "teto_msl": 123,
+       "teto_agl": 102,
+       "base_msl": 562,
+       "vento_kmh": 31,
+       "vento_dir": 272,
        "vento_card": "W",
-       "cauda": 33,
+       "cauda": 34,
        "traves": 1,
-       "hora_passagem": "11:32",
-       "cape_max": 2935,
-       "li_min": -8.2,
+       "hora_passagem": "12:30",
+       "cape_max": 2840,
+       "li_min": -7.5,
        "estab": "Instável",
        "sobredes": "Alto",
-       "chuva_prob": 36,
-       "chuva_mm": 8.0,
+       "chuva_prob": 44,
+       "chuva_mm": 9.1,
        "brisa": null
       },
       {
@@ -2055,24 +2092,24 @@
        "km": 26,
        "elev": 21,
        "rumo": 114,
-       "subida": 0.6,
-       "subida_p90": 0.9,
+       "subida": 0.7,
+       "subida_p90": 1.2,
        "chegada": false,
-       "teto_msl": 102,
-       "teto_agl": 81,
-       "base_msl": 509,
-       "vento_kmh": 33,
-       "vento_dir": 279,
+       "teto_msl": 123,
+       "teto_agl": 102,
+       "base_msl": 562,
+       "vento_kmh": 31,
+       "vento_dir": 272,
        "vento_card": "W",
-       "cauda": 32,
-       "traves": -8,
+       "cauda": 29,
+       "traves": -11,
        "hora_passagem": null,
-       "cape_max": 2935,
-       "li_min": -8.2,
+       "cape_max": 2840,
+       "li_min": -7.5,
        "estab": "Instável",
        "sobredes": "Alto",
-       "chuva_prob": 36,
-       "chuva_mm": 8.0,
+       "chuva_prob": 44,
+       "chuva_mm": 9.1,
        "brisa": null
       },
       {
@@ -2080,24 +2117,24 @@
        "km": 77,
        "elev": 0,
        "rumo": 114,
-       "subida": 0.6,
-       "subida_p90": 1.0,
+       "subida": 0.7,
+       "subida_p90": 1.2,
        "chegada": false,
-       "teto_msl": 95,
-       "teto_agl": 95,
-       "base_msl": 484,
-       "vento_kmh": 42,
-       "vento_dir": 279,
+       "teto_msl": 109,
+       "teto_agl": 109,
+       "base_msl": 469,
+       "vento_kmh": 38,
+       "vento_dir": 255,
        "vento_card": "W",
        "cauda": 37,
        "traves": -9,
-       "hora_passagem": "12:32",
-       "cape_max": 2690,
-       "li_min": -8.3,
+       "hora_passagem": "13:28",
+       "cape_max": 2395,
+       "li_min": -7.5,
        "estab": "Instável",
        "sobredes": "Alto",
-       "chuva_prob": 36,
-       "chuva_mm": 3.6,
+       "chuva_prob": 42,
+       "chuva_mm": 5.3,
        "brisa": null
       },
       {
@@ -2105,24 +2142,24 @@
        "km": 77,
        "elev": 0,
        "rumo": 97,
-       "subida": 0.6,
-       "subida_p90": 1.0,
+       "subida": 0.7,
+       "subida_p90": 1.2,
        "chegada": false,
-       "teto_msl": 95,
-       "teto_agl": 95,
-       "base_msl": 484,
-       "vento_kmh": 42,
-       "vento_dir": 279,
+       "teto_msl": 109,
+       "teto_agl": 109,
+       "base_msl": 469,
+       "vento_kmh": 38,
+       "vento_dir": 255,
        "vento_card": "W",
-       "cauda": 42,
-       "traves": 1,
+       "cauda": 35,
+       "traves": -14,
        "hora_passagem": null,
-       "cape_max": 2690,
-       "li_min": -8.3,
+       "cape_max": 2395,
+       "li_min": -7.5,
        "estab": "Instável",
        "sobredes": "Alto",
-       "chuva_prob": 36,
-       "chuva_mm": 3.6,
+       "chuva_prob": 42,
+       "chuva_mm": 5.3,
        "brisa": null
       },
       {
@@ -2130,26 +2167,26 @@
        "km": 93,
        "elev": 6,
        "rumo": 97,
-       "subida": 0.5,
-       "subida_p90": 0.8,
+       "subida": 0.6,
+       "subida_p90": 1.0,
        "chegada": true,
-       "teto_msl": 15,
-       "teto_agl": 9,
-       "base_msl": 453,
-       "vento_kmh": 39,
-       "vento_dir": 276,
+       "teto_msl": 53,
+       "teto_agl": 47,
+       "base_msl": 381,
+       "vento_kmh": 37,
+       "vento_dir": 254,
        "vento_card": "W",
-       "cauda": 40,
-       "traves": -1,
-       "hora_passagem": "12:49",
-       "cape_max": 1735,
-       "li_min": -6.8,
+       "cauda": 37,
+       "traves": -12,
+       "hora_passagem": "13:46",
+       "cape_max": 1915,
+       "li_min": -6.2,
        "estab": "Instável",
        "sobredes": "Alto",
-       "chuva_prob": 27,
-       "chuva_mm": 5.5,
+       "chuva_prob": 36,
+       "chuva_mm": 5.3,
        "brisa": {
-        "kmh": 8,
+        "kmh": 10,
         "card": "W",
         "contra": -8
        }
@@ -2161,39 +2198,39 @@
        "ate_km": 26,
        "km": 26.0,
        "rumo": 103,
-       "hora": "11h",
-       "vento": "W 33 km/h",
-       "cauda": 33,
+       "hora": "12h",
+       "vento": "W 34 km/h",
+       "cauda": 34,
        "traves": 1,
-       "vel_solo": 49,
+       "vel_solo": 52,
        "ate": 1,
-       "chegada": "11:32"
+       "chegada": "12:30"
       },
       {
        "de_km": 26,
        "ate_km": 77,
        "km": 51.2,
        "rumo": 114,
-       "hora": "11h",
+       "hora": "12h",
        "vento": "W 38 km/h",
        "cauda": 37,
        "traves": -9,
-       "vel_solo": 51,
+       "vel_solo": 53,
        "ate": 3,
-       "chegada": "12:32"
+       "chegada": "13:28"
       },
       {
        "de_km": 77,
        "ate_km": 93,
        "km": 15.5,
        "rumo": 97,
-       "hora": "12h",
-       "vento": "W 40 km/h",
-       "cauda": 40,
-       "traves": -1,
-       "vel_solo": 56,
+       "hora": "13h",
+       "vento": "W 39 km/h",
+       "cauda": 37,
+       "traves": -12,
+       "vel_solo": 51,
        "ate": 5,
-       "chegada": "12:49"
+       "chegada": "13:46"
       }
      ],
      "via": "trajeto cadastrado",
@@ -2244,9 +2281,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     }
    }
@@ -2254,34 +2292,36 @@
   "SAPIRANGA_CRIUVA": {
    "nome": "Sapiranga → Criúva",
    "obs": "",
+   "gerado": "2026-12-16T15:26",
    "dias": {
     "2026-12-16": {
-     "nota": 7.2,
-     "classe": "Bom",
+     "nota": 6.1,
+     "classe": "Possível",
      "motivos": [
-      "vento pouco alinhado entre as camadas (41° em Sapiranga (FXC001))",
-      "teto limitado em parte da rota (766 m acima do terreno)"
+      "vento pouco alinhado entre as camadas (37° em Sapiranga (FXC001))",
+      "vento de través de 16 km/h na rota",
+      "teto limitado em parte da rota (815 m acima do terreno)"
      ],
-     "janela": "11:00 às 17:00",
-     "horas": 6,
+     "janela": "10:00 às 17:00",
+     "horas": 7,
      "decolagem": {
-      "inicio": 11,
+      "inicio": 10,
       "limite": 13,
-      "tempo_rota_h": 3.2,
-      "chegada": "14:13",
-      "texto": "decolar entre 11h e 13h; rota estimada em 3.2 h (decolando às 11h, chegada por volta das 14:13), janela térmica até 17h"
+      "tempo_rota_h": 3.0,
+      "chegada": "13:01",
+      "texto": "decolar entre 10h e 13h; rota estimada em 3.0 h (decolando às 10h, chegada por volta das 13:01), janela térmica até 17h"
      },
-     "teto_trajeto": "decolagem 1.404 m · km 38 1.537 m · chegada (km 77) 1.734 m",
+     "teto_trajeto": "decolagem 1.435 m · km 38 1.586 m · chegada (km 77) 1.746 m",
      "alinhamento": {
-      "dif_graus": 41,
+      "dif_graus": 37,
       "estado": "pouco desalinhado",
-      "vento_max": 19,
-      "texto": "pouco desalinhado (41° entre 950 a 800 hPa; 950 hPa (~545 m) SW 12 · 925 hPa (~778 m) SW 15 · 900 hPa (~1015 m) SW 15 · 850 hPa (~1503 m) W 14 · 800 hPa (~2012 m) W 16)"
+      "vento_max": 26,
+      "texto": "pouco desalinhado (37° entre 950 a 800 hPa; 950 hPa (~548 m) SW 12 · 925 hPa (~780 m) SW 13 · 900 hPa (~1016 m) SW 14 · 850 hPa (~1505 m) SW 15 · 800 hPa (~2014 m) W 17)"
      },
      "excepcional": {
       "flag": false,
-      "potencial": 1.87,
-      "potencial_km": 144,
+      "potencial": 2.32,
+      "potencial_km": 179,
       "texto": ""
      },
      "subida_media": 1.2,
@@ -2289,47 +2329,47 @@
      "vel_cross_ar": 23,
      "rota_km": 77,
      "dist_est_km": 77,
-     "razao": 1.87,
+     "razao": 2.32,
      "direcao_voo": null,
-     "cauda_media": 6,
-     "teto_min_agl": 766,
-     "base_min_msl": 2161,
+     "cauda_media": 7,
+     "teto_min_agl": 815,
+     "base_min_msl": 2208,
      "rampa": {
       "dir": "SW",
-      "kmh": 10.0,
-      "rajada": 19.8,
+      "kmh": 9.6,
+      "rajada": 19.6,
       "risco": "green"
      },
      "perfil_13h": [
       {
        "nivel": "10 m",
-       "dir": 226,
+       "dir": 225,
        "card": "SW",
        "kmh": 9
       },
       {
-       "nivel": "925 hPa (~779 m)",
-       "dir": 238,
+       "nivel": "925 hPa (~780 m)",
+       "dir": 236,
        "card": "SW",
        "kmh": 15
       },
       {
-       "nivel": "850 hPa (~1504 m)",
-       "dir": 258,
+       "nivel": "850 hPa (~1506 m)",
+       "dir": 250,
        "card": "W",
        "kmh": 14
       },
       {
-       "nivel": "800 hPa (~2013 m)",
-       "dir": 273,
+       "nivel": "800 hPa (~2016 m)",
+       "dir": 269,
        "card": "W",
-       "kmh": 14
+       "kmh": 15
       },
       {
-       "nivel": "700 hPa (~3119 m)",
-       "dir": 246,
+       "nivel": "700 hPa (~3121 m)",
+       "dir": 245,
        "card": "SW",
-       "kmh": 31
+       "kmh": 33
       }
      ],
      "pontos": [
@@ -2339,22 +2379,22 @@
        "elev": 539,
        "rumo": 359,
        "subida": 1.2,
-       "subida_p90": 2.0,
+       "subida_p90": 2.1,
        "chegada": false,
-       "teto_msl": 1404,
-       "teto_agl": 865,
-       "base_msl": 2161,
+       "teto_msl": 1435,
+       "teto_agl": 896,
+       "base_msl": 2208,
        "vento_kmh": 15,
-       "vento_dir": 253,
+       "vento_dir": 250,
        "vento_card": "W",
-       "cauda": 4,
+       "cauda": 5,
        "traves": 14,
        "hora_passagem": null,
        "cape_max": 65,
-       "li_min": 0.9,
+       "li_min": 1.5,
        "estab": "Estável",
        "sobredes": "Baixo",
-       "chuva_prob": 1,
+       "chuva_prob": 0,
        "chuva_mm": 0.0,
        "brisa": null
       },
@@ -2366,17 +2406,17 @@
        "subida": 1.2,
        "subida_p90": 2.0,
        "chegada": false,
-       "teto_msl": 1537,
-       "teto_agl": 766,
-       "base_msl": 2396,
+       "teto_msl": 1586,
+       "teto_agl": 815,
+       "base_msl": 2390,
        "vento_kmh": 14,
-       "vento_dir": 240,
+       "vento_dir": 239,
        "vento_card": "SW",
-       "cauda": 6,
-       "traves": 15,
-       "hora_passagem": "12:40",
+       "cauda": 8,
+       "traves": 16,
+       "hora_passagem": "11:33",
        "cape_max": 5,
-       "li_min": 1.7,
+       "li_min": 2.5,
        "estab": "Estável",
        "sobredes": "Baixo",
        "chuva_prob": 0,
@@ -2391,17 +2431,17 @@
        "subida": 1.2,
        "subida_p90": 2.0,
        "chegada": true,
-       "teto_msl": 1734,
-       "teto_agl": 884,
-       "base_msl": 2500,
+       "teto_msl": 1746,
+       "teto_agl": 896,
+       "base_msl": 2519,
        "vento_kmh": 14,
-       "vento_dir": 238,
+       "vento_dir": 236,
        "vento_card": "SW",
-       "cauda": 7,
+       "cauda": 8,
        "traves": 14,
-       "hora_passagem": "14:13",
-       "cape_max": 25,
-       "li_min": 2.0,
+       "hora_passagem": "13:01",
+       "cape_max": 45,
+       "li_min": 1.9,
        "estab": "Estável",
        "sobredes": "Baixo",
        "chuva_prob": 0,
@@ -2415,26 +2455,26 @@
        "ate_km": 38,
        "km": 38.5,
        "rumo": 359,
-       "hora": "11h",
-       "vento": "W 16 km/h",
-       "cauda": 6,
-       "traves": 15,
-       "vel_solo": 23,
+       "hora": "10h",
+       "vento": "SW 17 km/h",
+       "cauda": 8,
+       "traves": 16,
+       "vel_solo": 25,
        "ate": 1,
-       "chegada": "12:40"
+       "chegada": "11:33"
       },
       {
        "de_km": 38,
        "ate_km": 77,
        "km": 38.5,
        "rumo": 359,
-       "hora": "12h",
+       "hora": "11h",
        "vento": "SW 16 km/h",
-       "cauda": 7,
+       "cauda": 8,
        "traves": 14,
-       "vel_solo": 25,
+       "vel_solo": 26,
        "ate": 2,
-       "chegada": "14:13"
+       "chegada": "13:01"
       }
      ],
      "tendencia": {
@@ -2447,85 +2487,86 @@
        5.1,
        5.1,
        7.2,
-       7.2
+       7.2,
+       6.1
       ],
-      "estado": "estável"
+      "estado": "confirmando"
      }
     },
     "2026-12-17": {
-     "nota": 6.8,
+     "nota": 5.7,
      "classe": "Possível",
      "motivos": [
-      "instabilidade moderada (CAPE até 480 J/kg)"
+      "instabilidade moderada (CAPE até 435 J/kg)"
      ],
-     "janela": "10:00 às 17:00",
-     "horas": 7,
+     "janela": "11:00 às 16:00",
+     "horas": 5,
      "decolagem": {
       "inicio": 11,
-      "limite": 11,
+      "limite": null,
       "tempo_rota_h": 6.0,
-      "chegada": "16:58",
-      "texto": "decolar às 11h; rota estimada em 6.0 h (decolando às 11h, chegada por volta das 16:58), janela térmica até 17h"
+      "chegada": "16:00",
+      "texto": "rota de 6.0 h não cabe na janela com decolagem segura (primeira hora segura 11h, janela até 16h)"
      },
-     "teto_trajeto": "decolagem 1.542 m · km 38 1.938 m · chegada (km 77) 1.730 m",
+     "teto_trajeto": "decolagem 1.679 m · km 38 1.971 m · chegada (km 77) 1.771 m",
      "alinhamento": {
-      "dif_graus": 17,
+      "dif_graus": 18,
       "estado": "alinhado",
       "vento_max": 14,
-      "texto": "alinhado (17° entre 950 a 800 hPa; 950 hPa (~528 m) SW 4 · 925 hPa (~763 m) SW 3 · 900 hPa (~1003 m) W 3 · 850 hPa (~1496 m) NW 6 · 800 hPa (~2011 m) NW 12)"
+      "texto": "alinhado (18° entre 950 a 800 hPa; 950 hPa (~529 m) SW 4 · 925 hPa (~765 m) W 4 · 900 hPa (~1004 m) NW 5 · 850 hPa (~1498 m) NW 7 · 800 hPa (~2014 m) NW 11)"
      },
      "excepcional": {
       "flag": false,
-      "potencial": 1.0,
-      "potencial_km": 77,
+      "potencial": 0.83,
+      "potencial_km": 64,
       "texto": ""
      },
-     "subida_media": 1.2,
-     "subida_p90": 2.0,
+     "subida_media": 1.3,
+     "subida_p90": 2.1,
      "vel_cross_ar": 23,
      "rota_km": 77,
-     "dist_est_km": 77,
-     "razao": 1.0,
+     "dist_est_km": 64,
+     "razao": 0.83,
      "direcao_voo": null,
      "cauda_media": -8,
-     "teto_min_agl": 1003,
-     "base_min_msl": 2494,
+     "teto_min_agl": 1140,
+     "base_min_msl": 2556,
      "rampa": {
-      "dir": "N",
-      "kmh": 7.2,
-      "rajada": 22.8,
+      "dir": "S",
+      "kmh": 6.3,
+      "rajada": 18.9,
       "risco": "green"
      },
      "perfil_13h": [
       {
        "nivel": "10 m",
-       "dir": 194,
+       "dir": 195,
        "card": "S",
        "kmh": 6
       },
       {
-       "nivel": "925 hPa (~764 m)",
-       "dir": 264,
+       "nivel": "925 hPa (~765 m)",
+       "dir": 280,
        "card": "W",
-       "kmh": 5
+       "kmh": 6
       },
       {
-       "nivel": "850 hPa (~1498 m)",
-       "dir": 314,
+       "nivel": "850 hPa (~1499 m)",
+       "dir": 323,
        "card": "NW",
-       "kmh": 9
+       "kmh": 8
       },
       {
-       "nivel": "800 hPa (~2012 m)",
-       "dir": 330,
+       "nivel": "800 hPa (~2015 m)",
+       "dir": 337,
        "card": "NW",
-       "kmh": 13
+       "kmh": 12
       },
       {
-       "nivel": "700 hPa (~3122 m)",
-       "dir": 301,
+       "nivel": "700 hPa (~3124 m)",
+       "dir": 303,
        "card": "NW",
-       "kmh": 20
+       "kmh": 18
       }
      ],
      "pontos": [
@@ -2534,20 +2575,20 @@
        "km": 0,
        "elev": 539,
        "rumo": 359,
-       "subida": 1.2,
-       "subida_p90": 2.0,
+       "subida": 1.3,
+       "subida_p90": 2.1,
        "chegada": false,
-       "teto_msl": 1542,
-       "teto_agl": 1003,
-       "base_msl": 2570,
-       "vento_kmh": 6,
-       "vento_dir": 314,
+       "teto_msl": 1679,
+       "teto_agl": 1140,
+       "base_msl": 2633,
+       "vento_kmh": 8,
+       "vento_dir": 322,
        "vento_card": "NW",
-       "cauda": -4,
-       "traves": 4,
+       "cauda": -6,
+       "traves": 5,
        "hora_passagem": null,
-       "cape_max": 340,
-       "li_min": -2.2,
+       "cape_max": 420,
+       "li_min": -3.0,
        "estab": "Moderado",
        "sobredes": "Baixo",
        "chuva_prob": 0,
@@ -2559,21 +2600,21 @@
        "km": 38,
        "elev": 771,
        "rumo": 359,
-       "subida": 1.2,
+       "subida": 1.3,
        "subida_p90": 2.1,
        "chegada": false,
-       "teto_msl": 1938,
-       "teto_agl": 1167,
-       "base_msl": 2852,
+       "teto_msl": 1971,
+       "teto_agl": 1200,
+       "base_msl": 2902,
        "vento_kmh": 11,
-       "vento_dir": 317,
+       "vento_dir": 325,
        "vento_card": "NW",
        "cauda": -9,
-       "traves": 5,
-       "hora_passagem": "13:47",
-       "cape_max": 385,
-       "li_min": -1.1,
-       "estab": "Estável",
+       "traves": 4,
+       "hora_passagem": "13:48",
+       "cape_max": 345,
+       "li_min": -2.0,
+       "estab": "Moderado",
        "sobredes": "Baixo",
        "chuva_prob": 0,
        "chuva_mm": 0.0,
@@ -2584,20 +2625,20 @@
        "km": 77,
        "elev": 850,
        "rumo": 359,
-       "subida": 1.2,
-       "subida_p90": 2.0,
+       "subida": 1.3,
+       "subida_p90": 2.1,
        "chegada": true,
-       "teto_msl": 1730,
-       "teto_agl": 880,
-       "base_msl": 2494,
+       "teto_msl": 1771,
+       "teto_agl": 921,
+       "base_msl": 2556,
        "vento_kmh": 12,
-       "vento_dir": 327,
+       "vento_dir": 329,
        "vento_card": "NW",
        "cauda": -10,
-       "traves": 8,
-       "hora_passagem": "16:58",
-       "cape_max": 480,
-       "li_min": -2.2,
+       "traves": 7,
+       "hora_passagem": "16:00",
+       "cape_max": 435,
+       "li_min": -2.4,
        "estab": "Moderado",
        "sobredes": "Baixo",
        "chuva_prob": 2,
@@ -2614,10 +2655,10 @@
        "hora": "11h",
        "vento": "NW 10 km/h",
        "cauda": -9,
-       "traves": 5,
+       "traves": 4,
        "vel_solo": 14,
        "ate": 1,
-       "chegada": "13:47"
+       "chegada": "13:48"
       },
       {
        "de_km": 38,
@@ -2627,10 +2668,10 @@
        "hora": "13h",
        "vento": "NW 12 km/h",
        "cauda": -10,
-       "traves": 8,
+       "traves": 7,
        "vel_solo": 12,
        "ate": 2,
-       "chegada": "16:58"
+       "chegada": "16:00"
       }
      ],
      "tendencia": {
@@ -2642,39 +2683,39 @@
        2.8,
        2.5,
        4.5,
-       6.8
+       6.8,
+       5.7
       ],
-      "estado": "oscilando entre rodadas"
+      "estado": "piorando"
      }
     },
     "2026-12-18": {
      "nota": 0.0,
      "classe": "Fraco",
      "motivos": [
-      "trecho km 0 a 38 (rumo 359°) não fecha às 11h: vento W 30 km/h, cauda -8 e través 28 km/h para cross de 23 km/h",
-      "vento na decolagem no limite (intensidade ou direção): NW 12.9 km/h, máx. 16.3, rajada 29.0 km/h",
-      "vento forte demais na camada de voo (até 43 km/h; limite 40)",
-      "vento de través de 28 km/h na rota",
-      "teto limitado em parte da rota (917 m acima do terreno)",
-      "atmosfera instável (CAPE até 1350 J/kg)",
+      "trecho km 0 a 38 (rumo 359°) não fecha às 11h: vento W 29 km/h, cauda -10 e través 27 km/h para cross de 23 km/h",
+      "vento na decolagem no limite (intensidade ou direção): W 12.8 km/h, máx. 16.6, rajada 30.4 km/h",
+      "vento forte na camada de voo (até 39 km/h)",
+      "vento de través de 27 km/h na rota",
+      "instabilidade moderada (CAPE até 1270 J/kg)",
       "risco moderado de sobredesenvolvimento",
-      "chance de chuva na janela (30%)"
+      "chance de chuva na janela (32%)"
      ],
-     "janela": "10:00 às 16:00",
-     "horas": 6,
+     "janela": "10:00 às 17:00",
+     "horas": 7,
      "decolagem": {
       "inicio": 11,
       "limite": null,
       "tempo_rota_h": null,
       "chegada": null,
-      "texto": "a rota não fecha com o vento previsto (trecho km 0 a 38 (rumo 359°) não fecha às 11h: vento W 30 km/h, cauda -8 e través 28 km/h para cross de 23 km/h)"
+      "texto": "a rota não fecha com o vento previsto (trecho km 0 a 38 (rumo 359°) não fecha às 11h: vento W 29 km/h, cauda -10 e través 27 km/h para cross de 23 km/h)"
      },
-     "teto_trajeto": "decolagem 1.605 m · km 38 1.688 m · chegada (km 77) 1.699 m",
+     "teto_trajeto": "decolagem 1.599 m · km 38 1.856 m · chegada (km 77) 1.713 m",
      "alinhamento": {
-      "dif_graus": 25,
+      "dif_graus": 26,
       "estado": "alinhado",
-      "vento_max": 43,
-      "texto": "alinhado (25° entre 950 a 800 hPa; 950 hPa (~513 m) W 13 · 925 hPa (~750 m) W 17 · 900 hPa (~990 m) W 19 · 850 hPa (~1488 m) W 25 · 800 hPa (~2008 m) W 26)"
+      "vento_max": 39,
+      "texto": "alinhado (26° entre 950 a 800 hPa; 950 hPa (~510 m) W 12 · 925 hPa (~747 m) W 17 · 900 hPa (~990 m) W 20 · 850 hPa (~1488 m) W 22 · 800 hPa (~2007 m) W 24)"
      },
      "excepcional": {
       "flag": false,
@@ -2690,44 +2731,44 @@
      "razao": 0.0,
      "direcao_voo": null,
      "cauda_media": -6,
-     "teto_min_agl": 917,
-     "base_min_msl": 2447,
+     "teto_min_agl": 1060,
+     "base_min_msl": 2469,
      "rampa": {
-      "dir": "NW",
-      "kmh": 12.9,
-      "rajada": 29.0,
+      "dir": "W",
+      "kmh": 12.8,
+      "rajada": 30.4,
       "risco": "yellow"
      },
      "perfil_13h": [
       {
        "nivel": "10 m",
-       "dir": 249,
+       "dir": 258,
        "card": "W",
        "kmh": 11
       },
       {
-       "nivel": "925 hPa (~749 m)",
-       "dir": 263,
+       "nivel": "925 hPa (~748 m)",
+       "dir": 268,
        "card": "W",
-       "kmh": 18
+       "kmh": 21
       },
       {
-       "nivel": "850 hPa (~1489 m)",
-       "dir": 274,
+       "nivel": "850 hPa (~1490 m)",
+       "dir": 279,
        "card": "W",
-       "kmh": 20
+       "kmh": 21
       },
       {
        "nivel": "800 hPa (~2009 m)",
-       "dir": 284,
+       "dir": 287,
        "card": "W",
-       "kmh": 22
+       "kmh": 24
       },
       {
-       "nivel": "700 hPa (~3125 m)",
-       "dir": 296,
-       "card": "NW",
-       "kmh": 22
+       "nivel": "700 hPa (~3127 m)",
+       "dir": 289,
+       "card": "W",
+       "kmh": 28
       }
      ],
      "pontos": [
@@ -2739,20 +2780,20 @@
        "subida": 1.2,
        "subida_p90": 2.0,
        "chegada": false,
-       "teto_msl": 1605,
-       "teto_agl": 1066,
-       "base_msl": 2467,
-       "vento_kmh": 24,
-       "vento_dir": 278,
+       "teto_msl": 1599,
+       "teto_agl": 1060,
+       "base_msl": 2558,
+       "vento_kmh": 22,
+       "vento_dir": 280,
        "vento_card": "W",
        "cauda": -4,
-       "traves": 23,
+       "traves": 22,
        "hora_passagem": null,
-       "cape_max": 1230,
-       "li_min": -3.7,
+       "cape_max": 1100,
+       "li_min": -2.8,
        "estab": "Moderado",
        "sobredes": "Moderado",
-       "chuva_prob": 24,
+       "chuva_prob": 15,
        "chuva_mm": 0.1,
        "brisa": null
       },
@@ -2764,20 +2805,20 @@
        "subida": 1.2,
        "subida_p90": 2.0,
        "chegada": false,
-       "teto_msl": 1688,
-       "teto_agl": 917,
-       "base_msl": 2471,
+       "teto_msl": 1856,
+       "teto_agl": 1085,
+       "base_msl": 2727,
        "vento_kmh": 21,
-       "vento_dir": 284,
+       "vento_dir": 285,
        "vento_card": "W",
-       "cauda": -8,
-       "traves": 28,
+       "cauda": -10,
+       "traves": 27,
        "hora_passagem": null,
-       "cape_max": 1190,
-       "li_min": -3.4,
+       "cape_max": 1180,
+       "li_min": -3.7,
        "estab": "Moderado",
        "sobredes": "Baixo",
-       "chuva_prob": 30,
+       "chuva_prob": 32,
        "chuva_mm": 0.0,
        "brisa": null
       },
@@ -2789,20 +2830,20 @@
        "subida": 1.2,
        "subida_p90": 2.0,
        "chegada": true,
-       "teto_msl": 1699,
-       "teto_agl": 849,
-       "base_msl": 2447,
+       "teto_msl": 1713,
+       "teto_agl": 863,
+       "base_msl": 2469,
        "vento_kmh": 19,
-       "vento_dir": 285,
+       "vento_dir": 284,
        "vento_card": "W",
        "cauda": -5,
-       "traves": 19,
+       "traves": 18,
        "hora_passagem": null,
-       "cape_max": 1350,
-       "li_min": -4.3,
-       "estab": "Instável",
+       "cape_max": 1270,
+       "li_min": -3.8,
+       "estab": "Moderado",
        "sobredes": "Baixo",
-       "chuva_prob": 18,
+       "chuva_prob": 30,
        "chuva_mm": 0.0,
        "brisa": null
       }
@@ -2814,9 +2855,9 @@
        "km": 38.5,
        "rumo": 359,
        "hora": "11h",
-       "vento": "W 30 km/h",
-       "cauda": -8,
-       "traves": 28,
+       "vento": "W 29 km/h",
+       "cauda": -10,
+       "traves": 27,
        "vel_solo": 0,
        "ate": 1,
        "chegada": null
@@ -2830,89 +2871,91 @@
        0.0,
        0.0,
        0.0,
+       0.0,
        0.0
       ],
       "estado": "estável"
      }
     },
     "2026-12-19": {
-     "nota": 0.3,
+     "nota": 0.0,
      "classe": "Fraco",
      "motivos": [
-      "vento pouco alinhado entre as camadas (49° em Sapiranga (FXC001)→Criúva (FXC002) 50%)",
-      "vento de través de 18 km/h na rota",
+      "sem janela térmica utilizável na decolagem",
+      "vento desalinhado entre as camadas (169° em Sapiranga (FXC001))",
       "teto baixo em parte da rota (0 m acima do terreno)",
-      "instabilidade moderada (CAPE até 620 J/kg)",
-      "chuva provável na janela (84%)"
+      "instabilidade moderada (CAPE até 920 J/kg)",
+      "risco alto de sobredesenvolvimento",
+      "chuva provável na janela (91%)"
      ],
-     "janela": "14:00 às 15:00",
-     "horas": 1,
+     "janela": "—",
+     "horas": 0,
      "decolagem": {
-      "inicio": 14,
+      "inicio": null,
       "limite": null,
-      "tempo_rota_h": 3.2,
-      "chegada": "17:12",
-      "texto": "rota de 3.2 h não cabe na janela com decolagem segura (primeira hora segura 14h, janela até 15h)"
+      "tempo_rota_h": null,
+      "chegada": null,
+      "texto": "sem horário seguro na janela"
      },
-     "teto_trajeto": "decolagem 565 m · km 38 771 m · chegada (km 77) 850 m",
+     "teto_trajeto": "decolagem 539 m · km 38 771 m · chegada (km 77) 850 m",
      "alinhamento": {
-      "dif_graus": 49,
-      "estado": "pouco desalinhado",
+      "dif_graus": 169,
+      "estado": "desalinhado",
       "vento_max": 26,
-      "texto": "pouco desalinhado (49° entre 950 a 800 hPa; 950 hPa (~527 m) S 3 · 925 hPa (~757 m) S 4 · 900 hPa (~994 m) S 7 · 850 hPa (~1486 m) SE 15 · 800 hPa (~1996 m) S 14)"
+      "texto": "desalinhado (169° entre 950 a 800 hPa; 950 hPa (~531 m) SE 9 · 925 hPa (~761 m) SE 11 · 900 hPa (~997 m) SE 12 · 850 hPa (~1483 m) NW 6 · 800 hPa (~1994 m) W 15)"
      },
      "excepcional": {
       "flag": false,
-      "potencial": 0.31,
-      "potencial_km": 24,
+      "potencial": 0.0,
+      "potencial_km": 0,
       "texto": ""
      },
-     "subida_media": 0.6,
-     "subida_p90": 1.1,
-     "vel_cross_ar": 17,
+     "subida_media": 0.5,
+     "subida_p90": 0.8,
+     "vel_cross_ar": 14,
      "rota_km": 77,
-     "dist_est_km": 24,
-     "razao": 0.31,
+     "dist_est_km": 0,
+     "razao": 0.0,
      "direcao_voo": null,
-     "cauda_media": 10,
+     "cauda_media": 0,
      "teto_min_agl": 0,
-     "base_min_msl": 883,
+     "base_min_msl": 695,
      "rampa": {
       "dir": "SE",
-      "kmh": 7.4,
-      "rajada": 17.1,
+      "kmh": 8.9,
+      "rajada": 16.2,
       "risco": "green"
      },
      "perfil_13h": [
       {
        "nivel": "10 m",
-       "dir": 141,
+       "dir": 138,
        "card": "SE",
-       "kmh": 4
+       "kmh": 5
       },
       {
-       "nivel": "925 hPa (~762 m)",
-       "dir": 129,
+       "nivel": "925 hPa (~764 m)",
+       "dir": 125,
        "card": "SE",
-       "kmh": 10
+       "kmh": 9
       },
       {
        "nivel": "850 hPa (~1485 m)",
-       "dir": 114,
-       "card": "SE",
-       "kmh": 27
+       "dir": 303,
+       "card": "NW",
+       "kmh": 10
       },
       {
-       "nivel": "800 hPa (~1997 m)",
-       "dir": 105,
-       "card": "E",
-       "kmh": 24
-      },
-      {
-       "nivel": "700 hPa (~3108 m)",
-       "dir": 269,
+       "nivel": "800 hPa (~1996 m)",
+       "dir": 280,
        "card": "W",
-       "kmh": 21
+       "kmh": 18
+      },
+      {
+       "nivel": "700 hPa (~3110 m)",
+       "dir": 281,
+       "card": "W",
+       "kmh": 31
       }
      ],
      "pontos": [
@@ -2921,24 +2964,24 @@
        "km": 0,
        "elev": 539,
        "rumo": 359,
-       "subida": 0.7,
-       "subida_p90": 1.2,
+       "subida": 0.4,
+       "subida_p90": 0.7,
        "chegada": false,
-       "teto_msl": 565,
-       "teto_agl": 26,
-       "base_msl": 883,
-       "vento_kmh": 21,
-       "vento_dir": 123,
-       "vento_card": "SE",
-       "cauda": 12,
-       "traves": -18,
+       "teto_msl": 539,
+       "teto_agl": 0,
+       "base_msl": 695,
+       "vento_kmh": 3,
+       "vento_dir": 284,
+       "vento_card": "W",
+       "cauda": -1,
+       "traves": 2,
        "hora_passagem": null,
-       "cape_max": 510,
-       "li_min": 2.1,
-       "estab": "Moderado",
+       "cape_max": 470,
+       "li_min": 1.8,
+       "estab": "Estável",
        "sobredes": "Baixo",
-       "chuva_prob": 74,
-       "chuva_mm": 4.3,
+       "chuva_prob": 82,
+       "chuva_mm": 6.9,
        "brisa": null
       },
       {
@@ -2946,24 +2989,24 @@
        "km": 38,
        "elev": 771,
        "rumo": 359,
-       "subida": 0.6,
-       "subida_p90": 1.0,
+       "subida": 0.5,
+       "subida_p90": 0.8,
        "chegada": false,
        "teto_msl": 771,
        "teto_agl": 0,
-       "base_msl": 1058,
-       "vento_kmh": 11,
-       "vento_dir": 168,
-       "vento_card": "S",
-       "cauda": 11,
-       "traves": -10,
-       "hora_passagem": "15:31",
-       "cape_max": 620,
-       "li_min": 2.0,
+       "base_msl": 1033,
+       "vento_kmh": 10,
+       "vento_dir": 268,
+       "vento_card": "W",
+       "cauda": -5,
+       "traves": 8,
+       "hora_passagem": "17:05",
+       "cape_max": 910,
+       "li_min": 0.9,
        "estab": "Moderado",
-       "sobredes": "Baixo",
-       "chuva_prob": 78,
-       "chuva_mm": 4.1,
+       "sobredes": "Alto",
+       "chuva_prob": 86,
+       "chuva_mm": 5.1,
        "brisa": null
       },
       {
@@ -2971,24 +3014,24 @@
        "km": 77,
        "elev": 850,
        "rumo": 359,
-       "subida": 0.6,
-       "subida_p90": 1.0,
+       "subida": 0.5,
+       "subida_p90": 0.8,
        "chegada": true,
        "teto_msl": 850,
        "teto_agl": 0,
-       "base_msl": 962,
-       "vento_kmh": 6,
-       "vento_dir": 224,
-       "vento_card": "SW",
-       "cauda": 6,
-       "traves": -3,
-       "hora_passagem": "17:12",
-       "cape_max": 555,
-       "li_min": 1.3,
+       "base_msl": 1000,
+       "vento_kmh": 13,
+       "vento_dir": 267,
+       "vento_card": "W",
+       "cauda": 7,
+       "traves": 1,
+       "hora_passagem": "18:55",
+       "cape_max": 920,
+       "li_min": -2.5,
        "estab": "Moderado",
-       "sobredes": "Baixo",
-       "chuva_prob": 84,
-       "chuva_mm": 6.7,
+       "sobredes": "Alto",
+       "chuva_prob": 91,
+       "chuva_mm": 7.8,
        "brisa": null
       }
      ],
@@ -2998,26 +3041,26 @@
        "ate_km": 38,
        "km": 38.5,
        "rumo": 359,
-       "hora": "14h",
-       "vento": "SE 15 km/h",
-       "cauda": 11,
-       "traves": -10,
-       "vel_solo": 25,
+       "hora": "11h",
+       "vento": "NW 10 km/h",
+       "cauda": -5,
+       "traves": 8,
+       "vel_solo": 6,
        "ate": 1,
-       "chegada": "15:31"
+       "chegada": "17:05"
       },
       {
        "de_km": 38,
        "ate_km": 77,
        "km": 38.5,
        "rumo": 359,
-       "hora": "15h",
-       "vento": "SE 7 km/h",
-       "cauda": 6,
-       "traves": -3,
-       "vel_solo": 23,
+       "hora": "17h",
+       "vento": "S 7 km/h",
+       "cauda": 7,
+       "traves": 1,
+       "vel_solo": 21,
        "ate": 2,
-       "chegada": "17:12"
+       "chegada": "18:55"
       }
      ],
      "tendencia": {
@@ -3026,89 +3069,90 @@
        0.0,
        0.0,
        0.1,
-       0.3
+       0.3,
+       0.0
       ],
       "estado": "estável"
      }
     },
     "2026-12-20": {
-     "nota": 0.2,
+     "nota": 0.1,
      "classe": "Fraco",
      "motivos": [
-      "vento desalinhado entre as camadas (98° em Sapiranga (FXC001))",
-      "teto baixo em parte da rota (326 m acima do terreno)",
-      "atmosfera instável (CAPE até 1730 J/kg)",
+      "vento desalinhado entre as camadas (104° em Sapiranga (FXC001))",
+      "teto baixo em parte da rota (182 m acima do terreno)",
+      "atmosfera instável (CAPE até 1590 J/kg)",
       "risco alto de sobredesenvolvimento",
-      "chance de chuva na janela (55%)"
+      "chuva provável na janela (64%)"
      ],
-     "janela": "13:00 às 15:00",
-     "horas": 2,
+     "janela": "11:00 às 16:00",
+     "horas": 5,
      "decolagem": {
-      "inicio": 13,
+      "inicio": 11,
       "limite": null,
-      "tempo_rota_h": 3.5,
-      "chegada": "16:33",
-      "texto": "rota de 3.5 h não cabe na janela com decolagem segura (primeira hora segura 13h, janela até 15h)"
+      "tempo_rota_h": 8.3,
+      "chegada": "19:18",
+      "texto": "rota de 8.3 h não cabe na janela com decolagem segura (primeira hora segura 11h, janela até 16h)"
      },
-     "teto_trajeto": "decolagem 916 m · km 38 1.097 m · chegada (km 77) 1.149 m",
+     "teto_trajeto": "decolagem 730 m · km 38 953 m · chegada (km 77) 983 m",
      "alinhamento": {
-      "dif_graus": 98,
+      "dif_graus": 104,
       "estado": "desalinhado",
-      "vento_max": 14,
-      "texto": "desalinhado (98° entre 950 a 800 hPa; 950 hPa (~551 m) S 8 · 925 hPa (~786 m) S 8 · 900 hPa (~1026 m) S 8 · 850 hPa (~1520 m) W 7 · 800 hPa (~2036 m) NW 12)"
+      "vento_max": 22,
+      "texto": "desalinhado (104° entre 950 a 800 hPa; 950 hPa (~557 m) S 8 · 925 hPa (~789 m) S 10 · 900 hPa (~1027 m) SW 7 · 850 hPa (~1518 m) W 11 · 800 hPa (~2034 m) W 20)"
      },
      "excepcional": {
       "flag": false,
-      "potencial": 0.56,
-      "potencial_km": 43,
+      "potencial": 0.6,
+      "potencial_km": 46,
       "texto": ""
      },
-     "subida_media": 1.1,
-     "subida_p90": 1.7,
-     "vel_cross_ar": 22,
+     "subida_media": 0.9,
+     "subida_p90": 1.6,
+     "vel_cross_ar": 21,
      "rota_km": 77,
-     "dist_est_km": 43,
-     "razao": 0.56,
+     "dist_est_km": 46,
+     "razao": 0.6,
      "direcao_voo": null,
-     "cauda_media": 2,
-     "teto_min_agl": 326,
-     "base_min_msl": 1417,
+     "cauda_media": -1,
+     "teto_min_agl": 182,
+     "base_min_msl": 1183,
      "rampa": {
       "dir": "S",
       "kmh": 8.2,
-      "rajada": 18.9,
+      "rajada": 17.2,
       "risco": "green"
      },
      "perfil_13h": [
       {
        "nivel": "10 m",
-       "dir": 177,
+       "dir": 170,
        "card": "S",
-       "kmh": 5
+       "kmh": 4
       },
       {
-       "nivel": "925 hPa (~787 m)",
-       "dir": 195,
+       "nivel": "925 hPa (~791 m)",
+       "dir": 191,
        "card": "S",
        "kmh": 8
       },
       {
-       "nivel": "850 hPa (~1521 m)",
-       "dir": 269,
+       "nivel": "850 hPa (~1520 m)",
+       "dir": 272,
        "card": "W",
-       "kmh": 7
+       "kmh": 13
       },
       {
-       "nivel": "800 hPa (~2037 m)",
-       "dir": 300,
+       "nivel": "800 hPa (~2035 m)",
+       "dir": 295,
        "card": "NW",
-       "kmh": 12
+       "kmh": 20
       },
       {
-       "nivel": "700 hPa (~3153 m)",
-       "dir": 287,
+       "nivel": "700 hPa (~3156 m)",
+       "dir": 281,
        "card": "W",
-       "kmh": 18
+       "kmh": 29
       }
      ],
      "pontos": [
@@ -3117,24 +3161,24 @@
        "km": 0,
        "elev": 539,
        "rumo": 359,
-       "subida": 1.0,
-       "subida_p90": 1.6,
+       "subida": 0.9,
+       "subida_p90": 1.5,
        "chegada": false,
-       "teto_msl": 916,
-       "teto_agl": 377,
-       "base_msl": 1417,
-       "vento_kmh": 7,
-       "vento_dir": 255,
+       "teto_msl": 730,
+       "teto_agl": 191,
+       "base_msl": 1183,
+       "vento_kmh": 11,
+       "vento_dir": 279,
        "vento_card": "W",
-       "cauda": 2,
-       "traves": 7,
+       "cauda": -2,
+       "traves": 11,
        "hora_passagem": null,
-       "cape_max": 1730,
-       "li_min": -3.4,
+       "cape_max": 1035,
+       "li_min": -4.2,
        "estab": "Instável",
-       "sobredes": "Alto",
-       "chuva_prob": 46,
-       "chuva_mm": 1.3,
+       "sobredes": "Moderado",
+       "chuva_prob": 64,
+       "chuva_mm": 2.3,
        "brisa": null
       },
       {
@@ -3142,24 +3186,24 @@
        "km": 38,
        "elev": 771,
        "rumo": 359,
-       "subida": 1.1,
-       "subida_p90": 1.8,
+       "subida": 0.9,
+       "subida_p90": 1.6,
        "chegada": false,
-       "teto_msl": 1097,
-       "teto_agl": 326,
-       "base_msl": 1571,
-       "vento_kmh": 11,
-       "vento_dir": 249,
+       "teto_msl": 953,
+       "teto_agl": 182,
+       "base_msl": 1352,
+       "vento_kmh": 12,
+       "vento_dir": 269,
        "vento_card": "W",
-       "cauda": 1,
-       "traves": 8,
-       "hora_passagem": "14:50",
-       "cape_max": 1590,
-       "li_min": -4.9,
+       "cauda": -10,
+       "traves": 13,
+       "hora_passagem": "17:54",
+       "cape_max": 1380,
+       "li_min": -6.2,
        "estab": "Instável",
        "sobredes": "Alto",
-       "chuva_prob": 48,
-       "chuva_mm": 1.3,
+       "chuva_prob": 57,
+       "chuva_mm": 3.2,
        "brisa": null
       },
       {
@@ -3167,24 +3211,24 @@
        "km": 77,
        "elev": 850,
        "rumo": 359,
-       "subida": 1.1,
-       "subida_p90": 1.8,
+       "subida": 1.0,
+       "subida_p90": 1.6,
        "chegada": true,
-       "teto_msl": 1149,
-       "teto_agl": 299,
-       "base_msl": 1609,
-       "vento_kmh": 13,
-       "vento_dir": 262,
+       "teto_msl": 983,
+       "teto_agl": 133,
+       "base_msl": 1356,
+       "vento_kmh": 16,
+       "vento_dir": 288,
        "vento_card": "W",
-       "cauda": 4,
-       "traves": 12,
-       "hora_passagem": "16:33",
+       "cauda": 8,
+       "traves": 7,
+       "hora_passagem": "19:18",
        "cape_max": 1590,
-       "li_min": -5.1,
+       "li_min": -7.1,
        "estab": "Instável",
        "sobredes": "Alto",
-       "chuva_prob": 55,
-       "chuva_mm": 0.8,
+       "chuva_prob": 57,
+       "chuva_mm": 3.1,
        "brisa": null
       }
      ],
@@ -3194,26 +3238,26 @@
        "ate_km": 38,
        "km": 38.5,
        "rumo": 359,
-       "hora": "13h",
-       "vento": "W 9 km/h",
-       "cauda": 1,
-       "traves": 8,
-       "vel_solo": 21,
+       "hora": "11h",
+       "vento": "NW 17 km/h",
+       "cauda": -10,
+       "traves": 13,
+       "vel_solo": 6,
        "ate": 1,
-       "chegada": "14:50"
+       "chegada": "17:54"
       },
       {
        "de_km": 38,
        "ate_km": 77,
        "km": 38.5,
        "rumo": 359,
-       "hora": "14h",
-       "vento": "W 12 km/h",
-       "cauda": 4,
-       "traves": 12,
-       "vel_solo": 22,
+       "hora": "17h",
+       "vento": "SW 11 km/h",
+       "cauda": 8,
+       "traves": 7,
+       "vel_solo": 27,
        "ate": 2,
-       "chegada": "16:33"
+       "chegada": "19:18"
       }
      ],
      "tendencia": {
@@ -3221,89 +3265,92 @@
        0.2,
        0.1,
        0.4,
-       0.2
+       0.2,
+       0.1
       ],
       "estado": "estável"
      }
     },
     "2026-12-21": {
-     "nota": 0.2,
+     "nota": 0.0,
      "classe": "Fraco",
      "motivos": [
-      "vento pouco alinhado entre as camadas (39° em Sapiranga (FXC001))",
-      "teto baixo em parte da rota (333 m acima do terreno)",
-      "atmosfera instável (CAPE até 2160 J/kg)",
+      "trecho km 0 a 38 (rumo 359°) não fecha às 10h: vento NW 20 km/h, cauda -13 e través 16 km/h para cross de 22 km/h",
+      "vento pouco alinhado entre as camadas (36° em Sapiranga (FXC001))",
+      "vento de través de 17 km/h na rota",
+      "teto baixo em parte da rota (465 m acima do terreno)",
+      "atmosfera instável (CAPE até 2555 J/kg)",
       "risco alto de sobredesenvolvimento",
-      "chance de chuva na janela (33%)"
+      "chance de chuva na janela (40%)"
      ],
      "janela": "10:00 às 16:00",
      "horas": 6,
      "decolagem": {
-      "inicio": 11,
+      "inicio": 10,
       "limite": null,
-      "tempo_rota_h": 12.3,
-      "chegada": "23:17",
-      "texto": "rota de 12.3 h não cabe na janela com decolagem segura (primeira hora segura 11h, janela até 16h)"
+      "tempo_rota_h": null,
+      "chegada": null,
+      "texto": "a rota não fecha com o vento previsto (trecho km 0 a 38 (rumo 359°) não fecha às 10h: vento NW 20 km/h, cauda -13 e través 16 km/h para cross de 22 km/h)"
      },
-     "teto_trajeto": "decolagem 872 m · km 38 1.145 m · chegada (km 77) 1.180 m",
+     "teto_trajeto": "decolagem 1.029 m · km 38 1.236 m · chegada (km 77) 1.132 m",
      "alinhamento": {
-      "dif_graus": 39,
+      "dif_graus": 36,
       "estado": "pouco desalinhado",
-      "vento_max": 27,
-      "texto": "pouco desalinhado (39° entre 950 a 800 hPa; 950 hPa (~541 m) W 7 · 925 hPa (~777 m) W 9 · 900 hPa (~1018 m) W 10 · 850 hPa (~1518 m) NW 14 · 800 hPa (~2040 m) NW 25)"
+      "vento_max": 26,
+      "texto": "pouco desalinhado (36° entre 950 a 800 hPa; 950 hPa (~540 m) W 9 · 925 hPa (~778 m) W 11 · 900 hPa (~1021 m) NW 13 · 850 hPa (~1520 m) NW 17 · 800 hPa (~2040 m) NW 24)"
      },
      "excepcional": {
       "flag": false,
-      "potencial": 0.41,
-      "potencial_km": 31,
+      "potencial": 0.0,
+      "potencial_km": 0,
       "texto": ""
      },
      "subida_media": 1.0,
-     "subida_p90": 1.6,
-     "vel_cross_ar": 21,
+     "subida_p90": 1.7,
+     "vel_cross_ar": 22,
      "rota_km": 77,
-     "dist_est_km": 31,
-     "razao": 0.41,
+     "dist_est_km": 38,
+     "razao": 0.0,
      "direcao_voo": null,
-     "cauda_media": -8,
-     "teto_min_agl": 333,
-     "base_min_msl": 1417,
+     "cauda_media": -11,
+     "teto_min_agl": 465,
+     "base_min_msl": 1633,
      "rampa": {
-      "dir": "SW",
-      "kmh": 8.3,
-      "rajada": 19.4,
+      "dir": "W",
+      "kmh": 7.8,
+      "rajada": 18.9,
       "risco": "green"
      },
      "perfil_13h": [
       {
        "nivel": "10 m",
-       "dir": 233,
+       "dir": 237,
        "card": "SW",
        "kmh": 7
       },
       {
-       "nivel": "925 hPa (~775 m)",
-       "dir": 262,
+       "nivel": "925 hPa (~777 m)",
+       "dir": 282,
        "card": "W",
-       "kmh": 10
+       "kmh": 13
       },
       {
-       "nivel": "850 hPa (~1518 m)",
-       "dir": 300,
+       "nivel": "850 hPa (~1520 m)",
+       "dir": 307,
        "card": "NW",
-       "kmh": 12
+       "kmh": 17
       },
       {
        "nivel": "800 hPa (~2042 m)",
-       "dir": 306,
+       "dir": 311,
        "card": "NW",
-       "kmh": 26
+       "kmh": 25
       },
       {
-       "nivel": "700 hPa (~3166 m)",
-       "dir": 295,
-       "card": "NW",
-       "kmh": 36
+       "nivel": "700 hPa (~3167 m)",
+       "dir": 289,
+       "card": "W",
+       "kmh": 34
       }
      ],
      "pontos": [
@@ -3313,22 +3360,22 @@
        "elev": 539,
        "rumo": 359,
        "subida": 1.0,
-       "subida_p90": 1.6,
+       "subida_p90": 1.7,
        "chegada": false,
-       "teto_msl": 872,
-       "teto_agl": 333,
-       "base_msl": 1417,
-       "vento_kmh": 16,
-       "vento_dir": 300,
+       "teto_msl": 1029,
+       "teto_agl": 490,
+       "base_msl": 1633,
+       "vento_kmh": 18,
+       "vento_dir": 304,
        "vento_card": "NW",
-       "cauda": -8,
-       "traves": 14,
+       "cauda": -10,
+       "traves": 15,
        "hora_passagem": null,
-       "cape_max": 2020,
-       "li_min": -6.2,
+       "cape_max": 2170,
+       "li_min": -7.3,
        "estab": "Instável",
        "sobredes": "Alto",
-       "chuva_prob": 26,
+       "chuva_prob": 35,
        "chuva_mm": 1.3,
        "brisa": null
       },
@@ -3340,21 +3387,21 @@
        "subida": 1.0,
        "subida_p90": 1.7,
        "chegada": false,
-       "teto_msl": 1145,
-       "teto_agl": 374,
-       "base_msl": 1734,
-       "vento_kmh": 17,
-       "vento_dir": 301,
+       "teto_msl": 1236,
+       "teto_agl": 465,
+       "base_msl": 1921,
+       "vento_kmh": 20,
+       "vento_dir": 303,
        "vento_card": "NW",
-       "cauda": -10,
-       "traves": 14,
-       "hora_passagem": "18:39",
-       "cape_max": 2130,
-       "li_min": -6.8,
+       "cauda": -13,
+       "traves": 16,
+       "hora_passagem": null,
+       "cape_max": 2355,
+       "li_min": -6.9,
        "estab": "Instável",
        "sobredes": "Alto",
-       "chuva_prob": 32,
-       "chuva_mm": 1.9,
+       "chuva_prob": 40,
+       "chuva_mm": 0.8,
        "brisa": null
       },
       {
@@ -3363,23 +3410,23 @@
        "elev": 850,
        "rumo": 359,
        "subida": 1.0,
-       "subida_p90": 1.6,
+       "subida_p90": 1.7,
        "chegada": true,
-       "teto_msl": 1180,
-       "teto_agl": 330,
-       "base_msl": 1691,
-       "vento_kmh": 17,
-       "vento_dir": 305,
+       "teto_msl": 1132,
+       "teto_agl": 282,
+       "base_msl": 1662,
+       "vento_kmh": 20,
+       "vento_dir": 303,
        "vento_card": "NW",
-       "cauda": -7,
-       "traves": 15,
-       "hora_passagem": "23:17",
-       "cape_max": 2160,
-       "li_min": -5.8,
+       "cauda": -11,
+       "traves": 17,
+       "hora_passagem": null,
+       "cape_max": 2555,
+       "li_min": -6.4,
        "estab": "Instável",
-       "sobredes": "Alto",
-       "chuva_prob": 33,
-       "chuva_mm": 1.4,
+       "sobredes": "Moderado",
+       "chuva_prob": 38,
+       "chuva_mm": 0.7,
        "brisa": null
       }
      ],
@@ -3389,33 +3436,21 @@
        "ate_km": 38,
        "km": 38.5,
        "rumo": 359,
-       "hora": "11h",
-       "vento": "NW 18 km/h",
-       "cauda": -10,
-       "traves": 14,
-       "vel_solo": 5,
+       "hora": "10h",
+       "vento": "NW 20 km/h",
+       "cauda": -13,
+       "traves": 16,
+       "vel_solo": 2,
        "ate": 1,
-       "chegada": "18:39"
-      },
-      {
-       "de_km": 38,
-       "ate_km": 77,
-       "km": 38.5,
-       "rumo": 359,
-       "hora": "18h",
-       "vento": "NW 16 km/h",
-       "cauda": -7,
-       "traves": 15,
-       "vel_solo": 8,
-       "ate": 2,
-       "chegada": "23:17"
+       "chegada": null
       }
      ],
      "tendencia": {
       "serie": [
        0.5,
        0.2,
-       0.2
+       0.2,
+       0.0
       ],
       "estado": "estável"
      }
@@ -3424,30 +3459,30 @@
      "nota": 0.0,
      "classe": "Fraco",
      "motivos": [
-      "trecho km 0 a 38 (rumo 359°) não fecha às 11h: vento W 30 km/h, cauda -12 e través 28 km/h para cross de 18 km/h",
-      "vento forte demais na camada de voo (até 44 km/h; limite 40)",
-      "vento pouco alinhado entre as camadas (40° em Sapiranga (FXC001))",
-      "vento de través de 28 km/h na rota",
-      "teto baixo em parte da rota (100 m acima do terreno)",
-      "atmosfera instável (CAPE até 2775 J/kg)",
+      "trecho km 0 a 38 (rumo 359°) não fecha às 12h: vento W 30 km/h, cauda -9 e través 29 km/h para cross de 18 km/h",
+      "vento forte na camada de voo (até 38 km/h)",
+      "vento pouco alinhado entre as camadas (47° em Sapiranga (FXC001))",
+      "vento de través de 32 km/h na rota",
+      "teto baixo em parte da rota (110 m acima do terreno)",
+      "atmosfera instável (CAPE até 2790 J/kg)",
       "risco alto de sobredesenvolvimento",
-      "chance de chuva na janela (36%)"
+      "chuva provável na janela (60%)"
      ],
-     "janela": "11:00 às 13:00",
-     "horas": 2,
+     "janela": "12:00 às 16:00",
+     "horas": 4,
      "decolagem": {
-      "inicio": 11,
+      "inicio": 12,
       "limite": null,
       "tempo_rota_h": null,
       "chegada": null,
-      "texto": "a rota não fecha com o vento previsto (trecho km 0 a 38 (rumo 359°) não fecha às 11h: vento W 30 km/h, cauda -12 e través 28 km/h para cross de 18 km/h)"
+      "texto": "a rota não fecha com o vento previsto (trecho km 0 a 38 (rumo 359°) não fecha às 12h: vento W 30 km/h, cauda -9 e través 29 km/h para cross de 18 km/h)"
      },
-     "teto_trajeto": "decolagem 639 m · km 38 879 m · chegada (km 77) 1.160 m",
+     "teto_trajeto": "decolagem 649 m · km 38 947 m · chegada (km 77) 1.061 m",
      "alinhamento": {
-      "dif_graus": 40,
+      "dif_graus": 47,
       "estado": "pouco desalinhado",
-      "vento_max": 44,
-      "texto": "pouco desalinhado (40° entre 950 a 800 hPa; 950 hPa (~551 m) W 12 · 925 hPa (~785 m) W 13 · 900 hPa (~1024 m) W 17 · 850 hPa (~1522 m) W 27 · 800 hPa (~2044 m) W 44)"
+      "vento_max": 38,
+      "texto": "pouco desalinhado (47° entre 950 a 800 hPa; 950 hPa (~540 m) SW 12 · 925 hPa (~774 m) SW 17 · 900 hPa (~1012 m) W 21 · 850 hPa (~1507 m) W 27 · 800 hPa (~2028 m) W 32)"
      },
      "excepcional": {
       "flag": false,
@@ -3456,19 +3491,19 @@
       "texto": ""
      },
      "subida_media": 0.7,
-     "subida_p90": 1.1,
+     "subida_p90": 1.2,
      "vel_cross_ar": 18,
      "rota_km": 77,
      "dist_est_km": 38,
      "razao": 0.0,
      "direcao_voo": null,
-     "cauda_media": -11,
-     "teto_min_agl": 100,
-     "base_min_msl": 995,
+     "cauda_media": -4,
+     "teto_min_agl": 110,
+     "base_min_msl": 1011,
      "rampa": {
-      "dir": "W",
-      "kmh": 10.8,
-      "rajada": 27.1,
+      "dir": "NW",
+      "kmh": 10.9,
+      "rajada": 26.6,
       "risco": "green"
      },
      "perfil_13h": [
@@ -3476,29 +3511,29 @@
        "nivel": "10 m",
        "dir": 281,
        "card": "W",
-       "kmh": 9
+       "kmh": 10
       },
       {
-       "nivel": "925 hPa (~784 m)",
-       "dir": 265,
+       "nivel": "925 hPa (~774 m)",
+       "dir": 248,
        "card": "W",
-       "kmh": 13
+       "kmh": 20
       },
       {
-       "nivel": "850 hPa (~1521 m)",
-       "dir": 285,
+       "nivel": "850 hPa (~1509 m)",
+       "dir": 279,
        "card": "W",
-       "kmh": 22
+       "kmh": 30
       },
       {
-       "nivel": "800 hPa (~2043 m)",
-       "dir": 286,
+       "nivel": "800 hPa (~2030 m)",
+       "dir": 287,
        "card": "W",
-       "kmh": 43
+       "kmh": 32
       },
       {
-       "nivel": "700 hPa (~3170 m)",
-       "dir": 286,
+       "nivel": "700 hPa (~3160 m)",
+       "dir": 287,
        "card": "W",
        "kmh": 48
       }
@@ -3512,21 +3547,21 @@
        "subida": 0.7,
        "subida_p90": 1.2,
        "chegada": false,
-       "teto_msl": 639,
-       "teto_agl": 100,
-       "base_msl": 995,
-       "vento_kmh": 29,
-       "vento_dir": 289,
+       "teto_msl": 649,
+       "teto_agl": 110,
+       "base_msl": 1011,
+       "vento_kmh": 26,
+       "vento_dir": 273,
        "vento_card": "W",
-       "cauda": -10,
-       "traves": 28,
+       "cauda": -2,
+       "traves": 26,
        "hora_passagem": null,
-       "cape_max": 2520,
-       "li_min": -7.9,
+       "cape_max": 2715,
+       "li_min": -9.3,
        "estab": "Instável",
        "sobredes": "Alto",
-       "chuva_prob": 36,
-       "chuva_mm": 6.8,
+       "chuva_prob": 51,
+       "chuva_mm": 10.1,
        "brisa": null
       },
       {
@@ -3534,24 +3569,24 @@
        "km": 38,
        "elev": 771,
        "rumo": 359,
-       "subida": 0.6,
-       "subida_p90": 1.0,
+       "subida": 0.8,
+       "subida_p90": 1.3,
        "chegada": false,
-       "teto_msl": 879,
-       "teto_agl": 108,
-       "base_msl": 1318,
-       "vento_kmh": 27,
-       "vento_dir": 291,
+       "teto_msl": 947,
+       "teto_agl": 176,
+       "base_msl": 1343,
+       "vento_kmh": 22,
+       "vento_dir": 269,
        "vento_card": "W",
-       "cauda": -12,
-       "traves": 28,
+       "cauda": -9,
+       "traves": 29,
        "hora_passagem": null,
-       "cape_max": 2775,
-       "li_min": -8.7,
+       "cape_max": 2790,
+       "li_min": -9.8,
        "estab": "Instável",
        "sobredes": "Alto",
-       "chuva_prob": 34,
-       "chuva_mm": 6.6,
+       "chuva_prob": 54,
+       "chuva_mm": 9.9,
        "brisa": null
       },
       {
@@ -3562,21 +3597,21 @@
        "subida": 0.7,
        "subida_p90": 1.2,
        "chegada": true,
-       "teto_msl": 1160,
-       "teto_agl": 310,
-       "base_msl": 1672,
-       "vento_kmh": 30,
-       "vento_dir": 292,
+       "teto_msl": 1061,
+       "teto_agl": 211,
+       "base_msl": 1475,
+       "vento_kmh": 32,
+       "vento_dir": 269,
        "vento_card": "W",
-       "cauda": -12,
-       "traves": 28,
+       "cauda": 0,
+       "traves": 32,
        "hora_passagem": null,
-       "cape_max": 2670,
-       "li_min": -8.1,
+       "cape_max": 2425,
+       "li_min": -7.7,
        "estab": "Instável",
        "sobredes": "Alto",
-       "chuva_prob": 36,
-       "chuva_mm": 3.6,
+       "chuva_prob": 60,
+       "chuva_mm": 3.7,
        "brisa": null
       }
      ],
@@ -3586,10 +3621,10 @@
        "ate_km": 38,
        "km": 38.5,
        "rumo": 359,
-       "hora": "11h",
+       "hora": "12h",
        "vento": "W 30 km/h",
-       "cauda": -12,
-       "traves": 28,
+       "cauda": -9,
+       "traves": 29,
        "vel_solo": 0,
        "ate": 1,
        "chegada": null
@@ -3597,9 +3632,10 @@
      ],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     }
    }
@@ -3607,13 +3643,14 @@
   "JAGUARI_LIVRE": {
    "nome": "Distância livre, decolagem Jaguari",
    "obs": "",
+   "gerado": "2026-12-16T15:26",
    "dias": {
     "2026-12-16": {
-     "nota": 6.3,
+     "nota": 6.2,
      "classe": "Possível",
      "motivos": [
-      "vento pouco alinhado entre as camadas (51° em Rampa de Jaguari)",
-      "teto limitado em parte da rota (780 m acima do terreno)"
+      "vento pouco alinhado entre as camadas (33° em Rampa de Jaguari)",
+      "teto limitado em parte da rota (880 m acima do terreno)"
      ],
      "janela": "10:00 às 17:00",
      "horas": 7,
@@ -3624,65 +3661,65 @@
       "chegada": null,
       "texto": "decolar a partir das 12h (quanto mais cedo, mais distância); vento seguro na rampa até 17h"
      },
-     "teto_trajeto": "decolagem 1.189 m",
+     "teto_trajeto": "decolagem 1.289 m",
      "alinhamento": {
-      "dif_graus": 51,
+      "dif_graus": 33,
       "estado": "pouco desalinhado",
-      "vento_max": 20,
-      "texto": "pouco desalinhado (51° entre 975 a 800 hPa; 975 hPa (~329 m) SW 8 · 950 hPa (~554 m) SW 7 · 925 hPa (~785 m) SW 8 · 900 hPa (~1020 m) W 8 · 850 hPa (~1507 m) W 8 · 800 hPa (~2017 m) SW 9)"
+      "vento_max": 16,
+      "texto": "pouco desalinhado (33° entre 975 a 800 hPa; 975 hPa (~328 m) SW 8 · 950 hPa (~554 m) SW 7 · 925 hPa (~785 m) W 7 · 900 hPa (~1021 m) W 7 · 850 hPa (~1509 m) W 9 · 800 hPa (~2019 m) SW 7)"
      },
      "excepcional": {
       "flag": false,
-      "potencial": 1.09,
-      "potencial_km": 219,
+      "potencial": 1.08,
+      "potencial_km": 215,
       "texto": ""
      },
      "subida_media": 1.2,
      "subida_p90": 2.0,
      "vel_cross_ar": 23,
      "rota_km": null,
-     "dist_est_km": 219,
-     "razao": 1.09,
-     "direcao_voo": "NE",
+     "dist_est_km": 215,
+     "razao": 1.08,
+     "direcao_voo": "E",
      "cauda_media": null,
-     "teto_min_agl": 780,
-     "base_min_msl": 2003,
+     "teto_min_agl": 880,
+     "base_min_msl": 2096,
      "rampa": {
       "dir": "SW",
-      "kmh": 7.6,
-      "rajada": 14.0,
+      "kmh": 7.8,
+      "rajada": 14.6,
       "risco": "green"
      },
      "perfil_13h": [
       {
        "nivel": "10 m",
-       "dir": 225,
+       "dir": 226,
        "card": "SW",
        "kmh": 7
       },
       {
-       "nivel": "925 hPa (~787 m)",
-       "dir": 255,
+       "nivel": "925 hPa (~788 m)",
+       "dir": 253,
        "card": "W",
        "kmh": 8
       },
       {
-       "nivel": "850 hPa (~1509 m)",
-       "dir": 266,
+       "nivel": "850 hPa (~1511 m)",
+       "dir": 263,
        "card": "W",
        "kmh": 9
       },
       {
-       "nivel": "800 hPa (~2018 m)",
-       "dir": 244,
-       "card": "SW",
+       "nivel": "800 hPa (~2020 m)",
+       "dir": 253,
+       "card": "W",
        "kmh": 8
       },
       {
-       "nivel": "700 hPa (~3130 m)",
-       "dir": 223,
+       "nivel": "700 hPa (~3132 m)",
+       "dir": 217,
        "card": "SW",
-       "kmh": 25
+       "kmh": 23
       }
      ],
      "pontos": [
@@ -3694,17 +3731,17 @@
        "subida": 1.2,
        "subida_p90": 2.0,
        "chegada": false,
-       "teto_msl": 1189,
-       "teto_agl": 780,
-       "base_msl": 2003,
+       "teto_msl": 1289,
+       "teto_agl": 880,
+       "base_msl": 2096,
        "vento_kmh": 8,
-       "vento_dir": 247,
-       "vento_card": "SW",
+       "vento_dir": 251,
+       "vento_card": "W",
        "cauda": null,
        "traves": null,
        "hora_passagem": null,
-       "cape_max": 50,
-       "li_min": 0.9,
+       "cape_max": 65,
+       "li_min": 0.5,
        "estab": "Estável",
        "sobredes": "Baixo",
        "chuva_prob": 0,
@@ -3723,7 +3760,8 @@
        7.2,
        6.2,
        6.9,
-       6.3
+       6.3,
+       6.2
       ],
       "estado": "confirmando"
      }
@@ -3732,10 +3770,9 @@
      "nota": 0.0,
      "classe": "Fraco",
      "motivos": [
-      "vento fora do quadrante da decolagem: N 9.3 km/h, máx. 10.2, rajada 14.7 km/h",
-      "vento pouco alinhado entre as camadas (50° em Rampa de Jaguari)",
-      "teto limitado em parte da rota (823 m acima do terreno)",
-      "instabilidade moderada (CAPE até 360 J/kg)"
+      "vento fora do quadrante da decolagem: N 10.4 km/h, máx. 11.4, rajada 16.6 km/h",
+      "teto limitado em parte da rota (859 m acima do terreno)",
+      "instabilidade moderada (CAPE até 450 J/kg)"
      ],
      "janela": "10:00 às 17:00",
      "horas": 7,
@@ -3746,65 +3783,65 @@
       "chegada": null,
       "texto": "sem horário seguro na janela"
      },
-     "teto_trajeto": "decolagem 1.232 m",
+     "teto_trajeto": "decolagem 1.268 m",
      "alinhamento": {
-      "dif_graus": 50,
-      "estado": "pouco desalinhado",
-      "vento_max": 18,
-      "texto": "pouco desalinhado (50° entre 975 a 800 hPa; 975 hPa (~301 m) N 9 · 950 hPa (~527 m) N 11 · 925 hPa (~760 m) N 12 · 900 hPa (~998 m) N 12 · 850 hPa (~1491 m) N 12 · 800 hPa (~2006 m) NW 12)"
+      "dif_graus": 25,
+      "estado": "alinhado",
+      "vento_max": 17,
+      "texto": "alinhado (25° entre 975 a 800 hPa; 975 hPa (~302 m) N 11 · 950 hPa (~526 m) N 11 · 925 hPa (~760 m) N 11 · 900 hPa (~999 m) N 12 · 850 hPa (~1493 m) N 14 · 800 hPa (~2009 m) N 11)"
      },
      "excepcional": {
       "flag": false,
-      "potencial": 1.21,
-      "potencial_km": 242,
+      "potencial": 1.23,
+      "potencial_km": 246,
       "texto": ""
      },
      "subida_media": 1.2,
      "subida_p90": 2.0,
      "vel_cross_ar": 23,
      "rota_km": null,
-     "dist_est_km": 242,
-     "razao": 1.21,
+     "dist_est_km": 246,
+     "razao": 1.23,
      "direcao_voo": "S",
      "cauda_media": null,
-     "teto_min_agl": 823,
-     "base_min_msl": 2115,
+     "teto_min_agl": 859,
+     "base_min_msl": 2234,
      "rampa": {
       "dir": "N",
-      "kmh": 9.3,
-      "rajada": 14.7,
+      "kmh": 10.4,
+      "rajada": 16.6,
       "risco": "red"
      },
      "perfil_13h": [
       {
        "nivel": "10 m",
-       "dir": 12,
+       "dir": 7,
        "card": "N",
        "kmh": 7
       },
       {
-       "nivel": "925 hPa (~760 m)",
-       "dir": 12,
+       "nivel": "925 hPa (~761 m)",
+       "dir": 7,
        "card": "N",
        "kmh": 10
       },
       {
-       "nivel": "850 hPa (~1492 m)",
-       "dir": 0,
+       "nivel": "850 hPa (~1495 m)",
+       "dir": 360,
        "card": "N",
-       "kmh": 11
+       "kmh": 15
       },
       {
-       "nivel": "800 hPa (~2007 m)",
-       "dir": 325,
-       "card": "NW",
+       "nivel": "800 hPa (~2010 m)",
+       "dir": 349,
+       "card": "N",
        "kmh": 13
       },
       {
-       "nivel": "700 hPa (~3120 m)",
-       "dir": 288,
-       "card": "W",
-       "kmh": 10
+       "nivel": "700 hPa (~3122 m)",
+       "dir": 303,
+       "card": "NW",
+       "kmh": 7
       }
      ],
      "pontos": [
@@ -3816,17 +3853,17 @@
        "subida": 1.2,
        "subida_p90": 2.0,
        "chegada": false,
-       "teto_msl": 1232,
-       "teto_agl": 823,
-       "base_msl": 2115,
+       "teto_msl": 1268,
+       "teto_agl": 859,
+       "base_msl": 2234,
        "vento_kmh": 12,
-       "vento_dir": 352,
+       "vento_dir": 359,
        "vento_card": "N",
        "cauda": null,
        "traves": null,
        "hora_passagem": null,
-       "cape_max": 360,
-       "li_min": -3.9,
+       "cape_max": 450,
+       "li_min": -3.0,
        "estab": "Moderado",
        "sobredes": "Baixo",
        "chuva_prob": 0,
@@ -3844,20 +3881,21 @@
        4.4,
        2.2,
        0.0,
+       0.0,
        0.0
       ],
       "estado": "estável"
      }
     },
     "2026-12-18": {
-     "nota": 0.4,
+     "nota": 0.0,
      "classe": "Fraco",
      "motivos": [
-      "vento na decolagem no limite (intensidade ou direção): N 13.2 km/h, máx. 17.4, rajada 24.3 km/h",
-      "vento pouco alinhado entre as camadas (31° em Rampa de Jaguari)",
-      "teto baixo em parte da rota (412 m acima do terreno)",
-      "atmosfera instável (CAPE até 2010 J/kg)",
-      "risco alto de sobredesenvolvimento"
+      "vento fora do quadrante da decolagem: N 13.1 km/h, máx. 21.1, rajada 26.5 km/h",
+      "teto baixo em parte da rota (516 m acima do terreno)",
+      "atmosfera instável (CAPE até 1495 J/kg)",
+      "risco alto de sobredesenvolvimento",
+      "chance de chuva na janela (40%)"
      ],
      "janela": "10:00 às 14:00",
      "horas": 4,
@@ -3868,65 +3906,65 @@
       "chegada": null,
       "texto": "sem horário seguro na janela"
      },
-     "teto_trajeto": "decolagem 821 m",
+     "teto_trajeto": "decolagem 925 m",
      "alinhamento": {
-      "dif_graus": 31,
-      "estado": "pouco desalinhado",
+      "dif_graus": 21,
+      "estado": "alinhado",
       "vento_max": 28,
-      "texto": "pouco desalinhado (31° entre 975 a 800 hPa; 975 hPa (~283 m) NW 11 · 950 hPa (~511 m) NW 10 · 925 hPa (~746 m) NW 11 · 900 hPa (~986 m) NW 14 · 850 hPa (~1482 m) NW 16 · 800 hPa (~2002 m) NW 25)"
+      "texto": "alinhado (21° entre 975 a 800 hPa; 975 hPa (~287 m) NW 13 · 950 hPa (~514 m) NW 12 · 925 hPa (~748 m) NW 13 · 900 hPa (~989 m) NW 13 · 850 hPa (~1486 m) NW 17 · 800 hPa (~2005 m) NW 23)"
      },
      "excepcional": {
       "flag": false,
       "potencial": 0.79,
-      "potencial_km": 158,
+      "potencial_km": 159,
       "texto": ""
      },
-     "subida_media": 1.0,
-     "subida_p90": 1.6,
-     "vel_cross_ar": 21,
+     "subida_media": 1.1,
+     "subida_p90": 1.8,
+     "vel_cross_ar": 22,
      "rota_km": null,
-     "dist_est_km": 158,
+     "dist_est_km": 159,
      "razao": 0.79,
      "direcao_voo": "SE",
      "cauda_media": null,
-     "teto_min_agl": 412,
-     "base_min_msl": 1525,
+     "teto_min_agl": 516,
+     "base_min_msl": 1600,
      "rampa": {
       "dir": "N",
-      "kmh": 13.2,
-      "rajada": 24.3,
-      "risco": "yellow"
+      "kmh": 13.1,
+      "rajada": 26.5,
+      "risco": "red"
      },
      "perfil_13h": [
       {
        "nivel": "10 m",
-       "dir": 295,
+       "dir": 297,
        "card": "NW",
+       "kmh": 10
+      },
+      {
+       "nivel": "925 hPa (~745 m)",
+       "dir": 289,
+       "card": "W",
        "kmh": 9
       },
       {
-       "nivel": "925 hPa (~742 m)",
-       "dir": 299,
-       "card": "NW",
-       "kmh": 6
-      },
-      {
-       "nivel": "850 hPa (~1479 m)",
-       "dir": 318,
-       "card": "NW",
+       "nivel": "850 hPa (~1483 m)",
+       "dir": 288,
+       "card": "W",
        "kmh": 11
       },
       {
-       "nivel": "800 hPa (~1998 m)",
-       "dir": 321,
+       "nivel": "800 hPa (~2002 m)",
+       "dir": 294,
        "card": "NW",
-       "kmh": 20
+       "kmh": 18
       },
       {
-       "nivel": "700 hPa (~3118 m)",
+       "nivel": "700 hPa (~3122 m)",
        "dir": 318,
        "card": "NW",
-       "kmh": 26
+       "kmh": 24
       }
      ],
      "pontos": [
@@ -3935,24 +3973,24 @@
        "km": 0,
        "elev": 409,
        "rumo": null,
-       "subida": 1.0,
-       "subida_p90": 1.6,
+       "subida": 1.1,
+       "subida_p90": 1.8,
        "chegada": false,
-       "teto_msl": 821,
-       "teto_agl": 412,
-       "base_msl": 1525,
+       "teto_msl": 925,
+       "teto_agl": 516,
+       "base_msl": 1600,
        "vento_kmh": 18,
-       "vento_dir": 313,
+       "vento_dir": 302,
        "vento_card": "NW",
        "cauda": null,
        "traves": null,
        "hora_passagem": null,
-       "cape_max": 2010,
-       "li_min": -7.2,
+       "cape_max": 1495,
+       "li_min": -5.8,
        "estab": "Instável",
        "sobredes": "Alto",
-       "chuva_prob": 28,
-       "chuva_mm": 1.4,
+       "chuva_prob": 40,
+       "chuva_mm": 2.4,
        "brisa": null
       }
      ],
@@ -3965,207 +4003,90 @@
        0.0,
        0.7,
        0.7,
-       0.4
+       0.4,
+       0.0
       ],
       "estado": "estável"
      }
     },
     "2026-12-19": {
-     "nota": 0.4,
+     "nota": 0.2,
      "classe": "Fraco",
      "motivos": [
-      "vento na decolagem no limite (intensidade ou direção): E 18.6 km/h, máx. 24.1, rajada 31.7 km/h",
-      "teto baixo em parte da rota (264 m acima do terreno)",
-      "instabilidade moderada (CAPE até 1385 J/kg)",
+      "vento na decolagem no limite (intensidade ou direção): E 18.3 km/h, máx. 23.4, rajada 29.2 km/h",
+      "teto baixo em parte da rota (121 m acima do terreno)",
+      "instabilidade moderada (CAPE até 1365 J/kg)",
       "risco alto de sobredesenvolvimento",
-      "chance de chuva na janela (46%)"
+      "chance de chuva na janela (32%)"
      ],
-     "janela": "13:00 às 16:00",
-     "horas": 3,
+     "janela": "13:00 às 14:00",
+     "horas": 1,
      "decolagem": {
       "inicio": 13,
-      "limite": 15,
+      "limite": 13,
       "tempo_rota_h": null,
       "chegada": null,
-      "texto": "decolar a partir das 13h (quanto mais cedo, mais distância); vento seguro na rampa até 16h"
+      "texto": "decolar a partir das 13h (quanto mais cedo, mais distância); vento seguro na rampa até 14h"
      },
-     "teto_trajeto": "decolagem 673 m",
+     "teto_trajeto": "decolagem 530 m",
      "alinhamento": {
-      "dif_graus": 17,
+      "dif_graus": 9,
       "estado": "alinhado",
-      "vento_max": 29,
-      "texto": "alinhado (17° entre 975 a 800 hPa; 975 hPa (~303 m) SE 19 · 950 hPa (~521 m) E 19 · 925 hPa (~753 m) E 20 · 900 hPa (~991 m) E 21 · 850 hPa (~1483 m) E 22 · 800 hPa (~1999 m) E 21)"
+      "vento_max": 24,
+      "texto": "alinhado (9° entre 975 a 800 hPa; 975 hPa (~303 m) E 22 · 950 hPa (~526 m) E 18 · 925 hPa (~758 m) E 18 · 900 hPa (~995 m) E 20 · 850 hPa (~1485 m) E 23 · 800 hPa (~2000 m) E 24)"
      },
      "excepcional": {
       "flag": false,
-      "potencial": 0.63,
-      "potencial_km": 126,
-      "texto": ""
-     },
-     "subida_media": 0.9,
-     "subida_p90": 1.5,
-     "vel_cross_ar": 20,
-     "rota_km": null,
-     "dist_est_km": 126,
-     "razao": 0.63,
-     "direcao_voo": "W",
-     "cauda_media": null,
-     "teto_min_agl": 264,
-     "base_min_msl": 1115,
-     "rampa": {
-      "dir": "E",
-      "kmh": 18.6,
-      "rajada": 31.7,
-      "risco": "yellow"
-     },
-     "perfil_13h": [
-      {
-       "nivel": "10 m",
-       "dir": 116,
-       "card": "SE",
-       "kmh": 12
-      },
-      {
-       "nivel": "925 hPa (~758 m)",
-       "dir": 102,
-       "card": "E",
-       "kmh": 20
-      },
-      {
-       "nivel": "850 hPa (~1488 m)",
-       "dir": 96,
-       "card": "E",
-       "kmh": 29
-      },
-      {
-       "nivel": "800 hPa (~2002 m)",
-       "dir": 101,
-       "card": "E",
-       "kmh": 26
-      },
-      {
-       "nivel": "700 hPa (~3115 m)",
-       "dir": 132,
-       "card": "SE",
-       "kmh": 8
-      }
-     ],
-     "pontos": [
-      {
-       "nome": "Rampa de Jaguari",
-       "km": 0,
-       "elev": 409,
-       "rumo": null,
-       "subida": 0.9,
-       "subida_p90": 1.5,
-       "chegada": false,
-       "teto_msl": 673,
-       "teto_agl": 264,
-       "base_msl": 1115,
-       "vento_kmh": 21,
-       "vento_dir": 99,
-       "vento_card": "E",
-       "cauda": null,
-       "traves": null,
-       "hora_passagem": null,
-       "cape_max": 1385,
-       "li_min": -1.1,
-       "estab": "Moderado",
-       "sobredes": "Alto",
-       "chuva_prob": 46,
-       "chuva_mm": 0.5,
-       "brisa": null
-      }
-     ],
-     "trechos": [],
-     "tendencia": {
-      "serie": [
-       0.0,
-       0.0,
-       0.1,
-       0.0,
-       0.4
-      ],
-      "estado": "estável"
-     }
-    },
-    "2026-12-20": {
-     "nota": 0.5,
-     "classe": "Fraco",
-     "motivos": [
-      "vento desalinhado entre as camadas (157° em Rampa de Jaguari)",
-      "teto baixo em parte da rota (319 m acima do terreno)",
-      "atmosfera instável (CAPE até 1610 J/kg)",
-      "risco moderado de sobredesenvolvimento"
-     ],
-     "janela": "13:00 às 17:00",
-     "horas": 4,
-     "decolagem": {
-      "inicio": 13,
-      "limite": 16,
-      "tempo_rota_h": null,
-      "chegada": null,
-      "texto": "decolar a partir das 13h (quanto mais cedo, mais distância); vento seguro na rampa até 17h"
-     },
-     "teto_trajeto": "decolagem 728 m",
-     "alinhamento": {
-      "dif_graus": 157,
-      "estado": "desalinhado",
-      "vento_max": 16,
-      "texto": "desalinhado (157° entre 975 a 800 hPa; 975 hPa (~316 m) SE 9 · 950 hPa (~545 m) E 7 · 925 hPa (~780 m) E 7 · 900 hPa (~1020 m) E 8 · 850 hPa (~1514 m) NW 13 · 800 hPa (~2033 m) NW 15)"
-     },
-     "excepcional": {
-      "flag": false,
-      "potencial": 0.61,
-      "potencial_km": 122,
+      "potencial": 0.22,
+      "potencial_km": 44,
       "texto": ""
      },
      "subida_media": 1.0,
      "subida_p90": 1.7,
      "vel_cross_ar": 22,
      "rota_km": null,
-     "dist_est_km": 122,
-     "razao": 0.61,
-     "direcao_voo": "S",
+     "dist_est_km": 44,
+     "razao": 0.22,
+     "direcao_voo": "W",
      "cauda_media": null,
-     "teto_min_agl": 319,
-     "base_min_msl": 1318,
+     "teto_min_agl": 121,
+     "base_min_msl": 896,
      "rampa": {
-      "dir": "SE",
-      "kmh": 10.1,
-      "rajada": 16.7,
-      "risco": "green"
+      "dir": "E",
+      "kmh": 18.3,
+      "rajada": 29.2,
+      "risco": "yellow"
      },
      "perfil_13h": [
       {
        "nivel": "10 m",
-       "dir": 83,
+       "dir": 101,
        "card": "E",
-       "kmh": 4
+       "kmh": 10
       },
       {
-       "nivel": "925 hPa (~786 m)",
-       "dir": 80,
+       "nivel": "925 hPa (~758 m)",
+       "dir": 96,
        "card": "E",
-       "kmh": 7
+       "kmh": 18
       },
       {
-       "nivel": "850 hPa (~1518 m)",
-       "dir": 336,
-       "card": "NW",
-       "kmh": 14
+       "nivel": "850 hPa (~1485 m)",
+       "dir": 89,
+       "card": "E",
+       "kmh": 23
       },
       {
-       "nivel": "800 hPa (~2035 m)",
-       "dir": 334,
-       "card": "NW",
-       "kmh": 14
+       "nivel": "800 hPa (~2000 m)",
+       "dir": 91,
+       "card": "E",
+       "kmh": 24
       },
       {
-       "nivel": "700 hPa (~3157 m)",
-       "dir": 267,
-       "card": "W",
-       "kmh": 30
+       "nivel": "700 hPa (~3117 m)",
+       "dir": 99,
+       "card": "E",
+       "kmh": 9
       }
      ],
      "pontos": [
@@ -4177,20 +4098,139 @@
        "subida": 1.0,
        "subida_p90": 1.7,
        "chegada": false,
-       "teto_msl": 728,
-       "teto_agl": 319,
-       "base_msl": 1318,
-       "vento_kmh": 9,
+       "teto_msl": 530,
+       "teto_agl": 121,
+       "base_msl": 896,
+       "vento_kmh": 22,
+       "vento_dir": 91,
+       "vento_card": "E",
+       "cauda": null,
+       "traves": null,
+       "hora_passagem": null,
+       "cape_max": 1365,
+       "li_min": -2.5,
+       "estab": "Moderado",
+       "sobredes": "Alto",
+       "chuva_prob": 32,
+       "chuva_mm": 3.7,
+       "brisa": null
+      }
+     ],
+     "trechos": [],
+     "tendencia": {
+      "serie": [
+       0.0,
+       0.0,
+       0.1,
+       0.0,
+       0.4,
+       0.2
+      ],
+      "estado": "estável"
+     }
+    },
+    "2026-12-20": {
+     "nota": 0.7,
+     "classe": "Fraco",
+     "motivos": [
+      "vento desalinhado entre as camadas (169° em Rampa de Jaguari)",
+      "teto baixo em parte da rota (328 m acima do terreno)",
+      "atmosfera instável (CAPE até 1945 J/kg)",
+      "chance de chuva na janela (40%)"
+     ],
+     "janela": "11:00 às 17:00",
+     "horas": 6,
+     "decolagem": {
+      "inicio": 11,
+      "limite": 16,
+      "tempo_rota_h": null,
+      "chegada": null,
+      "texto": "decolar a partir das 11h (quanto mais cedo, mais distância); vento seguro na rampa até 17h"
+     },
+     "teto_trajeto": "decolagem 737 m",
+     "alinhamento": {
+      "dif_graus": 169,
+      "estado": "desalinhado",
+      "vento_max": 16,
+      "texto": "desalinhado (169° entre 975 a 800 hPa; 975 hPa (~315 m) S 8 · 950 hPa (~550 m) E 9 · 925 hPa (~784 m) E 9 · 900 hPa (~1022 m) N 10 · 850 hPa (~1517 m) NW 12 · 800 hPa (~2035 m) NW 14)"
+     },
+     "excepcional": {
+      "flag": false,
+      "potencial": 0.98,
+      "potencial_km": 195,
+      "texto": ""
+     },
+     "subida_media": 1.0,
+     "subida_p90": 1.7,
+     "vel_cross_ar": 22,
+     "rota_km": null,
+     "dist_est_km": 195,
+     "razao": 0.98,
+     "direcao_voo": "S",
+     "cauda_media": null,
+     "teto_min_agl": 328,
+     "base_min_msl": 1237,
+     "rampa": {
+      "dir": "SE",
+      "kmh": 8.2,
+      "rajada": 15.3,
+      "risco": "green"
+     },
+     "perfil_13h": [
+      {
+       "nivel": "10 m",
+       "dir": 151,
+       "card": "SE",
+       "kmh": 7
+      },
+      {
+       "nivel": "925 hPa (~788 m)",
+       "dir": 67,
+       "card": "NE",
+       "kmh": 10
+      },
+      {
+       "nivel": "850 hPa (~1520 m)",
+       "dir": 331,
+       "card": "NW",
+       "kmh": 11
+      },
+      {
+       "nivel": "800 hPa (~2038 m)",
+       "dir": 330,
+       "card": "NW",
+       "kmh": 14
+      },
+      {
+       "nivel": "700 hPa (~3160 m)",
+       "dir": 268,
+       "card": "W",
+       "kmh": 29
+      }
+     ],
+     "pontos": [
+      {
+       "nome": "Rampa de Jaguari",
+       "km": 0,
+       "elev": 409,
+       "rumo": null,
+       "subida": 1.0,
+       "subida_p90": 1.7,
+       "chegada": false,
+       "teto_msl": 737,
+       "teto_agl": 328,
+       "base_msl": 1237,
+       "vento_kmh": 11,
        "vento_dir": 344,
        "vento_card": "N",
        "cauda": null,
        "traves": null,
        "hora_passagem": null,
-       "cape_max": 1610,
-       "li_min": -3.5,
+       "cape_max": 1945,
+       "li_min": -4.4,
        "estab": "Instável",
-       "sobredes": "Moderado",
-       "chuva_prob": 28,
+       "sobredes": "Baixo",
+       "chuva_prob": 40,
        "chuva_mm": 0.6,
        "brisa": null
       }
@@ -4201,24 +4241,25 @@
        0.3,
        1.4,
        1.3,
-       0.5
+       0.5,
+       0.7
       ],
-      "estado": "piorando"
+      "estado": "estável"
      }
     },
     "2026-12-21": {
      "nota": 0.0,
      "classe": "Fraco",
      "motivos": [
-      "vento fora do quadrante da decolagem: NW 12.5 km/h, máx. 14.6, rajada 23.8 km/h",
+      "vento fora do quadrante da decolagem: NW 11.2 km/h, máx. 14.1, rajada 21.8 km/h",
       "vento forte na camada de voo (até 36 km/h)",
-      "teto baixo em parte da rota (285 m acima do terreno)",
-      "atmosfera instável (CAPE até 3420 J/kg)",
-      "risco alto de sobredesenvolvimento",
-      "chance de chuva na janela (32%)"
+      "teto baixo em parte da rota (434 m acima do terreno)",
+      "atmosfera instável (CAPE até 3065 J/kg)",
+      "risco moderado de sobredesenvolvimento",
+      "chance de chuva na janela (36%)"
      ],
-     "janela": "10:00 às 16:00",
-     "horas": 6,
+     "janela": "11:00 às 16:00",
+     "horas": 5,
      "decolagem": {
       "inicio": null,
       "limite": null,
@@ -4226,65 +4267,65 @@
       "chegada": null,
       "texto": "sem horário seguro na janela"
      },
-     "teto_trajeto": "decolagem 694 m",
+     "teto_trajeto": "decolagem 843 m",
      "alinhamento": {
-      "dif_graus": 27,
+      "dif_graus": 25,
       "estado": "alinhado",
       "vento_max": 36,
-      "texto": "alinhado (27° entre 975 a 800 hPa; 975 hPa (~306 m) NW 13 · 950 hPa (~532 m) NW 17 · 925 hPa (~769 m) NW 18 · 900 hPa (~1010 m) NW 19 · 850 hPa (~1508 m) NW 24 · 800 hPa (~2031 m) NW 32)"
+      "texto": "alinhado (25° entre 975 a 800 hPa; 975 hPa (~303 m) NW 13 · 950 hPa (~532 m) NW 18 · 925 hPa (~768 m) NW 19 · 900 hPa (~1011 m) NW 21 · 850 hPa (~1509 m) NW 29 · 800 hPa (~2032 m) NW 32)"
      },
      "excepcional": {
       "flag": false,
-      "potencial": 1.37,
-      "potencial_km": 273,
+      "potencial": 1.21,
+      "potencial_km": 242,
       "texto": ""
      },
-     "subida_media": 0.9,
-     "subida_p90": 1.6,
-     "vel_cross_ar": 21,
+     "subida_media": 1.0,
+     "subida_p90": 1.7,
+     "vel_cross_ar": 22,
      "rota_km": null,
-     "dist_est_km": 273,
-     "razao": 1.37,
+     "dist_est_km": 242,
+     "razao": 1.21,
      "direcao_voo": "SE",
      "cauda_media": null,
-     "teto_min_agl": 285,
-     "base_min_msl": 1275,
+     "teto_min_agl": 434,
+     "base_min_msl": 1465,
      "rampa": {
       "dir": "NW",
-      "kmh": 12.5,
-      "rajada": 23.8,
+      "kmh": 11.2,
+      "rajada": 21.8,
       "risco": "red"
      },
      "perfil_13h": [
       {
        "nivel": "10 m",
-       "dir": 326,
+       "dir": 323,
        "card": "NW",
-       "kmh": 11
+       "kmh": 10
       },
       {
-       "nivel": "925 hPa (~767 m)",
-       "dir": 326,
+       "nivel": "925 hPa (~768 m)",
+       "dir": 323,
        "card": "NW",
-       "kmh": 17
+       "kmh": 20
       },
       {
-       "nivel": "850 hPa (~1507 m)",
-       "dir": 319,
+       "nivel": "850 hPa (~1509 m)",
+       "dir": 303,
        "card": "NW",
-       "kmh": 24
+       "kmh": 31
       },
       {
-       "nivel": "800 hPa (~2030 m)",
-       "dir": 304,
-       "card": "NW",
-       "kmh": 35
-      },
-      {
-       "nivel": "700 hPa (~3165 m)",
+       "nivel": "800 hPa (~2032 m)",
        "dir": 298,
        "card": "NW",
-       "kmh": 44
+       "kmh": 34
+      },
+      {
+       "nivel": "700 hPa (~3166 m)",
+       "dir": 294,
+       "card": "NW",
+       "kmh": 45
       }
      ],
      "pontos": [
@@ -4293,24 +4334,24 @@
        "km": 0,
        "elev": 409,
        "rumo": null,
-       "subida": 0.9,
-       "subida_p90": 1.6,
+       "subida": 1.0,
+       "subida_p90": 1.7,
        "chegada": false,
-       "teto_msl": 694,
-       "teto_agl": 285,
-       "base_msl": 1275,
-       "vento_kmh": 25,
-       "vento_dir": 317,
+       "teto_msl": 843,
+       "teto_agl": 434,
+       "base_msl": 1465,
+       "vento_kmh": 27,
+       "vento_dir": 306,
        "vento_card": "NW",
        "cauda": null,
        "traves": null,
        "hora_passagem": null,
-       "cape_max": 3420,
-       "li_min": -7.2,
+       "cape_max": 3065,
+       "li_min": -5.7,
        "estab": "Instável",
-       "sobredes": "Alto",
-       "chuva_prob": 32,
-       "chuva_mm": 1.4,
+       "sobredes": "Moderado",
+       "chuva_prob": 36,
+       "chuva_mm": 0.9,
        "brisa": null
       }
      ],
@@ -4318,6 +4359,7 @@
      "tendencia": {
       "serie": [
        0.8,
+       0.0,
        0.0,
        0.0
       ],
@@ -4328,82 +4370,82 @@
      "nota": 0.0,
      "classe": "Fraco",
      "motivos": [
-      "vento forte demais para decolar com segurança: E 15.5 km/h, máx. 22.4, rajada 36.0 km/h",
-      "vento forte demais na camada de voo (até 49 km/h; limite 40)",
-      "vento desalinhado entre as camadas (173° em Rampa de Jaguari)",
-      "teto baixo em parte da rota (0 m acima do terreno)",
-      "atmosfera instável (CAPE até 2810 J/kg)",
+      "vento forte demais para decolar com segurança: E 16.4 km/h, máx. 26.0, rajada 37.6 km/h",
+      "vento forte demais na camada de voo (até 54 km/h; limite 40)",
+      "vento desalinhado entre as camadas (74° em Rampa de Jaguari)",
+      "teto baixo em parte da rota (74 m acima do terreno)",
+      "atmosfera instável (CAPE até 2755 J/kg)",
       "risco alto de sobredesenvolvimento",
-      "chance de chuva na janela (56%)"
+      "chance de chuva na janela (46%)"
      ],
-     "janela": "11:00 às 16:00",
-     "horas": 5,
+     "janela": "11:00 às 13:00",
+     "horas": 2,
      "decolagem": {
-      "inicio": 12,
-      "limite": 15,
+      "inicio": null,
+      "limite": null,
       "tempo_rota_h": null,
       "chegada": null,
-      "texto": "decolar a partir das 12h (quanto mais cedo, mais distância); vento seguro na rampa até 16h"
+      "texto": "sem horário seguro na janela"
      },
-     "teto_trajeto": "decolagem 409 m",
+     "teto_trajeto": "decolagem 483 m",
      "alinhamento": {
-      "dif_graus": 173,
+      "dif_graus": 74,
       "estado": "desalinhado",
-      "vento_max": 49,
-      "texto": "desalinhado (173° entre 975 a 800 hPa; 975 hPa (~308 m) E 14 · 950 hPa (~530 m) SW 11 · 925 hPa (~763 m) SW 6 · 900 hPa (~1002 m) NW 21 · 850 hPa (~1502 m) NW 38 · 800 hPa (~2028 m) NW 46)"
+      "vento_max": 54,
+      "texto": "desalinhado (74° entre 975 a 800 hPa; 975 hPa (~287 m) SW 18 · 950 hPa (~514 m) W 24 · 925 hPa (~750 m) W 37 · 900 hPa (~993 m) NW 37 · 850 hPa (~1494 m) NW 51 · 800 hPa (~2028 m) NW 40)"
      },
      "excepcional": {
       "flag": false,
-      "potencial": 1.28,
-      "potencial_km": 257,
+      "potencial": 0.59,
+      "potencial_km": 118,
       "texto": ""
      },
      "subida_media": 0.6,
      "subida_p90": 1.0,
      "vel_cross_ar": 17,
      "rota_km": null,
-     "dist_est_km": 257,
-     "razao": 1.28,
+     "dist_est_km": 118,
+     "razao": 0.59,
      "direcao_voo": "SE",
      "cauda_media": null,
-     "teto_min_agl": 0,
-     "base_min_msl": 634,
+     "teto_min_agl": 74,
+     "base_min_msl": 825,
      "rampa": {
       "dir": "E",
-      "kmh": 15.5,
-      "rajada": 36.0,
+      "kmh": 16.4,
+      "rajada": 37.6,
       "risco": "red"
      },
      "perfil_13h": [
       {
        "nivel": "10 m",
-       "dir": 217,
-       "card": "SW",
-       "kmh": 12
-      },
-      {
-       "nivel": "925 hPa (~764 m)",
-       "dir": 249,
+       "dir": 282,
        "card": "W",
-       "kmh": 27
+       "kmh": 11
       },
       {
-       "nivel": "850 hPa (~1502 m)",
-       "dir": 303,
-       "card": "NW",
-       "kmh": 36
+       "nivel": "925 hPa (~752 m)",
+       "dir": 262,
+       "card": "W",
+       "kmh": 29
       },
       {
-       "nivel": "800 hPa (~2028 m)",
-       "dir": 298,
-       "card": "NW",
-       "kmh": 46
-      },
-      {
-       "nivel": "700 hPa (~3160 m)",
+       "nivel": "850 hPa (~1492 m)",
        "dir": 294,
        "card": "NW",
-       "kmh": 44
+       "kmh": 40
+      },
+      {
+       "nivel": "800 hPa (~2025 m)",
+       "dir": 301,
+       "card": "NW",
+       "kmh": 43
+      },
+      {
+       "nivel": "700 hPa (~3149 m)",
+       "dir": 302,
+       "card": "NW",
+       "kmh": 62
       }
      ],
      "pontos": [
@@ -4415,30 +4457,31 @@
        "subida": 0.6,
        "subida_p90": 1.0,
        "chegada": false,
-       "teto_msl": 409,
-       "teto_agl": 0,
-       "base_msl": 634,
-       "vento_kmh": 35,
-       "vento_dir": 302,
+       "teto_msl": 483,
+       "teto_agl": 74,
+       "base_msl": 825,
+       "vento_kmh": 43,
+       "vento_dir": 298,
        "vento_card": "NW",
        "cauda": null,
        "traves": null,
        "hora_passagem": null,
-       "cape_max": 2810,
-       "li_min": -6.6,
+       "cape_max": 2755,
+       "li_min": -6.9,
        "estab": "Instável",
        "sobredes": "Alto",
-       "chuva_prob": 56,
-       "chuva_mm": 8.4,
+       "chuva_prob": 46,
+       "chuva_mm": 14.7,
        "brisa": null
       }
      ],
      "trechos": [],
      "tendencia": {
       "serie": [
+       0.0,
        0.0
       ],
-      "estado": "primeira leitura"
+      "estado": "estável"
      }
     }
    }
